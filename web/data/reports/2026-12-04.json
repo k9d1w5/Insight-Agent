@@ -1,0 +1,707 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04 07:05:01",
+  "total_articles": 77,
+  "categories": {
+    "플랫폼 테크": 9,
+    "IT 미디어": 30,
+    "컨설팅펌": 17,
+    "국내 연구기관": 5,
+    "한국 대기업": 16
+  },
+  "articles": [
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+      "url": "https://d2.naver.com/helloworld/9583491",
+      "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산 파일 시스템 에서 다뤘습니다. 이 글은 그 이후에 부딪힌 문제를 다룹니다. 여러 GPU 노드가 동시에 캐시를 워밍업하면 노드마다 같은 데이터를 따로 내려받게 됩니다. 이 중복 전송 문제를 해결하기 위해, 노드끼리 캐시를 나눠 채우는 P2P 워밍업을 설계했습니다. 그 결과 10개 노드가 100GiB 데이터셋을 동시에 워밍업했을 때, 각자 내려받는 경우보다 워",
+      "published": "2026-12-03 22:03",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "FE News 26년 12월 소식을 전해드립니다.",
+      "url": "https://d2.naver.com/news/4996935",
+      "summary": "26년 12월 소식에서는 다음과 같은 유용한 정보들을 만나보실 수 있습니다. 주요소식 ​ critical-script, 배달의민족 웹뷰 로딩 성능을 30% 개선한 인라인 스크립트 로딩 전략 이야기 서버 렌더링 없이 정적 파일로 배포하는 React 웹뷰는 번들을 받아 실행하고 렌더링한 뒤에야 API를 요청하므로, LCP가 모든 단계의 시간을 합친 만큼 길어진다. 저자는 HTML에 넣은 인라인 스크립트로 번들보다 먼저 API를 요청하고 메인 앱이 그 응답을 쓰게 해, 측정한 두 페이지의 LCP를 25.2~36.0% 줄였다. 이 방식을 담은 Vite 플러그인 critical-script는 지금 약 80개 페이지에 쓰이며, MIT 라이선스 오픈소스로 공개되었다. ​ ​ Unauthenticated Remote Code Execution in React Server Components React 팀이 React Server Components에서 인증 없이 원격 코드 실행이 가능한 취약점 C",
+      "published": "2026-12-03 22:03",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
+      "url": "https://d2.naver.com/helloworld/7426315",
+      "summary": "Jetpack Compose(안드로이드의 선언형 UI 툴킷)로 가로로 넘기는 목록을 만들 때는 대부분 LazyRow 부터 떠올리실 겁니다. 그런데 최근 저희 팀에서 만든 화면 중에는 아무리 고민해도 LazyRow 로는 만들 수 없는 UI가 있었습니다. 이 글에서는 그 UI를 커스텀 3D 캐러셀로 직접 만든 경험을 소개하고, 그 과정에서 만난 다음 세 가지 이슈를 어떻게 풀었는지 정리합니다. 드래그하는 동안 매 프레임 바뀌는 값을 '리컴포지션'(상태가 바뀌어 컴포저블 함수가 다시 실행되는 것) 없이 카드 여러 장에 전달하기 y축으로 기울인 카드를 눌렀더니 엉뚱한 카드가 열리는 '3D 터치 판정 버그'(Compose 1.7.0부터) LazyRow 없이 'Paging 3'로 다음 페이지를 불러오기 마지막으로 이 UI를 AI와 함께 만들며 배운 점도 덧붙입니다. ThingsBook과 두 가지 UI ThingsBook은 네이버가 북미를 대상으로 출시한 SNS 서비스입니다. 책이나 영화, 음악",
+      "published": "2026-12-03 22:03",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "운영자의 시간을 아끼는 AI 에이전트 2부 - MCP 부터 Agent 설계까지",
+      "url": "https://d2.naver.com/helloworld/5073599",
+      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ 발표 내용 운영 문의가 들어오면 운영자는 로그와 메트릭, 과거 사례를 직접 살펴보고 답변해야 합니다. 업무 시간 밖에 들어온 문의는 첫 답변을 받기까지 약 13시간이 걸리기도 했습니다. 이 발표에서는 OpenSearch 운영 문의에 운영자보다 먼저 답변하는 AI 에이전트, care-ai를 만들면서 겪은 시행착오를 소개합니다. 그 과정에서 얻은 설계 원칙과 개선 효과를 실제 사례와 수치로 공유합니다. ​ <참고> 운영자의 시간을 아끼는 AI 에이전트 1부 - RCA·Q&A 운영 지식 그래프 ​ 발표 대상 LLM 에이전트를 운영 업무에 적용하려는 분 MCP 서버와 도구를 설계하는 분 에이전트 답변의 정확도와 신뢰성을 높이고 싶은 분 ​ 목차 Episode 1. 처음 만든 에이전트 필요한 정보가 모두 있었는데도, 에이전트는 왜 원인을 확정하지 못했을까요? Episode 2",
+      "published": "2026-12-03 22:03",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "운영자의 시간을 아끼는 AI 에이전트 1부 - RCA·Q&A 운영 지식그래프",
+      "url": "https://d2.naver.com/helloworld/6934862",
+      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 운영 문의에 명확한 답변을 남겨도 이슈가 닫히면 묻히기 쉽습니다. 같은 원인으로 문의가 다시 들어오면 운영자는 처음부터 다시 조사해야 했습니다. 이 발표에서는 n3r 운영 이슈에서 LLM으로 RCA(근본 원인 분석)와 Q&A를 추출해 Neo4j 지식 그래프에 쌓고, Care AI 에이전트가 이를 찾아 답변에 활용하도록 만든 과정을 소개합니다. \"OpenSearch 업그레이드가 멈췄어요\"라는 실제 문의를 따라가며, 대화를 그래프로 바꾸기 위한 프롬프트와 추출 결과를 검증하는 방법을 설명합니다. 증상뿐 아니라 원인도 같은 사례를 찾기 위해 적용한 하이브리드 검색과 LLM 리랭킹, 클러스터 상태 정보의 활용 방식도 함께 다룹니다. ​ <참고> 영상속 사내용어 n3r = 네이버 사내 쿠버네티스 기반 컨테이너 플랫폼 ​ 발표 대상 AI 에이전트로 반복되는 운영 ",
+      "published": "2026-12-03 22:03",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Kakao Tech",
+      "category": "플랫폼 테크",
+      "title": "행사 순간을 함께 나누는 한마디, if(kakao)26 네트워킹 스크린 제작기",
+      "url": "https://tech.kakao.com/posts/850",
+      "summary": "행사에 참여하다 보면 기억에 남는 세션이나 문득 떠오른 생각, 함께 나누고 싶은 소감이 생깁니다. 하지만 그 마음을 남기거나 다른 참가자들과 공유할 기회는 많지 않습니다. if(kakao)26의 네트워킹 경험을 기획하면서 저는 참가자들이 자기 생각을 쉽고 재미있게 표현할 방법을 고민했습니다. 행사장에서 떠오른 생각이나 소감을 부담 없이 남기고, 다른 참가자들의 메시지도 함께 볼 수 있다면 어떨까요? 그렇게 시작한 아이디어가 네트워킹 스크린입니다. 저는 ...",
+      "published": "2026-11-25 15:00",
+      "logo_domain": "kakao.com"
+    },
+    {
+      "source": "Toss Tech",
+      "category": "플랫폼 테크",
+      "title": "디자인 시스템이 있는데도 화면은 왜 제각각일까?",
+      "url": "https://toss.tech/article/loan_review",
+      "summary": "복잡한 업무 툴의 화면이 제각각이 된 이유를 찾고, 일관성을 만들어 간 과정을 소개합니다.",
+      "published": "2026-11-25 08:06",
+      "logo_domain": "toss.im"
+    },
+    {
+      "source": "Toss Tech",
+      "category": "플랫폼 테크",
+      "title": "목적마다, 상품마다 늘던 모델을 하나로: 금융 도메인에 멀티태스크 학습 적용하기",
+      "url": "https://toss.tech/article/multi-task-learning-in-finance",
+      "summary": "목적과 상품이 늘 때마다 같이 늘어나던 모델을, 늘어나도 하나로 유지되는 구조로 바꾼 이야기",
+      "published": "2026-11-23 03:02",
+      "logo_domain": "toss.im"
+    },
+    {
+      "source": "Toss Tech",
+      "category": "플랫폼 테크",
+      "title": "디자인 시스템 만들던 디자이너가 3D 그래픽을 그린다면",
+      "url": "https://toss.tech/article/bankbook_graphic",
+      "summary": "통장 개설 UI를 그리면서 AI와 함께 상상의 폭을 넓혀 본 과정을 소개합니다.",
+      "published": "2026-11-20 08:34",
+      "logo_domain": "toss.im"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "전쟁터에 투입될까?…군장 메고 포복하는 中 '로봇 병사'",
+      "url": "https://www.etnews.com/20261203000334",
+      "summary": "중국이 군장을 착용하고 포복까지 하는 군사용 휴머노이드 로봇을 공개했습니다. 중국 국영 방산기업 노린코는 오는 7일 개막하는 주하이 에어쇼를 앞두고 군사용 휴머노이드 로봇의 시연 영상을 공개했습니다. 공개된 영상에서는 로봇이 군장을 멘 채로 포복하며 폭파 장비를 배치하고, 로봇견 3대와 협업하는 모습을 선보였습니다. 광학 및 레이더 센서를 탑재해 자율 이동과 순찰이 가능하며, 광섬유와 5G 등을 통해 다른 로봇과 통신할 수 있습니다. 원격조종",
+      "published": "2026-12-03 21:00",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "“아버지 숨진 뒤 홀로 남겨졌다”…美 네 살 자폐 아동, 8일간 굶주림 끝 사망",
+      "url": "https://www.etnews.com/20261203000177",
+      "summary": "미국에서 아버지가 약물 과다복용으로 숨진 것으로 추정되는 가운데, 보호자를 잃고 집에 홀로 남겨진 네 살 아들이 약 8일 동안 방치됐다가 굶어 숨지는 사건이 발생했다. 2일(현지시간) 미국 매체 애리조나스 패밀리(AZFamily)에 따르면 애리조나주 글렌데일 경찰은 지난달 29일 한 주택에서 브라이언 리즈(51)와 그의 아들 애셔(4)가 사망한 상태로 발견됐다고 밝혔다. 경찰의 초기 조사에서는 아버지가 아들보다 약 일주일 먼저 목숨을 잃은 것으",
+      "published": "2026-12-03 21:00",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "“강아지 엉덩이 닦은 걸레로 조리대까지 쓱쓱”…휴대전환 카메라에 딱 걸린 만두가게",
+      "url": "https://www.etnews.com/20261203000439",
+      "summary": "중국 상하이의 만두 가게 직원이 강아지의 엉덩이를 닦는 데 사용한 걸레로 조리 공간까지 청소하는 장면이 포착돼 파문이 일고 있다. 해당 점포는 운영을 멈췄으며, 프랜차이즈 본사는 가맹 계약을 해지하고 브랜드 명칭을 더 이상 사용하지 못하도록 조치했다. 3일(현지시간) 지무신문에 따르면 논란이 발생한 곳은 상하이 홍커우구 신스베이루에 자리한 만두 전문점 '첸리샹'(千里香)이다. 중국식 완탕인 훈둔을 판매하는 이 매장은 지난 1일 온라인을 통해 비",
+      "published": "2026-12-03 13:30",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "올해만 60억 번 단타 고수의 타이밍…“주식 매매, 오전 '이 시간' 치고 빠져라”",
+      "url": "https://www.etnews.com/20261203000510",
+      "summary": "올해 주식 투자로 약 63억원의 수익을 올렸다고 밝힌 홍인기 작가가 단기 매매의 핵심 시간으로 오전 9시 50분을 제시했다. 장 초반 급등하는 종목을 무작정 추격하기보다 기관과 프로그램 매매의 수급이 확인되는 시점까지 기다린 뒤 시장의 주도주를 선별하는 전략이다. 단기 주식시장에서 중요한 것은 상승률 자체보다 자금의 이동 방향이라는 게 그의 설명이다. 거래대금이 집중되는 종목을 먼저 찾고, 기관이나 프로그램 매매에서 강한 매수세가 확인되는지 살",
+      "published": "2026-12-03 12:56",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "“오전 야외활동만으로 '담배 2갑' 피운 꼴”…한국인 몰려가는데 살인먼지 덮친 도시",
+      "url": "https://www.etnews.com/20261203000509",
+      "summary": "한국인의 주요 여행지인 베트남 수도 하노이가 짙은 미세먼지에 뒤덮이면서 시민과 관광객의 건강에 비상이 걸렸다. 현지 전문가는 심각한 대기오염 상황에서 오전 내내 야외 공기에 노출되는 것만으로도 담배 두 갑을 피우는 것에 맞먹는 건강 피해가 발생할 수 있다고 경고했다. 2일(현지시간) 베트남 매체 VN익스프레스에 따르면 이날 오전 하노이의 대기질지수(AQI)는 237을 기록했다. 스위스 대기질 측정기관 아이큐에어(IQAir)의 실시간 도시별 순위",
+      "published": "2026-12-03 12:56",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "[12월3일] \"AI가 10년 내 암 정복\"...제약업계가 냉소적인 이유",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218060",
+      "summary": "다리오 아모데이 앤트로픽 CEO는 지난 9월 AI가 5~10년 안에 대부분의 질병을 치료할 수 있다고 밝혔습니다. 지난달 기업공개(IPO)를 앞두고 공개한 영상에서도 암과 알츠하이머, 심장병, 정신질환이 10년 안에 과거의 질병이 될 것이라고 자신했습니다. 데미스 허사비스 구글 딥마인드 회장도 AI가 10년 안에 모든 질병을 해결하는 데 도움을 줄 수 있다고 전망한 바 있습니다.그러나 글로벌 제약업계의 반응은 냉소적입니다. 데이비드 릭스 일라이 릴리 CEO는 \"정말 놀라운 일이겠지만, 가능성은 낮다고 생각한다\"라고 반박했습니다. 제",
+      "published": "2026-12-04 07:00",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "젠슨 황, 상원서 여야 집중 추궁...\"수출 관리, 게임용 칩 기업 수준\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218083",
+      "summary": "젠슨 황 엔비디아 CEO가 미국 상원 공개 청문회에서 반도체 수출 관리와 기업 지배구조 문제로 여야 의원들의 집중 추궁을 받았다. 전날 팀 테터 법무총괄의 증언에서는 엔비디아가 미국 정부의 AI 반도체 수출 조건 초안을 중국 기업들과 공유하고 이들의 의견을 정부에 전달한 사실까지 드러났다.로이터와 파이낸셜타임스(FT) 등은 3일(현지시간) 황 CEO가 미국 상원 은행위원회에서 3시간 넘게 공개 증언을 했으며, 공화당과 민주당 의원들이 엔비디아의 국가 안보 관련 대응을 강하게 비판했다고 보도했다.앞서 전날 하원 비공개 조사에서 팀 테",
+      "published": "2026-12-04 06:57",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218082",
+      "summary": "오픈AI와 앤트로픽, 구글 등 미국의 주요 기술 기업 8곳이 공동성명을 발표하고 전 세계 기업과 정부 기관에 양자내성암호(PQC)로의 신속한 전환을 촉구했다. 이는 AI의 발전이 기존 암호화 시스템에 중대한 위협이 될 수 있다는 미국 정부의 경고를 지지하고, 암호화 체계 교체에 업계가 공동으로 대응하겠다는 취지다.오픈AI와 앤트로픽 등은 2일(현지시간) 공동성명을 통해 \"미국 국립표준기술연구소(NIST)의 양자내성암호 표준으로 가능한 한 빨리 전환하라는 미국 정부의 권고를 강력하게 지지한다\"라고 밝혔다. 또 인터넷 전반에 새로운 암",
+      "published": "2026-12-04 05:50",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "사카나 AI, 인간 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218071",
+      "summary": "사카나 AI가 인간 뇌의 기억과 학습 방식에서 착안한 두 가지 AI 아키텍처를 공개했다. 단기 기억과 장기 기억을 분리해 과거 정보를 효율적으로 활용하고, 추론 과정에서도 신경망의 연결 강도를 변경해 새로운 상황에 적응할 수 있도록 설계했다.사카나 AI는 지난달 30일 공식 블로그를 통해 기존 '연속 사고 머신(CTM)'을 확장한 '연속 기억 머신(CMM)'과 '플라스틱 CTM(Plastic CTM)' 등 두 가지 연구 성과를 소개했다.CTM은 지난해 공개한 아키텍처로, 인간 뇌의 신경 활동에서 착안해 뉴런들의 활동이 시간에 따라",
+      "published": "2026-12-03 18:20",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218077",
+      "summary": "미국의 AI 반도체 수출 규제가 강화되면서 중국 암시장에서 엔비디아의 최신 AI 서버 가격이 수개월 만에 50% 가까이 급등했다. 해외 데이터센터를 통한 첨단 GPU 이용까지 제한되자 서버 한 대의 가격이 미국의 최대 4배인 40억원까지 치솟았다.사우스차이나모닝포스트(SCMP)는 2일 중국 내 엔비디아 반도체 판매업자 3명을 인용, 'B300' GPU 8개를 탑재한 AI 서버 한 대의 가격이 최근 몇 주간 약 300만달러(약 40억원) 수준을 유지하고 있다고 보도했다.위안화 기준으로는 몇 달 전 1500만위안에서 최근 2200만위안",
+      "published": "2026-12-03 18:08",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "온갖 제조업 다 가진 한국, 피지컬 AI 성과 내려면",
+      "url": "https://byline.network/2026/12/3-495/",
+      "summary": "피지컬 AI는 다음 시대의 전세계 AI 트렌드를 한국에서 주도할 수 있는 분야로 주목된다. 실제로 많은 한국의 피지컬 AI 스타트업이 나타나 전세계적으로 주목받는 기술을 선보이고 있다. 지금까지 기술의 가능성을 보여주는 단계에서 선두권을 형성했던 한국 스타트업은 이제 실질적인 경제적 가치를 증명해야 하는 단계로 접어들고 있다. 실제 산업 현장에서 인간에 필적하는 생산성과 안정성, 비용 경쟁력을 입증해야 하는 것이다.",
+      "published": "2026-12-03 18:27",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "“AI로 영화 만든다고, 스필버그가 많아지는 건 아니다”",
+      "url": "https://byline.network/2026/12/3-494/",
+      "summary": "“15개 영화학교를 찾아가 졸업 작품을 본 뒤 생성형 AI가 더 많은 스티븐 스필버그를 만들어냈는지 물어보라. 답은 아니다. 그런 사람들은 여전히 희소하며 이전보다 훨씬 더 가치 있는 존재가 된다. 그들은 더욱 두드러진 존재가 될 것이다. 우리가 고민해야 할 것은 그런 재능을 가진 사람들에게 무엇을 제공해야 그들의 꿈이 전 세계 사람들에게 울림을 줄 수 있느냐는 것이다.” - 조셉 카우치 오텔리아 공동창업자 겸 최고기술책임자(CTO)",
+      "published": "2026-12-03 16:57",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "AWS는 왜 오피스 소프트웨어를 만드는가",
+      "url": "https://byline.network/2026/12/3-493/",
+      "summary": "“지금까지 우리가 사용해 온 생산성 도구들은 오래 전에 만들어졌다. 데스크톱에서 사용하기 위해 만들어졌고, 이후 클라우드로 이동했으며, 협업 기능이 추가됐다. 그리고 이제 AI 시대에 도달했다. 우리의 질문은 이것이다. AI 시대에 기존 도구들이 과연 적합한가? 우리가 네이티브 문서, 스프레드시트, 프레젠테이션 도구를 만든 이유다.” -호세 쿠나칼 존 아마존웹서비스(AWS) 퀵 제품 디렉터",
+      "published": "2026-12-03 16:31",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "FIDO, 문자 인증 대체할 ‘전화번호 보유 검증’ 표준화 착수",
+      "url": "https://byline.network/2026/12/4-506/",
+      "summary": "FIDO 얼라이언스(FIDO Alliance)가 문자메시지(SMS)로 받는 일회용 비밀번호(OTP)를 대체할 ‘전화번호 보유 검증(Phone Number Possession Verification·PNPV)’ 표준 개발에 착수했다고 4일 밝혔다. 사용자가 실제 전화번호를 서비스에 제공하지 않고도 해당 번호를 보유하고 있음을 증명하도록 하는 것이 목표다.",
+      "published": "2026-12-03 15:35",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "2+1 행사인데 왜 하나만 살까, AI에게 묻는 편의점 MD",
+      "url": "https://byline.network/2026/12/03_ax/",
+      "summary": "편의점에서 두유 행사를 기획하는 상품기획자(MD)는 어떤 고민을 할까요? 1+1과 2+1 중 어떤 행사를 진행하는 게 좋을지, 오피스 상권에서 잘 팔리는지 아니면 아파트 앞에서 잘 팔리는지 고객이 평소 두유를 몇개씩 사고 얼마나 편의점을 자주 찾아 두유를 사는지 등 따져볼 게 많습니다. MD 입장에서는 꼬리에 꼬리를 물며 답을 찾아야 하지만, 데이터 분석가에게 모든 걸 분석해달라 부탁하기는 쉽지 않습니다.",
+      "published": "2026-12-03 14:13",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "삼성전자·넥슨, 신규 게임 서비스 ‘플레이커넥트’ 공개",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300865",
+      "summary": "[데이터넷] 삼성전자와 넥슨은 새로운 게임 서비스 ‘플레이커넥트(PlayConnect)’를 한국에서 최초 공개했다.플레이커넥트는 게임 계정을 갤럭시 기본 앱과 연동해 게임에 직접 접속하지 않고도 게임 친구들과 소통하고 게임 관련 정보를 일상에서도 쉽게 확인할 수 있는 서비스다. 플레이커넥트는 ▲메시지 ▲연락처 ▲캘린더 ▲나우 브리프 ▲게이밍 허브의 5개 갤럭시 앱을 통해 게임 속 소통을 돕고 다양한 정보를 제공한다.메시지 앱에서는 게임에 접속하지 않고도 게임에서 사용하는 닉네임으로 친구나 길드원과 대화할 수 있다. 연락처 앱에서는",
+      "published": "2026-12-03 20:07",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "SK하이닉스, 2027년 조직개편·임원인사 단행",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300864",
+      "summary": "[데이터넷] SK하이닉스가 AI 산업의 성장을 주도하고 미래 성장 기반을 구축하기 위한 2027년 조직개편과 임원인사를 단행했다.SK하이닉스는 이번 조직개편의 4대 키워드로 ‘R&D’, ‘고객’, ‘글로벌’, ‘경영 시스템 혁신’을 제시했다. 이를 통해 기존 사업의 경쟁력을 높이는 동시에 미래 성장에 필요한 기술·사업·경영 역량을 선제적으로 확보하면서 고객과 함께 새로운 기술과 시장을 만들며 AI 산업의 성장을 견인한다는 방침이다.차세대 R&D 강화로 미래 기술 혁신 ··· 고객 접점 확대와 글로벌 사업 역량 강화미래 기술 혁신을",
+      "published": "2026-12-03 20:01",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "3분기 낸드 매출 23% 급증 ‘사상 최고’ ··· ‘삼성전자·SK하이닉스’ 톱2",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300863",
+      "summary": "[데이터넷] 강력한 AI 수요에 힘입어 2026년 3분기 글로벌 낸드 비트 출하량은 전분기 대비 6%, 전년 동기 대비 14% 늘어난 것으로 집계됐다.가격 인상 효과로 낸드 매출은 전분기 대비 약 23%, 전년 동기 대비 약 400% 급증하며 역대 분기 최고치를 기록했다. 매출 증가분의 대부분은 물량이 아니라 가격에서 나왔다. 업계 전체의 비트 출하량은 6% 느는 데 그쳤지만 비트당 판매가격은 약 16% 올랐다.카운터포인트리서치의 2026년 3분기 글로벌 메모리 트래커에 따르면 삼성전자가 24%의 비트 출하량 점유율로 1위를 지켰고",
+      "published": "2026-12-03 18:54",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "포트원, AI 기반 ‘커머스 OS’ 기업으로 리브랜딩",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300862",
+      "summary": "[데이터넷] 포트원(대표 정영주)은 AI 기반 커머스 OS 기업으로 리브랜딩하고, 새로운 기업 정체성을 반영한 홈페이지를 공개했다. 기존 결제, 해외 인플루언서 정산·송금, 매출 마감에 재고 관리를 더해 커머스 운영 전반을 지원하는 기업으로 사업 영역을 확대할 방침이다.포트원은 여러 전자결제대행사(PG)를 하나의 API로 연결하는 결제 인프라 사업에서 출발했다. 15년 이상 결제 및 재무 데이터 노하우를 축적해 왔으며, 현재 결제 솔루션의 누적 거래액은 53조원, 활성 고객사는 4200개 이상이다. 이후 고객사들의 판매 채널이 다양",
+      "published": "2026-12-03 18:46",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "리트리버, NH농협은행 오픈이노베이션 ‘우수협업상’ 수상",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300861",
+      "summary": "[데이터넷] AI 기반 거버넌스·리스크 관리·컴플라이언스(GRC) 업무 자동화 플랫폼 ‘클라리스크(Klarisk)’를 운영하는 리트리버(대표 이용재)는 NH오픈비즈니스데이 2026에서 NH농협은행 정보보안부와 함께 우수협업상을 받았다고 밝혔다.리트리버는 지난 5월 NH농협은행 오픈이노베이션 프로그램의 참여 기업으로 선정된 이후 6개월간 농협은행 정보보안부와 함께 정보보호 관리체계 인증 업무 자동화를 위한 개념검증(PoC)을 진행했고, 그 성과를 인정받아 이번 상을 받았다.리트리버는 기업의 GRC 업무를 AI로 자동화한다. 기업이 기",
+      "published": "2026-12-03 18:41",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "삼일PwC",
+      "category": "컨설팅펌",
+      "title": "산업 AI, 기술을 넘어 현장으로",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbU9XQkFHMzVleUdLcnFNR2R1Z1BGb0VGU29jaUtiZnNkZ3dyemF0R2Q2ZkVidWNBOGl6eC1jSW1lT1RYeG9qaG9NM2VTcm1HRDRKSHI4X2ZPcUVJM2ZVYVVjSDc1WFktVWJ0NDRheDNPRFdOZHVwdlAwQy1CX0pieUM2UGdsN3pEM29WRXZyQnAxM1RtVzhj?oc=5",
+      "summary": "산업 AI, 기술을 넘어 현장으로 PwC",
+      "published": "2026-12-03 11:52",
+      "logo_domain": "pwc.com"
+    },
+    {
+      "source": "삼일PwC",
+      "category": "컨설팅펌",
+      "title": "2026 이사회 트렌드 리포트(2)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkxRQnYtSjJ6ZEtGTTlFc2t5eEJ6Ymxjb0xCRloxUzFNZWRUQ2V5eXh6UVc4dms4T1RVMk5Vbm1QU2ZxRElHQVd3dVd0WDdDQUw0OXZrUFVhUU96NWtMVGN4VTlncE9yUEtHNzVVcE1lMUZJd2tUTEFaZzRScHA3RjJzS2djaUVLMWc?oc=5",
+      "summary": "2026 이사회 트렌드 리포트(2) PwC",
+      "published": "2026-12-03 11:52",
+      "logo_domain": "pwc.com"
+    },
+    {
+      "source": "삼일PwC",
+      "category": "컨설팅펌",
+      "title": "삼일PwC “라이프 레거시 산업, 장례·장묘 넘어 통합 플랫폼으로 확장”",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Gc19veEF3NTJZU3IwU0M5SDJDQnQycTF1enpPeE9oWkhQNHJ5MF84cHRHVzFsUWM0VW1NeUlBS09rZ3BzMWVUZlViRWtUM1dsSUxwMGwyakdvYlRnb3huT2FPcnQ0QQ?oc=5",
+      "summary": "삼일PwC “라이프 레거시 산업, 장례·장묘 넘어 통합 플랫폼으로 확장” PwC",
+      "published": "2026-11-26 08:00",
+      "logo_domain": "pwc.com"
+    },
+    {
+      "source": "삼일PwC",
+      "category": "컨설팅펌",
+      "title": "삼일PwC “EPC 리스크 관리, 계약구조 다변화와 디지털 통합운영이 핵심”",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45ekdSa1ZjNHFSUUNzWWJXdkFfZU1Ld3dDQUF6Q01YUkVTTUxGaGt2blZnR2pmZGU0cEZoaWM2VU1mU09zR0ZPZWJUUTl3OTY2S3pCMUNiekZ4aUJTM2N0ZGFhak1yQQ?oc=5",
+      "summary": "삼일PwC “EPC 리스크 관리, 계약구조 다변화와 디지털 통합운영이 핵심” PwC",
+      "published": "2026-11-24 08:00",
+      "logo_domain": "pwc.com"
+    },
+    {
+      "source": "삼정KPMG",
+      "category": "컨설팅펌",
+      "title": "저탄소 전환이 여는 한국 산업의 성장기회’ 세미나",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tMDliVF9aTVRLQkNwSVBGS0ZqMktVSDQtNmdsOU5kZXk4aEtvQkppTS11Q24zX1RBRUpTakNWTFhGbjllVmd4d1NESVVjRzA0R0JjaHY2Q3p0V0NHYXI4aG1KZm1sbTA?oc=5",
+      "summary": "저탄소 전환이 여는 한국 산업의 성장기회’ 세미나 kpmg.com",
+      "published": "2026-12-01 08:26",
+      "logo_domain": "kpmg.com"
+    },
+    {
+      "source": "삼정KPMG",
+      "category": "컨설팅펌",
+      "title": "2027년 국내 경제·산업 전망",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zOEF5dnM2M0QxN2doaExJQmVFZmZia2pqanFfeGNHdlRKM1ZRWXRKWUFYMjdVZGl0d3ZUU2NBdkQ2RldGcENvVkNMRU90aXVDd2NZTlFrZDVHZWVNSmhWbFpXR2o4bV90Y0F5RXVIc3FOdw?oc=5",
+      "summary": "2027년 국내 경제·산업 전망 kpmg.com",
+      "published": "2026-12-01 01:45",
+      "logo_domain": "kpmg.com"
+    },
+    {
+      "source": "삼정KPMG",
+      "category": "컨설팅펌",
+      "title": "디지털자산의 새로운 규칙: 디지털자산법안 분석과 기업 대응 방향",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aZm85emxac1JRSmJON24wVFlOQkJ5M1ZIVFVXanZpQmlSYUFYbjFlZG9MSktoVXhIenVzV0YtbU5kSHpubFgxMGJjYlRiTEZKWGpzUTZDZlVEQk9wU0QwSF9xUkRnTHRpRmFZMktkUTU?oc=5",
+      "summary": "디지털자산의 새로운 규칙: 디지털자산법안 분석과 기업 대응 방향 kpmg.com",
+      "published": "2026-11-24 08:00",
+      "logo_domain": "kpmg.com"
+    },
+    {
+      "source": "삼정KPMG",
+      "category": "컨설팅펌",
+      "title": "제13회 콘텐츠(게임·미디어·플랫폼) 산업 세미나",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDVkFFakplNHZYdWZzX0RiQ2RsbE9qdFZqVzJZMHBQcFg0MDkxQmUwRGJWZTRPNEhteXBTak42aXRycFFHb190NkhLQloyaXdYd2lvNFVxYkt0NWRlR3ZUOHlmWTA?oc=5",
+      "summary": "제13회 콘텐츠(게임·미디어·플랫폼) 산업 세미나 kpmg.com",
+      "published": "2026-11-24 06:53",
+      "logo_domain": "kpmg.com"
+    },
+    {
+      "source": "딜로이트 안진",
+      "category": "컨설팅펌",
+      "title": "2026 Cosmetic Industry Insights Report | 국내외 화장품 포장규제 동향 | Deloitte Korea",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0hROFFYM0k1Z1lPVlpBS25XeGZ2Sm9HLXdwYmFleTJxLURFRExwdFBKb2tIRENYRGFXUEZ3Q1FVMVQwV1J0dG40UlAzSVVIZ1duQnZHZ0FhYWxKSnk5d21PS0NtMkxBdmlSejNxTVRJVlFES2F4UHp0UEZvUkRXa3d0VUJ0RVRwUXNBVDFzOFk?oc=5",
+      "summary": "2026 Cosmetic Industry Insights Report | 국내외 화장품 포장규제 동향 | Deloitte Korea Deloitte",
+      "published": "2026-12-03 07:05",
+      "logo_domain": "deloitte.com"
+    },
+    {
+      "source": "딜로이트 안진",
+      "category": "컨설팅펌",
+      "title": "기업지배기구 Insights, 제16호",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2VtT25Db2Z6Zk9tMktQTU93RFJ2WXg3U0Q5X3RpdXlYeVFwQ2VOS3VZdVFoTVlybmpCZ3hBc3BRMVFtQ1dzZDVJY0FEVTBjNjZyb3lnRWV5YTBDZ2lMdVMxLVdWOFc5X3BHQnY0S0t3bGhnRDNSLWdFUTY3ZHJxUU9wekxMa1FITXhmcXZOQzdsd01YSmExR3lyQ0ZmcUlSUllHOWdxTTZwellPWm9n?oc=5",
+      "summary": "기업지배기구 Insights, 제16호 Deloitte",
+      "published": "2026-12-02 04:17",
+      "logo_domain": "deloitte.com"
+    },
+    {
+      "source": "딜로이트 안진",
+      "category": "컨설팅펌",
+      "title": "한국 딜로이트 그룹 | 규제, 리스크 및 포렌식",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWEdJcEc3TkxBejdCT2tlMElVZUFGUHNaem9EZFJXOF80VEZvR29zX0l0RHAtOXZUZTI3TERLeE9HUklXeXVNS0NuR2h6NkR3UTRxZFdoNFpLVGJfT1hDd0ZMRzZTTDdZRlk1Yjk3WWtFZmxzblIxeXZ5ajhCYVNibGVmQXRrRFk?oc=5",
+      "summary": "한국 딜로이트 그룹 | 규제, 리스크 및 포렌식 Deloitte",
+      "published": "2026-12-01 14:00",
+      "logo_domain": "deloitte.com"
+    },
+    {
+      "source": "딜로이트 안진",
+      "category": "컨설팅펌",
+      "title": "Deloitte Trend Tracker (2026년 12월)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcE1vZUdQU0haTjBlR1FiRWVYaEdfcHp6Mm1lR0kyNHFuR29EV3Bpa1FzZ2RGV2JTaWxUVmFxZW80RmRKRHAyT3F3NC16UHdXQVRoaC13VnRJVHUxb0ZPM0tvaVA1Y1lBTFJmNDNWMFlNVWJVY3pYYnhkcTVPWVZ4eHlUQkNDMWJvLTJzNmNQOHN2N1RiM3lR?oc=5",
+      "summary": "Deloitte Trend Tracker (2026년 12월) Deloitte",
+      "published": "2026-12-01 11:24",
+      "logo_domain": "deloitte.com"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "NIA, 대구·광주 지역아동센터 3곳에 'IT 기기 및 AI 교육 지원' - 컨슈머타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92M1dzN3ZCcERHZVYyNGJ0ZVBxVEh6NlYzYnNJeW0wcXR2S0xyNGNibHg4VmUwMzhKbWR4YjQzQUZUOGZ1TkZ6eExKbFBVZXhlMi1KZV9vVEw0V194UFQ2Z2ZjX0lKTkZiZmc?oc=5",
+      "summary": "NIA, 대구·광주 지역아동센터 3곳에 'IT 기기 및 AI 교육 지원' 컨슈머타임스",
+      "published": "2026-12-03 18:22",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "NIA, 지역아동센터 디지털 교육 광주로 확대 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2xEelNLSXFyNW5zTVJFVktTZ0o0MmVnZXlwc29kZUFfYkpOZ2RjTDhvUjZpNWRPWTVkNTFiZ0xzOFNGb2UyQzlaUlM3TmhvODZZa3JRbGIzbFdLbDB1eE9ya2ZPN3lVSnRFY291blEzNEhMVGUxTUh4R09QOWplaA?oc=5",
+      "summary": "NIA, 지역아동센터 디지털 교육 광주로 확대 이데일리",
+      "published": "2026-12-03 08:45",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "[테크스냅] NIA, 대구·광주 아동들에 디지털기기·AI 교육 지원 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DYk1xYndCNmVUemhZeTExZFJ1c29nS3JoeEhZNkFqekwtelE4X3VHcU9nYlcyRjNGTTJHOFhpVjRNYm9kSXVOakRmQkt6ZkRjVnpzOTBEdXMwMnlXbHdEaNIBYEFVX3lxTE1DYk1xYndCNmVUemhZeTExZFJ1c29nS3JoeEhZNkFqekwtelE4X3VHcU9nYlcyRjNGTTJHOFhpVjRNYm9kSXVOakRmQkt6ZkRjVnpzOTBEdXMwMnlXbHdEaA?oc=5",
+      "summary": "[테크스냅] NIA, 대구·광주 아동들에 디지털기기·AI 교육 지원 연합뉴스",
+      "published": "2026-12-03 08:33",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "한국지능정보사회진흥원, 대구·광주 아동센터 3곳에 디지털 교육 - 경북일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRDZFdU5BVlYyR0YtWnNORGQ2VkpFTm1kN1pfVldmdkRWRmpVUDAzTGdvelBobmdVSFlRZVp0S3RNVllPcTVpQWk0UXhuYnNwWm5LellxUXRBMnE2RWhMYnppODNhS3J5WThEeGZYaw?oc=5",
+      "summary": "한국지능정보사회진흥원, 대구·광주 아동센터 3곳에 디지털 교육 경북일보",
+      "published": "2026-12-03 08:03",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "NIA, 대구 이어 광주까지…지역아동센터 디지털 격차 해소 - 정보통신신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXMzBfYlM1MXVLSnlFdVFSN1JvcDREQWdRZE1IOGlybTZzUGVCcmdrOUtubGFhNDk3RnVMWVdjTWlWLTU1YTA5cHZUV1JuUHdGcHcwLXFDZTQ2YXFzRGZ2LTQwOV9VMWxk0gFsQVVfeXFMUFlMbE5LRHhyd1NxNFFkTzktY0ZzRWJJQXAwY05kczczTjIyOEo1NzloNlQ2S09OM25SV0RhRGZfTGxva1F6NHpaeDlBR1MwOTJ1OXhnYjRsV1o0UFlVUVh5aTFKMWJzbWl3ODdp?oc=5",
+      "summary": "NIA, 대구 이어 광주까지…지역아동센터 디지털 격차 해소 정보통신신문",
+      "published": "2026-12-03 05:06",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "센드버드, ACC 2026서 쇼핑·예약·고객 관리 AI 에이전트 선보인다 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RWk8xZ29jNDJMWXVIb2wzOGs2T2J3RDZRSWxtUmNIQ1hUM3dXVWxVUDl3Z0thM3Fka3Atd01uOGZLRXdCcWRJdURnSjJRdmppVWhNWDR3?oc=5",
+      "summary": "센드버드, ACC 2026서 쇼핑·예약·고객 관리 AI 에이전트 선보인다 지디넷코리아",
+      "published": "2026-12-03 08:26",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "SKT, 따로 돌던 '성장기어' 하나로…통신-AI 묶어 성장 가속 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81cEE3WGo5VmJBY3RLTWJqanhPdEluLTgyS2EwMDhNTzBETHVfV3g3SDF1d2pnRjVtdmxqN1k5cm9aU3Q3alNlUlE3QVdTOEJMV0R6RVJn?oc=5",
+      "summary": "SKT, 따로 돌던 '성장기어' 하나로…통신-AI 묶어 성장 가속 지디넷코리아",
+      "published": "2026-12-03 08:22",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "KISIA, 3회 시큐리티아카데미 밋업데이 성료...수료생 102명 배출 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GekFuZzNnS2FtNHBqQVRSc0twUXIyZWVHRkNjZmVZWElvdHNjOV9KT2UxbjdFaTBIYzcwSUtrV25QRzhUN0hWNXJ3MEFXUUdGUVU5dzdn?oc=5",
+      "summary": "KISIA, 3회 시큐리티아카데미 밋업데이 성료...수료생 102명 배출 지디넷코리아",
+      "published": "2026-12-03 07:59",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "[ZD SW 투데이] KOSA, 국내 AI·SW 기업 해외 진출 전략 공유 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNFZXN1ZqaXhHV3dCc2VEZ1JCbDlETWFLXzlrejJwLTBkZVM1SHpnbk1Sdy02ZmhUT2pBb2d1VTJ2eFdOU2s5V1RjNlhVUndrMl9VUlBn?oc=5",
+      "summary": "[ZD SW 투데이] KOSA, 국내 AI·SW 기업 해외 진출 전략 공유 지디넷코리아",
+      "published": "2026-12-03 07:11",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "마키나락스, 충남TP 27억 5000만원 규모 제조 AI 사업 수주 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yS1JQYm5QdnNFS1AwRTZQNF9zU3lMNGljazVLNWxoeXQ5cVRVcjYxQmwzd2FxaVRha3RkcGFzeW1qeVE0dTYwcmFZc0FFTDdPY2ZuSXVR?oc=5",
+      "summary": "마키나락스, 충남TP 27억 5000만원 규모 제조 AI 사업 수주 지디넷코리아",
+      "published": "2026-12-03 07:03",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "금융위 신임 사무처장에 전요섭 금융정책국장 임명 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13SGwzQTNabGRjaHZlb295SWxyZVdxQS1MZ1UtSDZxQm54OENfck5yZnUzMExZLXhOSGFfQncxeGpsZlR4aERXM2xfeHRQejJwMVJGUkhTV1RoOW5sSlBwSEJnTFZFWXpZNkFqcnZtYmjSAXRBVV95cUxOZzN2NWFRS2lqRVlTeF9Mbnd0SHM5cERIaXdkRmthTWF2MF9sY2RTam9qUlJCckxWdktoT1doOVhnNlNlbVlOY2RpeXFIT1NUOUIxZXZfM0JfQ1lIMHNrN2lpSEQ4eGFmeFJCZEEyX19qVWx4Rw?oc=5",
+      "summary": "금융위 신임 사무처장에 전요섭 금융정책국장 임명 IT조선",
+      "published": "2026-12-03 10:55",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "SK AX, 2027년 조직개편…제조 AI·AX FDE 조직 신설 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mcm54UC11RWotSFc4ZDNjd3U2b283QjBBenhiQVV6azgxb1ctdmRLTzB2NGcyeGhObm10ejNsTFo3ZXZYM3l0elZqRENycXpvQjRSeWRvMkZ3aWNVTFBmQzFPcGRydlhEdlpOeG8zQjHSAXRBVV95cUxQam1fb2pGQ3NiQmJLY2ZfUTB3RmxaRGYtOEc1TEZncWhGTTNQM1FsUmRqbFBaUk02UnBCdm1sY3JDS2xadjNiVnNNYWlXMnl3WEJQYmdWWEVKVVFCdG9iWlBrZlVRbUx1NmRBQnFaSlVzTmxKUg?oc=5",
+      "summary": "SK AX, 2027년 조직개편…제조 AI·AX FDE 조직 신설 IT조선",
+      "published": "2026-12-03 09:09",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "김형년 두나무 부회장 사의 표명… “과도한 규제, 고통스러워” - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83SzVRdEtxME9UUVR1a3lkZldwdmFrRTRQdVlTTDJ3NzRMeGp5NURYRlJLMTJRTUlLZS1YcEdzSldnVHg5S1dWandkdG9OaTgzZHB0eEFqM0FFR1ZoemN0U25Ddjl0Rkk3RmwzdjF6VmHSAXRBVV95cUxPbm5EWGFpX0d2UVl6UmhZNzFCMmpCcUFXTGRzZGhNSjFkajZtVVJCZlFDeEFpMU5vcG1yd1p4WXhZVXR3LU03WXNfUm1EUWM5X1RZLXVqMFZ5MWptLUtCUmNBQksxbWJNUi1BbGlFWjBQVVFZMw?oc=5",
+      "summary": "김형년 두나무 부회장 사의 표명… “과도한 규제, 고통스러워” IT조선",
+      "published": "2026-12-03 08:14",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "Trinio Reduces AI Adoption Burden and Boosts Operational Efficiency for Manufacturers [Seoul AI Hub 2027] - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qTFJvSVhJbHFrNGdObENlZllEb1VDT2o3aGh2LUJONVZiZ194R3VqZFJsMWNaQ3E4SXhqQldWeEN5QlAyUXlhUG8tN1l3bWpYTDVNenVzOVM1RmJieWRlVjNSU0thVVJpdzREampQd23SAXRBVV95cUxPbGpqOFR6ZWdvRjFTa3JKUlJncUFsbGZzRjRENlliSUxjSTc0b25TVmw0VjdsbzdLdThiay15eUpOMG9JOXZnaGsxVlhXVTF3aTNmdjM5djRGVF9haW5zUGJqaENsSlFOSjd5aTlNc0cyeHdjTw?oc=5",
+      "summary": "Trinio Reduces AI Adoption Burden and Boosts Operational Efficiency for Manufacturers [Seoul AI Hub 2027] IT조선",
+      "published": "2026-12-03 08:00",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "신한금융, 10개 자회사 중 6곳에 새 수장 (종합) - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wZ3BzNTRrNmxIV2R4VU52TlBpY1hzZUN3MWZOSG1ndWktWFpTVDF3Y2xuQm95d0ZtWExRXzZrYV8zdDVtWTczMUZweDlpWFhjd1RleFZUSlBnVlJoREdFR3ZFaVBmMnNGdW5KRU83Z0LSAXRBVV95cUxObksySG54QjlsdWp5RlJqNlJoR2RQYzJnOTQybFhsM3hJUmNrUkNYMXlFOWFNSVhETHZ1aHJ6N0FVV2dPQjRWTVFUaVd1MGlCbEtmSjRMcGZYVGNjbm1wQWJ6aU5LWE5RTGh6Y0I3OThxblFTTA?oc=5",
+      "summary": "신한금융, 10개 자회사 중 6곳에 새 수장 (종합) IT조선",
+      "published": "2026-12-03 07:45",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "왜 지금 Responsible AI는 기업 경영의 출발점이 될까요?",
+      "url": "https://www.ey.com/ko_kr/insights/consulting/why-responsible-ai-comes-first-in-business",
+      "summary": "",
+      "published": "2026-12-04 07:03",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "한국 소비자는 AI를 어디까지 신뢰하고 있을까요?",
+      "url": "https://www.ey.com/ko_kr/insights/ai/how-far-do-korean-consumers-trust-ai",
+      "summary": "",
+      "published": "2026-12-04 07:03",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "불확실성 속에서 향후 한국 CEO들은 어떠한 전략 과제를 추진할까요?",
+      "url": "https://www.ey.com/ko_kr/insights/ceo/2026-ceo-outlook-global-report",
+      "summary": "",
+      "published": "2026-12-04 07:03",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "반도체 황금기, 한국 소부장의 성장 기회는 어디에 있을까요?",
+      "url": "https://www.ey.com/ko_kr/insights/technology/korea-semiconductor-supply-chain-opportunities",
+      "summary": "",
+      "published": "2026-12-04 07:03",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "금융 AI는 비용 절감을 넘어 어떻게 새로운 가치를 창출할 수 있을까요?",
+      "url": "https://www.ey.com/ko_kr/insights/financial-services/how-can-financial-ai-create-value-beyond-cost-savings",
+      "summary": "",
+      "published": "2026-12-04 07:03",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "Samsung SDS GN",
+      "category": "한국 대기업",
+      "title": "[클라우드 월드] 삼성SDS 정부혁신 박람회 참가·네이버클라우드 한수원 원전 AX 협력·포스코DX 'AX 해커톤 시즌 2' - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IcTc5bzF3dkVkZHdKWlBkMHBfbWhJYnR2dmpFV3E1dHkydlpNZXVQTld6VC16Qk1WNXowcDRSSURmbndITWhNcHk0TXJGbUFqZF9OV01vRTFMbWl1cXZCVkwtTlp5MHE1VW9VRTdBRdIBc0FVX3lxTFBNUS1adHNsWnI2ZDJhNlBhUUluSmhwT01xSkJmYUdscjlfU3d0TEFnWmpxQXBGVkJnVjBldnBTaUplMDVWdlJpdm9IcThUSUIyTXdUYlp5YUR2VlJjWnRsOFhIX0UtWGtvNm14a29uZnc5cEU?oc=5",
+      "summary": "[클라우드 월드] 삼성SDS 정부혁신 박람회 참가·네이버클라우드 한수원 원전 AX 협력·포스코DX 'AX 해커톤 시즌 2' 뉴스웍스",
+      "published": "2026-11-26 08:13",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "현대오토에버 GN",
+      "category": "한국 대기업",
+      "title": "과기정통부, '2026 오픈소스 페스티벌' 개최…AI·로봇 산업 혁신 공유 - https://www.2news.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80VkVSTU95ZlA0WXJ4Y3BzNXppSTVSdlh3VVpSeGxOTkdqQkdtYlJsZWs4cWMwbENqX2QxRk5RWEFPc3IycmFnU1F2RWswa2N1QXhuaVlRRWVuRGxFZERMUjY4b2pmTXo3?oc=5",
+      "summary": "과기정통부, '2026 오픈소스 페스티벌' 개최…AI·로봇 산업 혁신 공유 https://www.2news.co.kr/",
+      "published": "2026-12-02 04:07",
+      "logo_domain": "hyundai-autoever.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "사람은 줄어도 라인은 멈출 수 없는 공장의 피지컬 AI 전략 - RX 구축을 위한 AI 로봇 도입 5단계 로드맵",
+      "url": "https://www.samsungsds.com/kr/insights/physical-ai-factory-ai-robot-5-step-roadmap.html",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "[Multi AI 시대의 소버린 AI 전략] ① 우리 회사의 AI는 누구 것인가?- 모델이 늘어날수록 커지는 AI 주권의 문제",
+      "url": "https://www.samsungsds.com/kr/insights/sovereign-ai-full-stack-part1.html",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "FDE의 부상: 엔터프라이즈 AI 도입 모델은 어떻게 바뀌고 있는가",
+      "url": "https://www.samsungsds.com/kr/insights/the-rise-of-the-forward-deployed-engineer.html",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "기업용 생성형 AI, 도입보다 운영이 어렵다",
+      "url": "https://www.samsungsds.com/kr/insights/enterprise-generative-ai-why-operation-is-harder-than-adoption.html",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "망분리 완화 이후, 안전한 금융 AI를 위한 보안 체계 재설계",
+      "url": "https://www.samsungsds.com/kr/insights/financial-ai-security-network-separation.html",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "2026년 가트너 10대 전략 기술 트렌드: 기업 운영의 중심으로 선 AI, 기업 생존 전략을 좌우할 핵심 기술은?",
+      "url": "https://www.skax.co.kr/insight/trend/3544",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "IMAGINE AX 2026 리뷰: AI를 쓰는 기업에서, AI가 일하는 기업으로",
+      "url": "https://www.skax.co.kr/insight/trend/3780",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "AI 인재 육성의 새로운 기준, AXgenticWire AI Talent Lab",
+      "url": "https://www.skax.co.kr/insight/trend/3782",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "SK AX, 에이전틱 AI 시대에 최적화된 AX 대표 브랜드 ‘AXgenticWire’ 런칭",
+      "url": "https://www.skax.co.kr/insight/trend/3676",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "Enterprise 솔루션AI2027년 SAP ECC 지원 종료, ERP 전환을 AX의 출발점으로 삼는 기업 전략",
+      "url": "https://www.skax.co.kr/insight/trend/3938",
+      "summary": "",
+      "published": "2026-12-04 07:04",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "에커튼파트너스",
+      "category": "한국 대기업",
+      "title": "[리포트 다운로드] ESG 공시 로드맵 확정: 3대 쟁점과 기업의 당면과제 | 11월 MI리포트",
+      "url": "https://www.ackerton.com/insightReport/view?bbsNo=150",
+      "summary": "",
+      "published": "2026-12-04 07:05",
+      "logo_domain": "ackerton.com"
+    },
+    {
+      "source": "에커튼파트너스",
+      "category": "한국 대기업",
+      "title": "[리포트 다운로드] AI 기반 SOP: AI Native 조직전환을 위한 업무 지식 체계화 | 11월 MI리포트",
+      "url": "https://www.ackerton.com/insightReport/view?bbsNo=149",
+      "summary": "",
+      "published": "2026-12-04 07:05",
+      "logo_domain": "ackerton.com"
+    },
+    {
+      "source": "에커튼파트너스",
+      "category": "한국 대기업",
+      "title": "[리포트 다운로드] SCM이 제공하는 경영 의사결정 Data 및 SCM 솔루션의 역할 | 11월 MI리포트",
+      "url": "https://www.ackerton.com/insightReport/view?bbsNo=148",
+      "summary": "",
+      "published": "2026-12-04 07:05",
+      "logo_domain": "ackerton.com"
+    },
+    {
+      "source": "에커튼파트너스",
+      "category": "한국 대기업",
+      "title": "[리포트 다운로드] 첨단 산업의 오픈이노베이션으로 보는 세상과 Insight | 11월 MI리포트",
+      "url": "https://www.ackerton.com/insightReport/view?bbsNo=147",
+      "summary": "",
+      "published": "2026-12-04 07:05",
+      "logo_domain": "ackerton.com"
+    }
+  ]
+}
