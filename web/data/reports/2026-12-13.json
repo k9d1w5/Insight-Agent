@@ -1,0 +1,752 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 18:55:06",
+  "total_articles": 82,
+  "categories": {
+    "플랫폼 테크": 10,
+    "IT 미디어": 30,
+    "컨설팅펌": 20,
+    "국내 연구기관": 5,
+    "한국 대기업": 17
+  },
+  "articles": [
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "Kubernetes에서 HBase WAL 저장소 고르기",
+      "url": "https://d2.naver.com/helloworld/0483461",
+      "summary": "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 JuiceFS에, WAL을 WAL 전용 소규모 HDFS에 저장하는 구성입니다. AIDA(Advanced Interface for Data & AI)는 네이버의 사내 통합 데이터 플랫폼입니다. YARN(Yet Another Resource Negotiator)의 Docker 컨테이너 지원 기능으로 Hadoop 클러스터에서 HBase를 실행하는 방식으로, HBase 클러스터의 설치와 운영을 지원해 왔습니다. 이 방식으로 HBase 클러스터를 오래 운영하면서 두 가지 문제가 생겼습니다. 첫째, NodeManager나 DataNode를 rolling restart하는 등 Hadoo",
+      "published": "2026-12-13 09:54",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF로 다시 만든 n3r Egress Gateway",
+      "url": "https://d2.naver.com/helloworld/1793962",
+      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 네이버 컨테이너 플랫폼 n3r의 Egress Gateway는 원래 Cilium 포크 안에 들어 있었습니다. Cilium 버전을 올릴 때마다 수정한 코드의 diff를 전부 검토해야 했고, 장애가 나면 Cilium 문제인지 우리 코드 문제인지 가르기 어려웠으며, eBPF verifier의 instruction 한계 때문에 기능을 넣기도 힘들었습니다. 그래서 Cilium은 CNI로 그대로 두고, 그 옆에 독립된 eBPF datapath(tcx multi-prog)로 Egress Gateway를 처음부터 다시 만들었습니다. ​ 이 영상은 레퍼런스 없이 바닥부터 만들며 내려야 했던 설계 결정 네 가지와, 그 결정이 맞는지 확인한 검증 과정을 다룹니다. ​ 발표 대상 Kubernetes 네트워크나 CNI를 운영하는 분 eBPF로 datapath를 직접 만들 계획이",
+      "published": "2026-12-13 09:54",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+      "url": "https://d2.naver.com/helloworld/3643442",
+      "summary": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여러 번 느꼈습니다. 누구는 루프를, 누구는 챗봇을, 누구는 자동화 파이프라인을 떠올렸습니다. 에이전트 아키텍처 스터디를 하면서 가장 자주 부딪힌 것도 결국 용어 문제였습니다. 이 용어들이 어딘가에 공통의 개념으로 정리되어 있는지 찾아봤지만, 제가 찾은 범위에서는 없었습니다. 같은 개념을 업체나 글마다 다르게 부르기도 했습니다. 그래서 정답을 제시하기보다 각 용어가 무엇을 가리키는지 같이 맞춰 보고 싶었습니다. 기준을 한 번 꺼내 놓고 맞춰 두면 이후 논의가 훨씬 수월해질 것 같았습니다. 이 글은 LLM API를 호출해 보았거나 ChatGPT, Claude Code 같은 AI 도구를 써 본 개발자를 위한 글입니다. 에이전트를 직접 만들어 본 경험은 없어도 괜찮고, 에이전트를",
+      "published": "2026-12-13 09:54",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+      "url": "https://d2.naver.com/helloworld/9583491",
+      "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산 파일 시스템 에서 다뤘습니다. 이 글은 그 이후에 부딪힌 문제를 다룹니다. 여러 GPU 노드가 동시에 캐시를 워밍업하면 노드마다 같은 데이터를 따로 내려받게 됩니다. 이 중복 전송 문제를 해결하기 위해, 노드끼리 캐시를 나눠 채우는 P2P 워밍업을 설계했습니다. 그 결과 10개 노드가 100GiB 데이터셋을 동시에 워밍업했을 때, 각자 내려받는 경우보다 워",
+      "published": "2026-12-13 09:54",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Naver D2",
+      "category": "플랫폼 테크",
+      "title": "FE News 26년 12월 소식을 전해드립니다.",
+      "url": "https://d2.naver.com/news/4996935",
+      "summary": "26년 12월 소식에서는 다음과 같은 유용한 정보들을 만나보실 수 있습니다. 주요소식 ​ critical-script, 배달의민족 웹뷰 로딩 성능을 30% 개선한 인라인 스크립트 로딩 전략 이야기 서버 렌더링 없이 정적 파일로 배포하는 React 웹뷰는 번들을 받아 실행하고 렌더링한 뒤에야 API를 요청하므로, LCP가 모든 단계의 시간을 합친 만큼 길어진다. 저자는 HTML에 넣은 인라인 스크립트로 번들보다 먼저 API를 요청하고 메인 앱이 그 응답을 쓰게 해, 측정한 두 페이지의 LCP를 25.2~36.0% 줄였다. 이 방식을 담은 Vite 플러그인 critical-script는 지금 약 80개 페이지에 쓰이며, MIT 라이선스 오픈소스로 공개되었다. ​ ​ Unauthenticated Remote Code Execution in React Server Components React 팀이 React Server Components에서 인증 없이 원격 코드 실행이 가능한 취약점 C",
+      "published": "2026-12-13 09:54",
+      "logo_domain": "naver.com"
+    },
+    {
+      "source": "Kakao Tech",
+      "category": "플랫폼 테크",
+      "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
+      "url": "https://tech.kakao.com/posts/853",
+      "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년 5월 옴니모달 AI 모델 개발기를 국내 최초로 공개한 데 이...",
+      "published": "2026-12-10 15:00",
+      "logo_domain": "kakao.com"
+    },
+    {
+      "source": "Kakao Tech",
+      "category": "플랫폼 테크",
+      "title": "if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계",
+      "url": "https://tech.kakao.com/posts/852",
+      "summary": "if(kakao)26의 기술 세션을 숏츠로 옮기는 과정에서, 구간을 고르고 화면을 만드는 기능에 검토와 수정, 원본 추적, 업로드 확인 절차를 덧붙였습니다. 이 글에서는 그 과정에서 드러난 문제와 설계가 달라진 이유를 소개합니다. 기술 발표의 1분에는 앞뒤 조건이 따라옵니다 컨퍼런스 발표에는 짧게 요약해서 소개하고 싶은 순간이 많습니다. 모델의 성능을 개선한 방법, 시스템을 바꾼 이유, 운영 중 발견한 예상 밖의 제약 같은 이야기입니다. 숏츠로 이런 질...",
+      "published": "2026-12-08 15:00",
+      "logo_domain": "kakao.com"
+    },
+    {
+      "source": "Kakao Tech",
+      "category": "플랫폼 테크",
+      "title": "실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기",
+      "url": "https://tech.kakao.com/posts/851",
+      "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니 언어모델 ‘Kanana-o’를 연구·개발하는 Jessie(이지혜)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 옴니 언어모델입니다. 저희 조직은 비전 인코더부터 오디오 인코더와 디코더, 언어모델까지 Kanana-o를 구성하는 모든 구성요소를 자체 기술력으로 연구개발하고 있습니다. 이번 글에서는 지난 자체 비전 인코더 개발기...",
+      "published": "2026-12-03 15:00",
+      "logo_domain": "kakao.com"
+    },
+    {
+      "source": "Toss Tech",
+      "category": "플랫폼 테크",
+      "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+      "url": "https://toss.tech/article/challenge2026",
+      "summary": "새로운 디자인 평가 기준을 고민한 토스의 첫 번째 실험. 토스 Product Designer Challenge의 기획 과정을 소개해요.",
+      "published": "2026-12-10 04:53",
+      "logo_domain": "toss.im"
+    },
+    {
+      "source": "Toss Tech",
+      "category": "플랫폼 테크",
+      "title": "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+      "url": "https://toss.tech/article/terms",
+      "summary": "누르는 횟수는 두 배로 늘었는데, 전환율은 4.6%p 올랐어요.",
+      "published": "2026-12-04 06:52",
+      "logo_domain": "toss.im"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "李대통령, G20 참석 위해 美로 출국…트럼프 정상회담 이뤄질까",
+      "url": "https://www.etnews.com/20261213000084",
+      "summary": "이재명 대통령이 G20(주요 20개국) 정상회의 참석을 위해 한국을 떠났다. 이 대통령은 G20과 페루 정상회담을 통해 첨단산업·방산 등 다양한 분야에서 국익을 우선한 외교를 선보이겠다는 각오다. 이 대통령은 13일 미국 마이애미에서 열리는 G20 정상회의 참석을 위해 출국했다. 이 대통령은 이날 저녁(현지시간) 마이애미에 도착한 뒤 동포들과의 만찬 간담회를 진행한다. G20 일정은 다음 날부터 진행된다. 이 대통령은 G20 첫 번째 세션에서",
+      "published": "2026-12-13 09:30",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피",
+      "url": "https://www.etnews.com/20261213000087",
+      "summary": "브로드컴과 일본 소재부품기업 토판이 내년 반도체 유리기판 시생산 라인을 구축한다. 차세대 인공지능(AI) 반도체 기판 수요에 대응하려는 포석이다. 삼성전기에 이어 토판과의 협력으로 공급망 다변화를 시도하는 것으로 분석된다. 브로드컴의 반도체 유리기판 핵심 공급사 지위를 두고 토판과 삼성전기가 한판 승부가 펼쳐질 전망이다. 13일 업계에 따르면, 브로드컴과 토판의 합작사인 AST는 싱가포르 생산 거점에 반도체 유리기판 시생산(파일럿) 라인을 구축",
+      "published": "2026-12-13 08:00",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
+      "url": "https://www.etnews.com/20261213000046",
+      "summary": "인공지능(AI) 에이전트가 기업에 양날의 칼이 되고 있다. 이용자 편의성을 높이고 새로운 거래 기회를 창출하는 반면 거래 사고와 운영 비용 증가 등 새로운 부담을 안기고 있다. 국내외 기업이 잇따라 외부 AI 에이전트의 접근을 차단하면서 이를 안전하게 수용하기 위한 보안 기술의 중요성이 커지고 있다. 톰 레이튼 아카마이 최고경영자(CEO)는 최근 영국 런던에서 열린 나스닥 투자자 콘퍼런스에서 “금융권은 AI 에이전트의 접근을 차단하고 있다”며",
+      "published": "2026-12-13 08:00",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "스마트가전 팔고 끝 아니다…EU, 앱·AI까지 책임 확대",
+      "url": "https://www.etnews.com/20261213000103",
+      "summary": "앞으로 유럽에서 스마트TV 등을 통해 제공되는 소프트웨어(SW)나 애플리케이션(앱) 결함으로 소비자 피해가 발생하면 가전 제조사도 배상 책임을 지게 된다. 삼성전자와 LG전자 등 가전업계가 SW·서비스 중심으로 사업 영역을 확장하는 가운데 제품 판매 이후 품질관리 부담도 커질 전망이다. 13일 독일 연방정부 등에 따르면 유럽연합(EU)의 개정 제조물책임지침(PLD)을 반영한 독일의 새 제조물책임법이 9일 발효됐다. 이탈리아와 네덜란드도 같은 날",
+      "published": "2026-12-13 07:37",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "전자신문",
+      "category": "IT 미디어",
+      "title": "양자암호 전환 물결…보안장비 교체 가속",
+      "url": "https://www.etnews.com/20261213000086",
+      "summary": "인공지능(AI)이 기존 암호체계를 무력화할 수 있다는 우려가 커지면서 양자내성암호(PQC) 전환이 보안·네트워크 장비 시장의 새로운 성장 변수로 떠오르고 있다. PQC는 양자컴퓨터의 연산 능력으로도 해독하기 어렵도록 설계한 차세대 암호 방식이다. 기존 암호체계를 전환하는 과정에서 방화벽·네트워크 장비의 성능 개선이나 교체가 필요해 업계는 통상 5~7년인 장비 교체 주기가 앞당겨질 것으로 보고 있다. 13일 업계에 따르면 팔로알토네트웍스·시스코·",
+      "published": "2026-12-13 07:00",
+      "logo_domain": "etnews.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
+      "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 출시 직후 개발자들로부터 좋은 반응을 얻고 있다. 전문 게임 엔진을 활용한 3D 게임 제작부터 전자회로 설계, 영상과 음악 분석에 이르기까지 다양한 활용 사례가 등장하며, AI에 맡길 수 있는 작업의 범위가 넓어졌다는 평가가 나온다.오픈AI가 11일(현지시간) GPT-6.3 아스트라를 출시한 이후 X와 레딧 등에는 새로운 모델을 활용한 실험 결과와 사용 후기가 잇따라 올라오고 있다. 깃허브에는 출시 이틀 만에 X에 공개된 활용 사례 1000여건을 모은 저장소도 등장했다.특히 화제를",
+      "published": "2026-12-13 18:20",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
+      "summary": "미국에서 AI 규제에 가장 적극적인 캘리포니아주가 AI의 재귀적 자기개선(RSI)을 제한하고 위험한 모델의 가동을 긴급 중단할 수 있는 제도 마련에 나섰다. 내년부터 AI로 인한 대규모 해고의 신고도 의무화하는 등 개빈 뉴섬 주지사가 퇴임을 앞두고 AI 규제에 속도를 내고 있다.캘리포니아 주정부는 11일(현지시간) 공식 발표를 통해 뉴섬 주지사가 올해 들어 다섯 번째 AI 관련 행정명령에 서명했다고 밝혔다.핵심은 AI가 스스로 더 강력한 모델을 개발하는 재귀적 자기개선을 제한하고, 위험한 AI 모델의 가동을 긴급 중단할 수 있도록",
+      "published": "2026-12-13 18:15",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
+      "summary": "SK텔레콤이 초개인화 AI 추천 기술 연구로 세계적 AI 학회에서 잇따라 성과를 거뒀다.SKT는 고객 이용 이력이 부족해도 맞춤형 추천이 가능한 AI 기술과 여러 서비스의 이용 이력을 효과적으로 활용하는 AI 기술에 관한 논문이 각각 '뉴립스(NeurIPS) 2026'과 'CIKM 2026'에 채택됐다고 13일 밝혔다.지난 6~12일 호주 시드니에서 열린 뉴립스 2026에 채택된 기술은 '큐어(CURE)'이다. 기존 추천 모델은 특정 서비스 이용 이력이 없거나 적은 고객의 취향을 파악하는 데 한계가 있었지만, SKT는 여러 AI 에",
+      "published": "2026-12-13 18:05",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218394",
+      "summary": "소프트뱅크가 젠슨 황 엔비디아 CEO의 추천으로 투자한 데이터센터 기업을 인수 직후 되판 것으로 알려졌다. 앨리스 황과의 연관 가능성 때문으로, 엔비디아 AI 칩의 중국 밀수 파문이 글로벌 AI 인프라 투자에까지 영향을 미치고 있다.월스트리트저널(WSJ)은 11일(현지시간) 복수의 소식통을 인용해 소프트뱅크가 데이터센터 스타트업 스카이볼트(SkyVault)를 인수했다가 얼마 지나지 않아 기존 소유주에게 되팔았다고 전했다.이에 따르면 손정의 소프트뱅크 회장은 황 CEO로부터 스카이볼트의 사업 잠재력이 크다는 평가를 듣고 투자에 나섰다",
+      "published": "2026-12-13 18:03",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "AI타임즈",
+      "category": "IT 미디어",
+      "title": "[AI 모델 신작] 나이언틱의 피지컬 AI·구글의 실시간 음악 생성 모델 등 4종",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218391",
+      "summary": "■ 포켓몬 고' 개발사, 주말 이틀 만에 샌프란시스코 3D로 재현'포켓몬 고' 개발사 나이언틱에서 분리된 공간 지능 전문 나이언틱 스페이셜(Niantic Spatial)이 피지컬 AI 파운데이션 모델 '베가(Vega)'를 공개했다. 스마트폰 영상과 드론 사진, 라이다(LiDAR), 위성 이미지 등을 활용해 실제 크기와 거리를 반영한 3D 공간을 재구성하는 모델이다.기존 기술 대비 공간 재구성 속도는 평균 15배, 도시 규모에서는 500배 이상 빨라졌다. 실제로 항공 사진과 지상 촬영 이미지를 활용해 샌프란시스코의 거리를 세밀하게 묘",
+      "published": "2026-12-13 16:32",
+      "logo_domain": "aitimes.com"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개",
+      "url": "https://byline.network/2026/12/12-684/",
+      "summary": "오픈AI는 코딩·시각 디자인·전문 업무 성능을 높이고 오디오와 영상까지 직접 이해하는 프론티어 모델 ‘GPT-6.3 아스트라(Astra)’를 12일 공개했다. 이전의 GPT-6.2 아스트라는 오픈AI의 실적에 악영향을 줬다. 이에 오픈AI는 AI 모델의 발전 속도를 제한해야 한다고 주장해왔지만, 24일 만에 새로운 플래그십 모델을 내놨다.",
+      "published": "2026-12-12 00:13",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "에임인텔리전스 “2027년 핵심 타깃은 피지컬 AI 보안”",
+      "url": "https://byline.network/2026/12/11-750/",
+      "summary": "인공지능(AI)이 로봇에 탑재되면서 보안의 점검 범위도 넓어지고 있다. 김하늘 에임인텔리전스 최고운영책임자(COO)는 바이라인네트워크와의 인터뷰에서 내년 연구개발의 핵심 대상으로 로봇을 꼽고, 피지컬 AI 보안 사업을 확대하고 있다고 밝혔다. 피지컬 AI는 주변 환경을 인식하고 판단해 물리적인 행동을 수행하는 AI다. AI 보안 기업으로 시작한 에임인텔리전스는 AI 모델의 취약점을 찾고 위험한 응답을 막는 기존 사업을 로봇으로 확장하고 있다. 로봇이 고객에게 공급되기 전 공격을 재현해 취약점을 찾는 ‘레드티밍(Red Teaming)’부터 사업 기회를 확보한다는 구상이다.",
+      "published": "2026-12-11 08:33",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "매달 AI 토큰비 30억원 쓰던 뉴타닉스, AI 비용 어떻게 줄였나",
+      "url": "https://byline.network/2026/12/7-550/",
+      "summary": "한 달에 약 1조개의 인공지능(AI) 토큰을 사용하는 기업이 있다. 외부 AI 모델 이용에만 매달 25~30억원을 지출했다. 프롬프트 관리부터 저렴한 AI 모델 활용까지 여러 방법으로 비용 절감을 시도했지만 해결책이 되지는 못했다. 결국 기업은 2000만달러를 투자해 자체 AI 인프라를 구축했다. 하이브리드 멀티클라우드 컴퓨팅 기업 뉴타닉스 사례다.",
+      "published": "2026-12-11 08:25",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "[리뷰] PS5 없이 PS5 게임을 즐기는 방법",
+      "url": "https://byline.network/2026/12/11-748/",
+      "summary": "플레이스테이션5(PS5) 게임 경험을 휴대용 게임기로 즐긴다. 클라우드 게이밍 서비스를 통해 최신 대작부터 고전 게임까지 수천 가지 게임을 이용하고 듀얼센스 특유의 조작감까지 느낄 수 있다. 대형 TV나 콘솔 기기가 없어도 된다. 소니인터랙티브엔터테인먼트(SIE)가 최근 새롭게 내놓은 ‘플레이스테이션 포털’이면 충분하다. SIE는 지난 10일 새로운 PS 포털을 국내 출시했다.",
+      "published": "2026-12-11 08:05",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "바이라인네트워크",
+      "category": "IT 미디어",
+      "title": "[단독] 광명시 홈페이지 가면 고가 AI 모델이 공짜?…‘광쫀쿠’ 논란",
+      "url": "https://byline.network/2026/12/gm/",
+      "summary": "경기도 광명시 홈페이지가 고가의 생성형 인공지능(AI) 모델을 무료로 이용할 수 있는 통로로 주목받고 있다. 앤트로픽의 ‘클로드 페이블 5.2’와 오픈AI의 ‘GPT-6.2 아스트라’ 등 고성능 AI 모델을 무료로 이용할 수 있다는 사실이 온라인 커뮤니티를 통해 확산되면서 이용량이 급증했다. 온라인 커뮤니티에서는 ‘광쫀쿠’라는 별명까지 붙였다. 세금 낭비와 해킹 의혹까지 불거졌지만, 서비스를 공급하는 업체는 이를 전면 부인했다.",
+      "published": "2026-12-11 07:29",
+      "logo_domain": "byline.network"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개 ··· 멀티모달·전문 업무 역량 강화",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301172",
+      "summary": "[데이터넷] 오픈AI는 코딩과 시각 디자인, 전문 업무 수행 능력을 강화하고 오디오와 영상까지 직접 이해할 수 있는 차세대 프런티어 모델 ‘GPT-6.3 아스트라(GPT-6.3 Astra)’를 공개했다고 12일 밝혔다.GPT-6.3 아스트라는 복잡한 작업을 처음부터 끝까지 수행하는 능력과 사용자와의 협업 역량을 강화한 것이 특징이다. 사용자가 제공한 정보와 대화 맥락을 효과적으로 활용하고 의도와 피드백을 반영해 결과물을 개선할 수 있다.아스트라 모델 최초로 소리와 움직임을 직접 이해하는 기능도 갖췄다. 오픈AI는 챗GPT(ChatG",
+      "published": "2026-12-12 10:41",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "컬러풀, 888g 초경량 고성능 AI 노트북 ‘에포크 에어 14 SE’ 출시",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301168",
+      "summary": "[데이터넷] 컬러풀 테크놀로지는 888g의 초경량 무게에 휴대성과 스타일로 AI 작업 뿐만 아니라 일상 작업이 가능한 고성능 슬림형 AI 노트북 ‘에포크 에어(Epoch Air) 14 SE’를 출시했다.에포크 시리즈는 인텔 프로세서를 통해 AI 기능이 결합돼 우수한 성능을 갖추고 있을 분 아니라 세련된 라이트 골드 컬러 마감의 외형으로 일상에서 깔끔하고 현대적인 디자인을 선호하는 사용자에게 잘 어울린다.뛰어난 전력 효율과 일상 업무, 사무용 성능을 갖춘 최대 4.4GHz 클럭의 최신 인텔 코어 5 프로세서 315가 탑재됐고, 최대",
+      "published": "2026-12-11 18:20",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "STX엔진·ABB, ‘비상발전기·UPS’ 통합 기술로 AIDC 전력 시장 개척",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301167",
+      "summary": "[데이터넷] STX엔진은 ABB코리아와 AI 데이터센터(AIDC)용 엔진 비상발전기(EDG)와 고압 무정전전원장치(UPS)를 결합한 통합 솔루션의 기술 연계를 위한 양해각서(MOU)를 체결했다고 밝혔다.AIDC는 고밀도 서버가 24시간 가동되는 만큼 정전 시에도 전력 공급이 끊기지 않는 비상전원 체계가 중요하다. 이에 STX엔진의 EDG 기술과 ABB의 고압 UPS 기술을 바탕으로 안정적이고 효율적인 비상전원 공급을 위한 기술 협력과 함께 국내 AIDC 시장에서의 사업 기회 모색에도 나설 계획이다.STX엔진 관계자는 “엔진 및 발전",
+      "published": "2026-12-11 17:27",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "디플리, 장관상·경찰청장상 수상 ··· 음향 AI 기술력 입증",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301165",
+      "summary": "[데이터넷] 디플리(대표 이수지)는 한국첨단안전산업협회가 주최한 ‘2026 첨단안전산업인의 밤’에서 산업통상부 장관상과 경찰청장상을 동시에 수상했다고 11일 밝혔다.디플리는 자체 개발한 산업·공공안전용 음향 AI 솔루션 ‘리슨 AI(Listen AI)’의 기술성과 사업성을 인정받았다. ‘첨단안전산업 제품 및 기술대상’ 부문에서 산업통상부 장관상을, 안전(치안) 분야 연구개발 부문에서 최우수상인 경찰청장상을 받았다.서울 삼성동에서 열린 행사에는 산업통상부·행정안전부 등 유관부처와 기관·기업 관계자 및 수상자 200여 명이 참석했다.리",
+      "published": "2026-12-11 17:07",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "데이터넷",
+      "category": "IT 미디어",
+      "title": "제논, 공모가 8000원 확정 ··· 매출 300억 눈앞",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301164",
+      "summary": "[데이터넷] 생성형 AI 솔루션 전문기업 제논(대표 고석태)은 국내외 기관투자자를 대상으로 수요예측을 진행해 최종 공모가를 주당 8000원으로 확정했다고 밝혔다.지난 3일부터 9일까지 진행된 수요예측에는 국내외 431개 기관이 참여해 65.5대 1의 경쟁률을 기록했다. 확정 공모가 기준 총 공모금액은 약 140.8억원, 상장 후 예상 시가총액은 약 1,111.8억원이다.제논은 외형 성장과 수익성 개선을 동시에 이뤄내며 올해 1월부터 11월까지 누적 매출은 K-IFRS 연결 기준 270.9억원으로 지난해 연간 매출액(117.4억원)의",
+      "published": "2026-12-11 16:58",
+      "logo_domain": "datanet.co.kr"
+    },
+    {
+      "source": "삼일PwC",
+      "category": "컨설팅펌",
+      "title": "삼일PwC “K-뷰티 글로벌 확장, 이제는 재무 전략이 승부처”",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42Nm5leHRBSVFYMkJCcGtJMmoyZXpwSTd0RlR6enRiM2s1MTZUQWFrQllTa25udmhpQjktMEF5Vm5oalBPa0R3QnEzamJha2RrOE04VEVwbEpoeXFLT08xdFlsbTRnWTl2?oc=5",
+      "summary": "삼일PwC “K-뷰티 글로벌 확장, 이제는 재무 전략이 승부처” PwC",
+      "published": "2026-12-11 12:47",
+      "logo_domain": "pwc.com"
+    },
+    {
+      "source": "삼일PwC",
+      "category": "컨설팅펌",
+      "title": "삼일PwC, 다국적 기업 위한 ‘인바운드 비즈니스 전담팀’ 출범",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LdzFXUS1PQm03QnVfOFFILTdyLUpCZE5DODBMcHhDTHZRTkpPSFJQeHMtRFVRTlJFYWZQY01hZWFvdmJHclBZaTkwSngtNUhsaGpibWluaHRPNWJYazB3eHJ3eWZXZkV5?oc=5",
+      "summary": "삼일PwC, 다국적 기업 위한 ‘인바운드 비즈니스 전담팀’ 출범 PwC",
+      "published": "2026-12-11 12:47",
+      "logo_domain": "pwc.com"
+    },
+    {
+      "source": "삼일PwC",
+      "category": "컨설팅펌",
+      "title": "미래산업 리포트 2027",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSTXVFdmhOODNvdVBHWmVzMkR4dEhTMENwb1JCXzhFcndNdUJPbjZTSHVaVlc0ZXYyWVJZdzI5MFZDRWJHajFUNlEwSV9YS09fR244UDV1YnoySlJ2S2VFclNHUWU3bTluWWxfazRJS0JpTGs?oc=5",
+      "summary": "미래산업 리포트 2027 PwC",
+      "published": "2026-12-11 11:37",
+      "logo_domain": "pwc.com"
+    },
+    {
+      "source": "삼일PwC",
+      "category": "컨설팅펌",
+      "title": "2027년 국내외 경제전망",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSmJ4dVdETnM5b080a1l5RDd4YUFiRWc1YzEwZGU1cDE0cG0wOHlLSkdDUXJPeU4xcG9Lbzd0eEhBUURuSFJoc0dVS3p3Snd1Um9EdTh2YmZWenc0aGh4WG9USzdmS0FNLVJsZm9oZW1aY1k5a0E0UWtfejJIWDNyVHEzWFIzNHFFMVE?oc=5",
+      "summary": "2027년 국내외 경제전망 PwC",
+      "published": "2026-12-11 08:00",
+      "logo_domain": "pwc.com"
+    },
+    {
+      "source": "삼일PwC",
+      "category": "컨설팅펌",
+      "title": "삼일PwC “원전 시장 확대…사업성 검증과 공급망 선점 병행해야”",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52aERaT1NuX0dyMURzV0EwbDBseTZRbzF2bTViZmxnZWdobUdneWR6ZTB0OFlOQW02MVZjSHpWNFFEZVFKYU0tbVg5YTVhajZFVWxBRjhoczRzdjlXaFh6c01JSmpWUQ?oc=5",
+      "summary": "삼일PwC “원전 시장 확대…사업성 검증과 공급망 선점 병행해야” PwC",
+      "published": "2026-12-11 04:49",
+      "logo_domain": "pwc.com"
+    },
+    {
+      "source": "삼정KPMG",
+      "category": "컨설팅펌",
+      "title": "Chatbot (감사자동화 챗봇)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zd1RoeURsVGtheXZySEtENzdhY2d2eTNnUllETDJZUlV6Q0Y3ZjVBV2YtNVV1MkxFWUFaV19ucUNyQ1FCaV9mNDVoSlRZWEU?oc=5",
+      "summary": "Chatbot (감사자동화 챗봇) kpmg.com",
+      "published": "2026-12-11 13:57",
+      "logo_domain": "kpmg.com"
+    },
+    {
+      "source": "삼정KPMG",
+      "category": "컨설팅펌",
+      "title": "저탄소 시장기회를 산업 성장으로: 히트펌프, 해상풍력, 전력망의 사업화 전략",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12dkFiRWlvNF9pYmFJSTgtbGlfVlFrZ0ZFaXV5MDRJRVdzUDdJel84N3c4aDhHVXRBMWFaOEtPMVM5NXg2YklvX0dmeFY4dWRpWmhUaUY1eklQaTlEZVJtZC1ibHpGdG1yejhRMW9Lc04?oc=5",
+      "summary": "저탄소 시장기회를 산업 성장으로: 히트펌프, 해상풍력, 전력망의 사업화 전략 kpmg.com",
+      "published": "2026-12-10 20:46",
+      "logo_domain": "kpmg.com"
+    },
+    {
+      "source": "삼정KPMG",
+      "category": "컨설팅펌",
+      "title": "KPMG \"글로벌 CEO가 꼽은 최대 리스크는 '사이버 보안'\"",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jR1NqMGpxcl9EakUxRGxyZlk0NkN3TjdmRktxeGxNcXZiaXF3Q082VlhlUEltYWhBVnExb1ZUZUQ4ckZhSE5OcThXblRwdjdlenVCQkNYRURXbTdaNWJfdHhsWTh0X194LWhSZnN1Q3FkVlgzOGc?oc=5",
+      "summary": "KPMG \"글로벌 CEO가 꼽은 최대 리스크는 '사이버 보안'\" kpmg.com",
+      "published": "2026-12-10 11:53",
+      "logo_domain": "kpmg.com"
+    },
+    {
+      "source": "삼정KPMG",
+      "category": "컨설팅펌",
+      "title": "삼정KPMG, 17일 저탄소 전환 세미나 개최…신규 사업·투자 기회 모색",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1meXdOQldtSTRXaFEwdmxCNk0yZVdOMC1QbHlBRmZhaGhGLTVHQ1dZelZoRUEzYk1rdTBwQ29pWTBGOV9zVElFVF9WTFh5RnJzeTh3c3ZDMWdTRFRFdWNhcjJxRmpyOC1SN1hmVlUxMzhOcmV0TWFPLVFrd3NiUQ?oc=5",
+      "summary": "삼정KPMG, 17일 저탄소 전환 세미나 개최…신규 사업·투자 기회 모색 kpmg.com",
+      "published": "2026-12-10 11:53",
+      "logo_domain": "kpmg.com"
+    },
+    {
+      "source": "삼정KPMG",
+      "category": "컨설팅펌",
+      "title": "2026 글로벌 CEO 설문조사 리포트",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uV3BGYXliVWJNLVVQdklXVW4yR2U5eG9NcDZZUFRBZmI1ZWprRkdhUUViWHhsa1NuVnZoNEJad2ZkaU53eXFBYWtpakNrWjdoc3I5TElqcnhhVEFxemkwS0JVWFI?oc=5",
+      "summary": "2026 글로벌 CEO 설문조사 리포트 kpmg.com",
+      "published": "2026-12-10 06:51",
+      "logo_domain": "kpmg.com"
+    },
+    {
+      "source": "딜로이트 안진",
+      "category": "컨설팅펌",
+      "title": "연준, 2027년 상반기 내 긴축 완료 후 관망 전환 예상",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWG1UVThhd1dCY1B1T3hGR3JkdWJfRl93MFlkNEdwWXY5aXRkanl4UkF6U2hqdmNFdk9FVTdVbWtiSkZ2Z0JYbndhaFhBajV0dWg3RDROTkVBRjlzWGxfdjJQVGxFWkFhei1WQnlTQVhZdU5lUERRaTlJQndnRC01SFdCWmppblFvR25HMHhaZ28?oc=5",
+      "summary": "연준, 2027년 상반기 내 긴축 완료 후 관망 전환 예상 Deloitte",
+      "published": "2026-12-11 05:09",
+      "logo_domain": "deloitte.com"
+    },
+    {
+      "source": "딜로이트 안진",
+      "category": "컨설팅펌",
+      "title": "딜로이트 안진, 농협중앙회 전남지역본부와 목포 성덕원에 연말 나눔",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92cEN1X1gxbFBjeEVORnJLWHctSHJXZnFHczZqdzY3MFJvM3lYWnllQ1NnZGxYOS1uQVBtSWZMdnc3V2xBWXNBckl2SDRGOGRBZUhrRU92Ml9PTk4wcWNvUHhRbW5hbEdmTWVoQy02a29oR0xvcFFRZw?oc=5",
+      "summary": "딜로이트 안진, 농협중앙회 전남지역본부와 목포 성덕원에 연말 나눔 Deloitte",
+      "published": "2026-12-10 05:11",
+      "logo_domain": "deloitte.com"
+    },
+    {
+      "source": "딜로이트 안진",
+      "category": "컨설팅펌",
+      "title": "한국 딜로이트, 애플·MS·테슬라 이사회 비교 … “리더십 구조 달라도 감독 주체·권한 구체화해 독립성·실효성 높여”",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DNGYtQW0tMjZsT0QxS0tIeVFlc1lOMEQxa1RJbkVMbThLSnBLR2JlM3Bzc0xud1V3c0prRzNaT3pJdTVpd0xfWU1Dc1ljN3BpUklIaHNhRG1JOW95cTJUQkpTcGtaLWRFLXBxZGlxVkRWendpYm1FNA?oc=5",
+      "summary": "한국 딜로이트, 애플·MS·테슬라 이사회 비교 … “리더십 구조 달라도 감독 주체·권한 구체화해 독립성·실효성 높여” Deloitte",
+      "published": "2026-12-09 06:57",
+      "logo_domain": "deloitte.com"
+    },
+    {
+      "source": "딜로이트 안진",
+      "category": "컨설팅펌",
+      "title": "한국 딜로이트 그룹, “AI가 일터를 바꾸는 시대, 이사회는 기술 전환과 인적자본 함께 감독해야”",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hOGloeVRIWnlNUzBhMDlxQW12d1hUUm5QWE1MYkkwMngzVkI3MmpCWi1pRjNWSlpwY2RKcGpobXZ1bHdJYi1VMG5IZlhRcDBCODZNc3NiaFdIUnN0M3V0ZnpKZ0xLR0dxQzRBN3NzSXh4VkIydFlQYk1BU2tDejQ?oc=5",
+      "summary": "한국 딜로이트 그룹, “AI가 일터를 바꾸는 시대, 이사회는 기술 전환과 인적자본 함께 감독해야” Deloitte",
+      "published": "2026-12-07 04:38",
+      "logo_domain": "deloitte.com"
+    },
+    {
+      "source": "딜로이트 안진",
+      "category": "컨설팅펌",
+      "title": "한국 딜로이트 그룹, 2027년 국내 경제·일반산업 전망 보고서 발간",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jUE9VWERPUWdUbjNQYmlfOWJqN0JxWU94NmFINVhDcjRkS2J3ODZWeE5LYWtuNkQ2UzF1bndwdE5YT29VN2hiblR5MVp5QTQ5WjVIenk0Q2hndE4zRVlOSzhiSjNqTHhPdXJyckxXdlpDdUJVMndJTE1LRF9CdDg?oc=5",
+      "summary": "한국 딜로이트 그룹, 2027년 국내 경제·일반산업 전망 보고서 발간 Deloitte",
+      "published": "2026-12-04 08:00",
+      "logo_domain": "deloitte.com"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "[국제협력] 정부, 중남미 4개국에 협력사절단 파견…AI·디지털정부 협력 확대 - 코리아포스트 한글판",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85aHl4MXhveFkxa1pUTEozS280R3FjTFZIcDR2bGFlWlRGNUdqVlFNUXcwSkVzLTRtNlVyWjhDaWhVTUxScTVnMURueGJUcjJ4VTlTbVBpUV8zek9nNHVnbURlYzBrUDg3bGxLSFZR?oc=5",
+      "summary": "[국제협력] 정부, 중남미 4개국에 협력사절단 파견…AI·디지털정부 협력 확대 코리아포스트 한글판",
+      "published": "2026-12-13 04:10",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDOWVYZklrNnBUV1J1UFFiR0FEeXNSbV9uQjVDLWV6S09JMXdibS1XUUxmdEI5UkVBaThGRVRHYjdDVDhneW12WmJ0bUJubGxJRmc?oc=5",
+      "summary": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개 매일경제 마켓",
+      "published": "2026-12-13 03:00",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "NIA, 베트남 거점에 디지털 헬스케어·AI 심는다 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wVWpacUhaSVlMMEZ2dGt5QUFMM2oyYktubzdTVjRsSW9ZMGhFUFFQWjJIZnlfbkM5aGtuM3VaVmc2QzZhUjhEa3llT293cFY2Q3c?oc=5",
+      "summary": "NIA, 베트남 거점에 디지털 헬스케어·AI 심는다 매일경제 마켓",
+      "published": "2026-12-10 08:24",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "정부, 2.3조원 규모 ‘지역AX’ 본격화…제조 현장부터 농촌·경로당까지 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pRFBxT3JGYzh3Wmc0UnhkN0RJVWpVT2dLNkpBSWFRWkNFcTNIMkk0cjhqRVhxd3dDSnN6SGplelVxSTBvcVdGVkdHUmdkemRvSE9iLTlqdjY0Y2ItUEJvcTNmSTY?oc=5",
+      "summary": "정부, 2.3조원 규모 ‘지역AX’ 본격화…제조 현장부터 농촌·경로당까지 디지털데일리",
+      "published": "2026-12-10 05:00",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "NIA",
+      "category": "국내 연구기관",
+      "title": "강원대, AI디지털배움터 강사 역량 강화…교육 우수사례 공유 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10S2NXM3lGdjcydDVYM1JkUGtoeVcyLVB4eXVUU3FNdWc4alNQQThmcG4zajJoR1RCU3V2UDFhNzV5M3hRSy1oUTByY1h1UQ?oc=5",
+      "summary": "강원대, AI디지털배움터 강사 역량 강화…교육 우수사례 공유 전자신문",
+      "published": "2026-12-10 01:38",
+      "logo_domain": "nia.or.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "\"보안 전문가도 속을 뻔했다\"... AI가 바꾼 피싱의 세계 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xSS1qbXlNcXhwQ0FELUg5YXpFZ1Zra0NLOGlBX0FQOWVjODJLM1gwa3pudlRnMjItV1Z6Mk1WcXhCOW9WY1p5TmRFN1Z0a25hbjNPdktB?oc=5",
+      "summary": "\"보안 전문가도 속을 뻔했다\"... AI가 바꾼 피싱의 세계 지디넷코리아",
+      "published": "2026-12-13 09:30",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "펄어비스, '검은사막 모바일' 15일 신규 클래스 '에이전트' 추가 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05bVJWVnQtNnMwcEhnMUx0RHlQeHN0UUdyRElJRUF6YWxmRjZVWEo3bFJyX0Riai1kMFp0RVVfNUFOdE5tXzlOQ3ZQOXo4d3FRdjBhYjln?oc=5",
+      "summary": "펄어비스, '검은사막 모바일' 15일 신규 클래스 '에이전트' 추가 지디넷코리아",
+      "published": "2026-12-13 09:00",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Gak5rREk5d0tPMm1sMDlBbzROVFZUZVRGdDh0b3FEbTFObERLS0ZnZUNSU3k5TEw4RVZIaUpfSmlzWjE3M0dBU01jVmtJWHJBSDRObjBB?oc=5",
+      "summary": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다 지디넷코리아",
+      "published": "2026-12-13 06:47",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "中, GM 등 미국차 기업 불러 항의…美 중국차 판매 금지 반발 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aOWRRNmNvRW4xZzZhczMycEdTeDRTUDFnVFhESW1PQWJQRTBNZVBWWXdWUDBOTDRYejFjeGR4cjdudkxvNl9IcXZqTFhQaDJld1BvUFVn?oc=5",
+      "summary": "中, GM 등 미국차 기업 불러 항의…美 중국차 판매 금지 반발 지디넷코리아",
+      "published": "2026-12-13 03:32",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "지디넷코리아",
+      "category": "IT 미디어",
+      "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MdldIS25scXY3SUUzMUMzRDNBclREOGc0anlFT1hRZkJZd3JSSzJGSDNha0taRktadFRVeWF5X2hyREtVM3FFbnNGc0k5cktpb1E4Ti1n?oc=5",
+      "summary": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고 지디넷코리아",
+      "published": "2026-12-13 03:23",
+      "logo_domain": "zdnet.co.kr"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "LG TV로 인도 전통 문화 담은 예술 작품 만난다 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCdlRTaWJKb2RubEtIQTFITmNzMm5HQmlDVV9mQWVrMFdCWFZxejc4SGdGNjBEVWJqS1N1bk9QX2RxZ0NNcGdtbXY3Q1htcXViYzV3bGdjSlNzcmdWLVNiMUQ2NGpSUU55Y3dKTTFIaErSAXRBVV95cUxNVkU1bDh1VXY2dmhHd0o3UW1oeHFtNVgwYlV3d2xUVUJ3X0owcXFpcUZicy1aNDE4SkpRT0tUaWtGLVBkM01yZUlBdy1UbXZRVnZneXJHa0N3bTJMRlpDMWZmOWllSWd4N0lLYTVib0dCM2FLRg?oc=5",
+      "summary": "LG TV로 인도 전통 문화 담은 예술 작품 만난다 IT조선",
+      "published": "2026-12-13 04:26",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "삼성전자, 16일 글로벌 전략협의회…‘에이전틱 AI’로 반등 모색 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MN3RNZUdiaVFIT3o3RUdLQzlYT25BT3FkRTFFazZLeHBqM09oQ2YtcGlmVE4zUnQyb1pZWktwdFh2dEIwWlJiQUxkMTRDNGYyeEc5Rk9UbTZBQ3Z0ZzlESzEzeDN6VHZGRnh4VlRIclHSAXRBVV95cUxQelhxOVVpbjdDZk9hS3FsZ2I3YlczNUladm5hSEtsd1JQczdOcE9ncm0wc1ZaUU1ZWUNoTU4zU0lKQXNoSHVFaHVwU3ZIMnlvemt5VjZ0aGZXbnhyM3oySEJGc2EwQXBLeFNyU09hY0E1NWN1bQ?oc=5",
+      "summary": "삼성전자, 16일 글로벌 전략협의회…‘에이전틱 AI’로 반등 모색 IT조선",
+      "published": "2026-12-13 01:56",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "조각투자 넘어 ETF·채권까지… 금투업계, 토큰증권 선점 경쟁 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DN3puMlBKajhWaU1oQkFSOXo0SXpLRGJTaFFLZnRoSU00OHRxNWVOVnBRdU5xTDdFNVZxYURtc2dFZXd1VEx4Ym5mY1phM1l4S3VTLTIwY2ozcEloX0xSdXhkYmVnUzlTc2FxUEh4a2_SAXRBVV95cUxOMWI3NGFnb1dERFc0d2Q1RUF5LUtBUURoSG5YbXZCZnNvSEhzYVEwUnVKdHY5Y2lobkREXzlHNGI2UUhJQ28xWHN2aEFlclJ1YWIwUVZ5bC1rX2JBVVJka2hOLUVhb2RULWdRdWRrUmhTZUlTVw?oc=5",
+      "summary": "조각투자 넘어 ETF·채권까지… 금투업계, 토큰증권 선점 경쟁 IT조선",
+      "published": "2026-12-12 23:00",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "가상 통신망서 사고 예측…‘디지털 트윈’으로 통신장애 잡는다 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yX09KeklOZE5LQktOUHU1Z3dUaEVZSTRIa28xQUJPYnFra2k4Y3lqMFhPMFQwWFlYLUVmZXIwWm9udWRqUGRRcFFiSXpvZkFmaG1Jb1hfQUpZa1hZYmpOZGhyNGsxY0NONlFYMmtKeU_SAXRBVV95cUxNN0pLVnFCVy1zZ2VIdVVhWHFwWXRyQ1RVbmR4eDBja0FUTjI5WUNUM2JETlBsMTdFcWI2RWVSYlhKbXQ5b20wSHJieUZaQ2VudFFjc2NvckpCUjhWejY2TjYtR0FDTHRHNFVsY3Jpd2RBcmtUcA?oc=5",
+      "summary": "가상 통신망서 사고 예측…‘디지털 트윈’으로 통신장애 잡는다 IT조선",
+      "published": "2026-12-12 21:00",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "IT조선",
+      "category": "IT 미디어",
+      "title": "BNK금융, 자회사 5곳 대표 후보 확정 - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1keGhfeWdwaEhHOUw5bGxPWWRyLXNXZ1VXQ0R0dUh6RS1rbEY3ZldNVXdSSTZrMnJKLVo5OVExQU13M1FyTDlaU1hybk5oR0lMa3FBUGpXMU04bXNKVkNwSVJuMG12d1FUYUkyWXd0Z0nSAXRBVV95cUxPOEhlbkxFNnJLMzR5YS1hYXlDRW1KQU5zSkJoVUQ2SVZUMHplT0xkT09DZ0ZVUU0zcy1mQ3JPS2VwN0ZQYk9nVl9UaWZIcGRNcDVETUFzMnE4Y1EtM1JpVmdGVkdnRDg0LV9KcmpLVFItY0JjcA?oc=5",
+      "summary": "BNK금융, 자회사 5곳 대표 후보 확정 IT조선",
+      "published": "2026-12-12 04:25",
+      "logo_domain": "it.chosun.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "왜 지금 Responsible AI는 기업 경영의 출발점이 될까요?",
+      "url": "https://www.ey.com/ko_kr/insights/consulting/why-responsible-ai-comes-first-in-business",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "한국 소비자는 AI를 어디까지 신뢰하고 있을까요?",
+      "url": "https://www.ey.com/ko_kr/insights/ai/how-far-do-korean-consumers-trust-ai",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "불확실성 속에서 향후 한국 CEO들은 어떠한 전략 과제를 추진할까요?",
+      "url": "https://www.ey.com/ko_kr/insights/ceo/2026-ceo-outlook-global-report",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "반도체 황금기, 한국 소부장의 성장 기회는 어디에 있을까요?",
+      "url": "https://www.ey.com/ko_kr/insights/technology/korea-semiconductor-supply-chain-opportunities",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "EY한영",
+      "category": "컨설팅펌",
+      "title": "금융 AI는 비용 절감을 넘어 어떻게 새로운 가치를 창출할 수 있을까요?",
+      "url": "https://www.ey.com/ko_kr/insights/financial-services/how-can-financial-ai-create-value-beyond-cost-savings",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "ey.com"
+    },
+    {
+      "source": "현대오토에버 GN",
+      "category": "한국 대기업",
+      "title": "[랜섬웨어, 볼모 잡힌 K산업②] 클라우드·AI가 넓혀준 해킹 통로 - www.ebn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83Z3pSLTFoV1hINFpxaUJDN3lEMnpLZVFmM3cwYUdCd3dSaFNvM0V3RkREdUVpTW4waWxjSGtLRk1DcUpYZUhfOEZETVY0T2VIa3JtN3JLaTF1dXprc1FwNkVyd2hMTVRh?oc=5",
+      "summary": "[랜섬웨어, 볼모 잡힌 K산업②] 클라우드·AI가 넓혀준 해킹 통로 www.ebn.co.kr",
+      "published": "2026-12-11 04:05",
+      "logo_domain": "hyundai-autoever.com"
+    },
+    {
+      "source": "현대오토에버 GN",
+      "category": "한국 대기업",
+      "title": "AI 데이터센터에 보안까지…삼성SDS·LG CNS 눈길 - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzdE1EWGc4OUI3ZlkybjRZSDY5UWotekhVY28tZTdLSnBkckV3WTdBc2VsQ1dod0NVZ1JkUkZNSFYtaHg4LV95VFJwNFZrQ1ItMmtZcklDZUcydw?oc=5",
+      "summary": "AI 데이터센터에 보안까지…삼성SDS·LG CNS 눈길 한국경제",
+      "published": "2026-12-08 07:14",
+      "logo_domain": "hyundai-autoever.com"
+    },
+    {
+      "source": "현대오토에버 GN",
+      "category": "한국 대기업",
+      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 4일) - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44Y093UE52NzhmNk5BNmZkdmVSXzMzY2RJd1hGYllUcDhiZUFfTnRwX3BLZ1hhN01hbjFISnlVZHVlYWNwU3pDVThtN1hqbERISWYxQ3dyTkJyZw?oc=5",
+      "summary": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 4일) 한국경제",
+      "published": "2026-12-04 07:27",
+      "logo_domain": "hyundai-autoever.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "AI 공격의 진실: 기계의 속도로 뚫리고, 사람의 속도로 막는다 – 2026년 11월 연쇄 장애가 남긴 경고",
+      "url": "https://www.samsungsds.com/kr/insights/the-truth-about-ai-cyber-attacks.html",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "[Multi AI 시대의 소버린 AI 전략] ① 우리 회사의 AI는 누구 것인가?- 모델이 늘어날수록 커지는 AI 주권의 문제",
+      "url": "https://www.samsungsds.com/kr/insights/sovereign-ai-full-stack-part1.html",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "FDE의 부상: 엔터프라이즈 AI 도입 모델은 어떻게 바뀌고 있는가",
+      "url": "https://www.samsungsds.com/kr/insights/the-rise-of-the-forward-deployed-engineer.html",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "기업용 생성형 AI, 도입보다 운영이 어렵다",
+      "url": "https://www.samsungsds.com/kr/insights/enterprise-generative-ai-why-operation-is-harder-than-adoption.html",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "Samsung SDS 인사이트",
+      "category": "한국 대기업",
+      "title": "망분리 완화 이후, 안전한 금융 AI를 위한 보안 체계 재설계",
+      "url": "https://www.samsungsds.com/kr/insights/financial-ai-security-network-separation.html",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "samsungsds.com"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "2026년 가트너 10대 전략 기술 트렌드: 기업 운영의 중심으로 선 AI, 기업 생존 전략을 좌우할 핵심 기술은?",
+      "url": "https://www.skax.co.kr/insight/trend/3544",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "IMAGINE AX 2026 리뷰: AI를 쓰는 기업에서, AI가 일하는 기업으로",
+      "url": "https://www.skax.co.kr/insight/trend/3780",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "AI 인재 육성의 새로운 기준, AXgenticWire AI Talent Lab",
+      "url": "https://www.skax.co.kr/insight/trend/3782",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "SK AX, 에이전틱 AI 시대에 최적화된 AX 대표 브랜드 ‘AXgenticWire’ 런칭",
+      "url": "https://www.skax.co.kr/insight/trend/3676",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "SK AX",
+      "category": "한국 대기업",
+      "title": "CloudAI구글 Gemini 4 제품군으로 보는 기업의 업무별 AI 모델 채택 노하우",
+      "url": "https://www.skax.co.kr/insight/trend/3944",
+      "summary": "",
+      "published": "2026-12-13 18:54",
+      "logo_domain": "skax.co.kr"
+    },
+    {
+      "source": "에커튼파트너스",
+      "category": "한국 대기업",
+      "title": "[리포트 다운로드] ESG 공시 로드맵 확정: 3대 쟁점과 기업의 당면과제 | 11월 MI리포트",
+      "url": "https://www.ackerton.com/insightReport/view?bbsNo=150",
+      "summary": "",
+      "published": "2026-12-13 18:55",
+      "logo_domain": "ackerton.com"
+    },
+    {
+      "source": "에커튼파트너스",
+      "category": "한국 대기업",
+      "title": "[리포트 다운로드] AI 기반 SOP: AI Native 조직전환을 위한 업무 지식 체계화 | 11월 MI리포트",
+      "url": "https://www.ackerton.com/insightReport/view?bbsNo=149",
+      "summary": "",
+      "published": "2026-12-13 18:55",
+      "logo_domain": "ackerton.com"
+    },
+    {
+      "source": "에커튼파트너스",
+      "category": "한국 대기업",
+      "title": "[리포트 다운로드] SCM이 제공하는 경영 의사결정 Data 및 SCM 솔루션의 역할 | 11월 MI리포트",
+      "url": "https://www.ackerton.com/insightReport/view?bbsNo=148",
+      "summary": "",
+      "published": "2026-12-13 18:55",
+      "logo_domain": "ackerton.com"
+    },
+    {
+      "source": "에커튼파트너스",
+      "category": "한국 대기업",
+      "title": "[리포트 다운로드] 첨단 산업의 오픈이노베이션으로 보는 세상과 Insight | 11월 MI리포트",
+      "url": "https://www.ackerton.com/insightReport/view?bbsNo=147",
+      "summary": "",
+      "published": "2026-12-13 18:55",
+      "logo_domain": "ackerton.com"
+    }
+  ]
+}
