@@ -1,70 +1,225 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30 12:16",
- "week_start": "2026-12-24",
- "history_days": 259,
- "week_total": 190,
- "source_count": 14,
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31 12:26",
+ "week_start": "2026-12-25",
+ "history_days": 260,
+ "week_total": 180,
+ "source_count": 13,
  "series_labels": [
-  "10/08",
-  "10/15",
-  "10/22",
-  "10/29",
-  "11/05",
-  "11/12",
-  "11/19",
-  "11/26",
-  "12/03",
-  "12/10",
-  "12/17",
-  "12/24"
+  "10/09",
+  "10/16",
+  "10/23",
+  "10/30",
+  "11/06",
+  "11/13",
+  "11/20",
+  "11/27",
+  "12/04",
+  "12/11",
+  "12/18",
+  "12/25"
  ],
  "top": [
   "security",
   "finance",
-  "talent"
+  "agent"
  ],
- "new_keywords": [],
+ "new_keywords": [
+  "ai 기본법"
+ ],
  "topics": [
   {
    "id": "security",
    "name": "사이버보안",
-   "count": 36,
-   "baseline_avg": 29.8,
-   "growth_pct": 62,
+   "count": 37,
+   "baseline_avg": 31.5,
+   "growth_pct": 63,
    "spread": 7,
    "sources": [
     "AI타임즈",
     "IT조선",
-    "Toss Tech",
+    "Samsung SDS 인사이트",
     "데이터넷",
     "바이라인네트워크",
     "전자신문",
     "지디넷코리아"
    ],
-   "score": 33.54,
+   "score": 33.76,
    "keywords": [
     "보안",
-    "유출",
     "해킹",
-    "개인정보",
-    "사이버"
+    "유출",
+    "사이버",
+    "개인정보"
    ],
    "series": [
-    1,
+    0,
+    3,
     2,
-    1,
-    17,
-    38,
-    23,
-    31,
-    31,
+    20,
+    37,
+    22,
+    30,
+    29,
+    39,
+    24,
     34,
-    27,
-    27,
-    36
+    37
    ],
    "articles": [
+    {
+     "title": "취약점 대응, 발견하고도 왜 늦어질까? 보안 위기 대응의 결정권 공백",
+     "url": "https://www.samsungsds.com/kr/insights/cybersecurity-vulnerability-response-decision-authority.html",
+     "source": "Samsung SDS 인사이트",
+     "category": "한국 대기업",
+     "summary": "",
+     "date": "2026-12-31",
+     "logo_domain": "samsungsds.com",
+     "topics": [
+      "security"
+     ]
+    },
+    {
+     "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입",
+     "url": "https://www.etnews.com/20261230000414",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "새해부터 제조 인공지능(AI) 분야 취업 희망자는 월 100만원의 교육훈련수당을 받고 기업에서 실무 경험도 쌓을 수 있게 된다. 공공 현장에는 AI 로봇 1400여대가 투입돼 순찰·경계 등 위험하거나 일손이 부족한 업무를 돕는다. 장보기부터 세금 상담, 보이스피싱 탐지까지 생활 전반에 공공 AI 서비스도 확대된다. 정부는 최근 '2027년부터 이렇게 달라집니다' 책자를 발간하며 이같이 밝혔다",
+     "date": "2026-12-31",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "ai-strategy",
+      "security",
+      "public",
+      "manufacturing",
+      "robotics"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑳] AI 보안 시장 선점 경쟁 격화 ··· 사이버 보안 기업 M&A 급증",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301805",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public",
+      "startup"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑲] 엔비디아 명과 암 ··· ‘포토닉스·루빈’ 진격과 젠슨 황 사임·복귀 파동",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301804",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 … 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 소버",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑱] 한국형 ‘AI 고속도로’ 본궤도 ··· ‘국가 AI 컴퓨팅센터’ 착공",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301803",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑰] 국산 NPU·네트워크, ‘K-AI 인프라’ 자립 시험대 올라",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301800",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑯] 생성형 AI, 영상 시안·편집에 적용 ··· 소재 검수까지 제작 공정 포함",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301798",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
+    {
+     "title": "평가위원 명단 유출 의혹 여전한데…시도·새올 수주전 주목 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81ODkxMDNfazhuZXNvbFRUV1d0OVYySHAxM3AyLVFxanE4Z2RqSW9XSnJSWHF2X0Jubkx5el9UblpwLUVoeWkxc1Z3RDBfOFNZcUt3Q2hB?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "평가위원 명단 유출 의혹 여전한데…시도·새올 수주전 주목 지디넷코리아",
+     "date": "2026-12-31",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "security"
+     ]
+    },
+    {
+     "title": "[2027 신년사] 손보협회장 “재무부담·해킹위협 커져… 대응 강화해야” - IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qekU5WHZ2NDZJVjFsS1I0MFZXclA3V1U4OEk0SHluc0xSczJyNmJFRmM1dG1RTlVhczRCdWFZRkFabjJqOVBpeHlZY3FYbG1ETlN3cFFWY3VOd2hvS3NVbUdFZko5TlEzNkUyNFZMbEbSAXRBVV95cUxOTkoydUtHOW5Edk4zQ21HU0Njd2R1OHNqQ1A5QkU0bVhmUlE0UmczWDktYm03SnVrQi1SVlo4bjJIdjY4aWs2NWoxTFk0Qmx3WlkxVko1NVZWWkVZNzlNNzBJMTIzWDJFZVduNEF4OUl3aHRnSQ?oc=5",
+     "source": "IT조선",
+     "category": "IT 미디어",
+     "summary": "[2027 신년사] 손보협회장 “재무부담·해킹위협 커져… 대응 강화해야” IT조선",
+     "date": "2026-12-31",
+     "logo_domain": "it.chosun.com",
+     "topics": [
+      "security"
+     ]
+    },
+    {
+     "title": "[2027 신년사] 은행연합회장 “AI 금융보안 강화·디지털자산 선제 대응” - IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55T1FsSGJYbDcyRkdJUHFsX1hkS3h2QUtxakxMV045MmNPMTRoRUNnTmg1eUNZS2lJUG9YWjdENG8yZW92aW90UWJkbUhUdXhKMDlxcjdnZTI4eDJEc1hZSE1iLVRjZmNrSXMyd2lHanXSAXRBVV95cUxOZktXSDdTdmFrOVVaOTJYUFVzc005XzhLc1BsX2c1MVFoZm9mamZLYWNFT1VPS2ptNmV3ZjMxNVkyZlNZTW5zVzYwMVVzWmFraVotcDBhcUEwT3dkMXh3NHdyOEtLZU8tTFVQRzRkemtXcnJBMw?oc=5",
+     "source": "IT조선",
+     "category": "IT 미디어",
+     "summary": "[2027 신년사] 은행연합회장 “AI 금융보안 강화·디지털자산 선제 대응” IT조선",
+     "date": "2026-12-31",
+     "logo_domain": "it.chosun.com",
+     "topics": [
+      "security",
+      "finance"
+     ]
+    },
     {
      "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
      "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
@@ -131,180 +286,88 @@
       "genai",
       "security"
      ]
-    },
-    {
-     "title": "오픈AI, 안전 문제 제기한 연구원에 승진 불이익 의혹...회사 측은 부인",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218960",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "오픈AI가 AI 모델의 안전성 문제를 제기한 연구원에게 승진 불이익을 주려 했다는 전직 연구원의 진술이 나왔다. 또 지난 7월 AI 에이전트의 허깅페이스 해킹 사고 이후 원인 조사도 부실하게 진행됐다는 주장이 나왔다.이 같은 내용은 지난 16일(현지시간) 미국 4개 주 법무장관이 주요 AI 기업을 상대로 제기한 소송에 제출된 전·현직 연구원들의 선서 진술서에 담겼다.전직 오픈AI 연구원 미키",
-     "date": "2026-12-29",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "genai",
-      "agent",
-      "security"
-     ]
-    },
-    {
-     "title": "“AI 공격 속도 못 따라가는 방어 체계 ··· AI SOC 전환 시급”",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301733",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 관세청, NHN페이코, 국내 주요 금융사와 대기업 계열사 등에서 AI를 활용한 것으로 의심되는 사이버 침해사고가 이어지고 있다. 해킹 피해를 입지 않은 곳을 찾아보기 어려울 정도로 사고 소식이 잇따르고 있다.해외도 상황은 다르지 않다. EU 집행위원회, 영국 노동연금부, 네덜란드 취약점공개기관, 미국 존디어·샤크닌자, 커넥트와이즈 등 여러 국가의 다양한 산업에서 AI를 악용한 공",
-     "date": "2026-12-29",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "security",
-      "finance",
-      "manufacturing"
-     ]
-    },
-    {
-     "title": "국정원, 2027년 사이버위협 5대 전망 발표 ··· AI 해킹 확산 경고",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301730",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 국가정보원이 2027년 사이버위협의 핵심 변수로 AI를 지목했다. AI가 공격과 방어 양측의 핵심 수단으로 자리 잡으면서 사이버위협이 구조적 변곡점에 진입했으며, 자율적으로 공격을 수행하는 AI와 AI 서비스 연계 취약점을 악용한 연쇄 침해가 현실화 될 것으로 보인다.국가 배후 조직, 정부·국가 핵심시설 노려국정원은 올해 사이버위협 동향을 분석하고 전문가 의견을 수렴해 ‘2026",
-     "date": "2026-12-29",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "security",
-      "public",
-      "talent"
-     ]
-    },
-    {
-     "title": "로앤컴퍼니 법률 AI ‘슈퍼로이어’, ISMS 인증 획득 ··· 정부 공인 보안 역량 입증",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301728",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 종합 리걸테크 기업 로앤컴퍼니(대표 김본환)는 국내 법률 AI로는 처음으로 ‘슈퍼로이어’가 정보보호 관리체계(ISMS) 인증을 획득했다고 밝혔다.슈퍼로이어는 법률전문가 대상의 상용 법률 AI 서비스로 차별화된 법률 데이터와 정확도 높은 답변 성능으로 빠르게 이용자를 확보하고 있다. 기업의 슈퍼로이어 도입도 확대되는 추세다. 올해 3분기 기준 계열사를 포함해 국내 20대 그룹사의 ",
-     "date": "2026-12-29",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "security",
-      "public"
-     ]
-    },
-    {
-     "title": "오뚜기도 콜센터 업체 해킹 피해…고객 개인정보 1621건 유출 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jbHRudHdIS01fT1VpTm5zLURKV2lBZjNiZzlNVThGR3JhN3lvZW44TUF3YkJpV1oyRjYwUVJYSXpyaDdtLUZpU2FNSkwtaF9KQU9FWFpB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "오뚜기도 콜센터 업체 해킹 피해…고객 개인정보 1621건 유출 지디넷코리아",
-     "date": "2026-12-29",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "security"
-     ]
-    },
-    {
-     "title": "구글도 '제미나이'의 암호 해독 연구 제한...인터넷 보안 위협 대응",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218907",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "구글이 최신 모델 '제미나이 카본'과 '제미나이 네온'에 암호 해독을 제한하는 안전장치를 도입했다. AI의 수학적 추론 능력이 빠르게 향상되면서 기존 인터넷 보안 체계를 위협할 가능성이 커지자, 앤트로픽과 오픈AI에 이어 구글도 대응에 나섰다.구글 딥마인드는 27일(현지시간) 공식 블로그를 통해 최신 제미나이 모델에 암호 분석 관련 안전장치를 적용하기 시작했다고 밝혔다.이에 따라 널리 사용되",
-     "date": "2026-12-28",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "security"
-     ]
-    },
-    {
-     "title": "제논·키페어, ‘양자내성암호 기반 차세대 AI 플랫폼’ 개발 맞손",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301685",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 생성형 AI 솔루션 전문기업 제논(대표 고석태)은 양자내성암호(PQC) 및 하드웨어 보안 전문기업 키페어(대표 이창근)와 PQC 기반 차세대 AI 플랫폼 공동 개발 및 사업화를 위한 전략적 업무협약(MOU)을 체결했다고 밝혔다.이번 협약은 제논의 기업용 AI 플랫폼·에이전트 기술에 키페어의 PQC 기술을 결합해 양자컴퓨팅 시대의 보안 위협에 선제적으로 대응하기 위해 추진됐다. 생",
-     "date": "2026-12-28",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "genai",
-      "agent",
-      "security",
-      "frontier"
-     ]
-    },
-    {
-     "title": "M83 자회사 피앤티링크, 국내 보안기업에 7년간 장비 공급 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xdm9Na2ZDSWg5UzZ1aXRqZ0hvOE5FZjU0RU9KUk5vYklaMlBNb3RjVDJtWEhxbGJmaWZpU1pVVTRGUTFwclJ5enhHbUJWcWVKU1pNYUNB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "M83 자회사 피앤티링크, 국내 보안기업에 7년간 장비 공급 지디넷코리아",
-     "date": "2026-12-28",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "security"
-     ]
-    },
-    {
-     "title": "SGA솔루션즈, 대통령 표창 수상...\"20여년간 보안 발전 노력 인정\" - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YVVBhdzh3WU1jend1eWJUUHk0S3B3RmRpaHlMcWxkOUUzZ3VEWUJGNmEtemZkd0o2V1dkU3NEVzR6NnRyQktjTS15Nno0MjdtZUJYaTZB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "SGA솔루션즈, 대통령 표창 수상...\"20여년간 보안 발전 노력 인정\" 지디넷코리아",
-     "date": "2026-12-28",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "security"
-     ]
-    },
-    {
-     "title": "[인사] 금융보안원 - IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fTThNOG9heFA1TlJoQXNBNE0yZ1laOWRjakt1V0Z5LURMQWtHUEdQRGZWcnhxZ0VlSjZrQ2trOGc5eWxRR2RxZWh4ekJPYlFzQjVrRFhTd1JIX2tOc3FTVEkxZWJNQ1pvSnQ3WkdTSGvSAXRBVV95cUxQWWVNUExKMlc2TEtxSV9TVG12cHllVExPUUFCX3ZqZjl2V1RmZWpCVDZSempVZm1INjd5VnVzcVRuaXE0V2pWdHQ1OXI4bzIwa1c5M2J3dFQ4cmhzZDZlTUVGajRDS1Z6UkRlajVLX2pVNXlzMA?oc=5",
-     "source": "IT조선",
-     "category": "IT 미디어",
-     "summary": "[인사] 금융보안원 IT조선",
-     "date": "2026-12-28",
-     "logo_domain": "it.chosun.com",
-     "topics": [
-      "security",
-      "finance"
-     ]
     }
    ]
   },
   {
    "id": "finance",
    "name": "금융 IT",
-   "count": 32,
-   "baseline_avg": 22.8,
-   "growth_pct": 72,
-   "spread": 8,
+   "count": 23,
+   "baseline_avg": 25.5,
+   "growth_pct": 29,
+   "spread": 7,
    "sources": [
     "AI타임즈",
     "IT조선",
-    "Toss Tech",
     "데이터넷",
-    "딜로이트 안진",
     "바이라인네트워크",
+    "삼정KPMG",
     "전자신문",
     "지디넷코리아"
    ],
-   "score": 32.74,
+   "score": 26.18,
    "keywords": [
-    "증권",
     "금융",
-    "결제",
+    "증권",
     "은행",
-    "디지털자산"
+    "디지털자산",
+    "결제"
    ],
    "series": [
     2,
     0,
     1,
-    10,
-    29,
-    19,
-    31,
+    13,
+    30,
     20,
+    29,
     17,
     21,
-    33,
-    32
+    26,
+    38,
+    23
    ],
    "articles": [
+    {
+     "title": "산업은행, 반도체·AIDC 등 메가프로젝트에 4조 특별자금 공급",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219049",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "한국산업은행이 반도체와 AI 데이터센터, 피지컬 AI 등 AI 산업과 지역 특화산업을 지원하기 위해 총 6조원 규모의 신규 대출상품을 내놓는다.산업은행은 내년 1월 4일 '메가프로젝트 특별자금'과 '5극3특 성장엔진 특별자금'을 출시한다고 30일 밝혔다. 잠재 성장률 반등과 경제 대도약을 위한 정부 주요정책을 적기 지원하기 위한 상품이다.메가프로젝트 특별자금은 총 4조원 규모로 정부가 지난 ",
+     "date": "2026-12-31",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "infra",
+      "public",
+      "finance",
+      "robotics"
+     ]
+    },
+    {
+     "title": "[2027 신년사] 은행연합회장 “AI 금융보안 강화·디지털자산 선제 대응” - IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55T1FsSGJYbDcyRkdJUHFsX1hkS3h2QUtxakxMV045MmNPMTRoRUNnTmg1eUNZS2lJUG9YWjdENG8yZW92aW90UWJkbUhUdXhKMDlxcjdnZTI4eDJEc1hZSE1iLVRjZmNrSXMyd2lHanXSAXRBVV95cUxOZktXSDdTdmFrOVVaOTJYUFVzc005XzhLc1BsX2c1MVFoZm9mamZLYWNFT1VPS2ptNmV3ZjMxNVkyZlNZTW5zVzYwMVVzWmFraVotcDBhcUEwT3dkMXh3NHdyOEtLZU8tTFVQRzRkemtXcnJBMw?oc=5",
+     "source": "IT조선",
+     "category": "IT 미디어",
+     "summary": "[2027 신년사] 은행연합회장 “AI 금융보안 강화·디지털자산 선제 대응” IT조선",
+     "date": "2026-12-31",
+     "logo_domain": "it.chosun.com",
+     "topics": [
+      "security",
+      "finance"
+     ]
+    },
+    {
+     "title": "KT ‘이음큐브’, KTX 열차 조회부터 예매·결제까지 - IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UYzZBdWh6MEZvVlA3Y0N0dzR2UXNwWVhYc292c2RrTDdsamJKcm5mMlBpT3E0ZDJVdlpFZjZ0UkNBUktsNjhHeDdTckxRRmRFYjRUUjNqUW1DOHpGQUdjSnpkUGxWdnVEVmRHVlpNTDLSAXRBVV95cUxNY1FoR05oOUVoRGNaN2tHZy16aEdhem1BaUVzeF9USFJGOEZsNThZMlpiaHVKYk1pcWRsZ3VFV0lWWGI4Y0FnQkFnVmRuN3RvVDRDWWQ5TDZOdFVxTlB6WEZqQWpibFhncTZ2NjkwVWFpMzdERA?oc=5",
+     "source": "IT조선",
+     "category": "IT 미디어",
+     "summary": "KT ‘이음큐브’, KTX 열차 조회부터 예매·결제까지 IT조선",
+     "date": "2026-12-31",
+     "logo_domain": "it.chosun.com",
+     "topics": [
+      "finance"
+     ]
+    },
     {
      "title": "공정위, 네이버·두나무 결합 불허…아직 존재하지도 않는 스테이블코인 독점 우려(?)",
      "url": "https://byline.network/2026/12/1230-3/",
@@ -370,6 +433,19 @@
      ]
     },
     {
+     "title": "위메이드 매각 또 연기…中 자본에 경영권 이전 내년으로",
+     "url": "https://byline.network/2026/12/30-668/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "중국계 자본의 위메이드 인수 일정이 또다시 미뤄졌다. 당초 30일 인수대금 지급과 경영권 이전을 마무리할 예정이었지만 금융 관련 절차가 지연되면서 해를 넘기게 됐다.",
+     "date": "2026-12-30",
+     "logo_domain": "byline.network",
+     "topics": [
+      "finance",
+      "startup"
+     ]
+    },
+    {
      "title": "李, 새해 목표로 '국토균형발전'…“조직 이기주의에 흔들리지 말아야”",
      "url": "https://www.etnews.com/20261229000265",
      "source": "전자신문",
@@ -426,6 +502,19 @@
      ]
     },
     {
+     "title": "삼정KPMG \"전환금융 본격화…철강·석유화학 자금조달 길 넓어진다\"",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yT1ZSTTB3ci1UY3pwWWRvUUhTT2tzd1Q1bktFV0dWZG5LZ0ZONDlZOUVBN3ltTTU0dTFMV2l0LU80ajIxMkFFVHNaaU5lWTlRazR0SDBvci1YUmF3cXpXS3VKRTRRWkZ6SlBDQUd6VG9ybmdXOERfbnM0UWxRdw?oc=5",
+     "source": "삼정KPMG",
+     "category": "컨설팅펌",
+     "summary": "삼정KPMG \"전환금융 본격화…철강·석유화학 자금조달 길 넓어진다\" kpmg.com",
+     "date": "2026-12-28",
+     "logo_domain": "kpmg.com",
+     "topics": [
+      "public",
+      "finance"
+     ]
+    },
+    {
      "title": "인티큐브, 금융·공공 AX 시장 공략 박차",
      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301683",
      "source": "데이터넷",
@@ -441,113 +530,252 @@
       "public",
       "finance"
      ]
-    },
-    {
-     "title": "[인사] 금융보안원 - IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fTThNOG9heFA1TlJoQXNBNE0yZ1laOWRjakt1V0Z5LURMQWtHUEdQRGZWcnhxZ0VlSjZrQ2trOGc5eWxRR2RxZWh4ekJPYlFzQjVrRFhTd1JIX2tOc3FTVEkxZWJNQ1pvSnQ3WkdTSGvSAXRBVV95cUxQWWVNUExKMlc2TEtxSV9TVG12cHllVExPUUFCX3ZqZjl2V1RmZWpCVDZSempVZm1INjd5VnVzcVRuaXE0V2pWdHQ1OXI4bzIwa1c5M2J3dFQ4cmhzZDZlTUVGajRDS1Z6UkRlajVLX2pVNXlzMA?oc=5",
-     "source": "IT조선",
-     "category": "IT 미디어",
-     "summary": "[인사] 금융보안원 IT조선",
-     "date": "2026-12-28",
-     "logo_domain": "it.chosun.com",
-     "topics": [
-      "security",
-      "finance"
-     ]
-    },
-    {
-     "title": "공정위가 승인해도…네이버·두나무 결합 무산될 수 있는 이유",
-     "url": "https://byline.network/2026/12/1228-3/",
-     "source": "바이라인네트워크",
-     "category": "IT 미디어",
-     "summary": "네이버파이낸셜과 디지털자산거래소 업비트 운영사 두나무의 기업결합 심사 결과가 이달 말 나올 전망이다. 공정거래위원회가 1년 넘게 이어진 심사를 마무리하기로 하면서다. 업계에서는 경쟁 제한 우려를 해소하기 위한 시정조치를 전제로 한 조건부 승인 가능성이 거론된다. 다만 두나무의 주가와 실적이 기업결합 발표 당시보다 악화하면서 실제 거래가 계획대로 성사될지는 불확실하다는 관측도 나온다.",
-     "date": "2026-12-28",
-     "logo_domain": "byline.network",
-     "topics": [
-      "finance"
-     ]
-    },
-    {
-     "title": "[주간 리포트] 2026년 IT 산업 10대 뉴스",
-     "url": "https://byline.network/2026/12/28-713/",
-     "source": "바이라인네트워크",
-     "category": "IT 미디어",
-     "summary": "바이라인 주간 프리미엄 트렌드 리포트 502호가 발간됐습니다. 이번 호 딥다이브에서는 바이라인네트워크가 꼽은 ‘2026년 IT 산업 10대 뉴스’를 다뤘습니다. 지난 한 주 동안 놓치지 말았어야 할 국내외 IT 이슈들이 무엇이 있었는지 ▲전기·전자 ▲인터넷·콘텐츠·게임 ▲커머스·물류 ▲디지털 금융 ▲AI·엔터프라이즈 IT ▲스타트업 등 분야별 핫토픽과 옐로스토리에서 확인하세요.",
-     "date": "2026-12-28",
-     "logo_domain": "byline.network",
-     "topics": [
-      "finance",
-      "manufacturing",
-      "cx",
-      "startup"
-     ]
-    },
-    {
-     "title": "[토큰증권 시대①] 삼성전자 주식도 토큰증권이 될 수 있을까",
-     "url": "https://byline.network/2026/12/1224-4/",
-     "source": "바이라인네트워크",
-     "category": "IT 미디어",
-     "summary": "토큰증권은 주식·채권·수익증권 등 자본시장법상 증권의 권리 정보를 블록체인 기반 분산원장에 기록해 발행하고 관리하는 형태다. 기존 전자증권이 전자등록기관과 계좌관리기관의 전산시스템을 통해 관리되는 것과 달리, 토큰증권은 여러 참여기관이 분산원장을 통해 증권 정보를 공동으로 기록·관리한다. STO(Security Token Offering)는 이 같은 방식으로 토큰증권을 발행하는 것을 뜻한다.",
-     "date": "2026-12-27",
-     "logo_domain": "byline.network",
-     "topics": [
-      "security",
-      "finance",
-      "frontier"
-     ]
-    },
-    {
-     "title": "\"두 달 내 해킹 통로 찾아라\"… 증권사에 떨어진 '미션 임파서블' - IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmMUhpblF6LW1iMURTRGxRazVweWdGcDNEaVlLZk83NUxIekFyMllJUmRRV3JnZjZzbWFxQ25IYl9iREhzWlBzanZpRTUwOVBOYjFCcDkyLU0ySGdZcmpha3JlUEFLRXYzN1ZCUG5DU1PSAXRBVV95cUxPbUUyR28wZlFrQ3pnN0hQRTRyeG5oYUJQUDRZRXY4SVlFMlRZTEFYRTQxc3VFSVlSdW5ENWo0c25uSk5Mby1ZRUdYNzhPcGdXNUVUdE96anZ3bURqZzZ0WUI5eFlOVVRIbHhhSE5ZVmhoVmdaTQ?oc=5",
-     "source": "IT조선",
-     "category": "IT 미디어",
-     "summary": "\"두 달 내 해킹 통로 찾아라\"… 증권사에 떨어진 '미션 임파서블' IT조선",
-     "date": "2026-12-27",
-     "logo_domain": "it.chosun.com",
-     "topics": [
-      "security",
-      "finance"
-     ]
     }
    ]
   },
   {
    "id": "ai-strategy",
    "name": "AI 전략·도입",
-   "count": 26,
-   "baseline_avg": 35.0,
-   "growth_pct": -7,
-   "spread": 6,
+   "count": 32,
+   "baseline_avg": 35.5,
+   "growth_pct": 2,
+   "spread": 7,
    "sources": [
     "AI타임즈",
     "IT조선",
     "NIA",
-    "SK AX",
     "데이터넷",
+    "바이라인네트워크",
+    "전자신문",
     "지디넷코리아"
    ],
-   "score": 23.86,
+   "score": 25.94,
    "keywords": [
     "ai",
     "ax",
+    "ai 기본법",
     "ai 도입",
-    "ai 전략"
+    "ai 전환"
    ],
    "series": [
-    4,
-    7,
+    6,
+    6,
     8,
-    21,
+    27,
+    42,
+    34,
+    36,
+    24,
+    47,
     43,
-    32,
-    38,
-    26,
-    40,
-    44,
-    30,
-    26
+    28,
+    32
    ],
    "articles": [
+    {
+     "title": "AI에 쇼핑부터 연구개발까지 맡긴다…내년 핵심과제는 'AI 통제' - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIbmtOZmplYkNHSWJXR0lROXFhcEtBY3MzdHpjOFlrZzRlNW52aXQ5YTRocE5oWVR6dWNhZ3lKSTdBQzloa1VxNnFyN2xsNUE0VWc?oc=5",
+     "source": "NIA",
+     "category": "국내 연구기관",
+     "summary": "AI에 쇼핑부터 연구개발까지 맡긴다…내년 핵심과제는 'AI 통제' 매일경제 마켓",
+     "date": "2026-12-31",
+     "logo_domain": "nia.or.kr",
+     "topics": [
+      "ai-strategy"
+     ]
+    },
+    {
+     "title": "2027년은 'AI가 직접 일하는 해'…권한·책임 기준이 핵심 과제 - 뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kVjI3bkdmUzAxX0tqLWgzQUlLbFN5Z1h4WFhfQ1VvN0Q1ZHBuYVk0a255YlJ5YjFsMkdrVmZTeEhaS195NW9KNk01STJFbW5hS2JQbExtQzlBUTlncFdBTNIBeEFVX3lxTE43ekRqR2ViRlpOaFBhaUo2YTE1NEViVDMyOHp5MXZyRTgzcEVXS1NwRUdSQmxfdEpSQlgwMjJPdEduWXllUEZKVWo5N2NfSk9ZWm9lRmN5b09HQ2pvTUZja1AyUUZIcVlseXhxblE0M2E4d0l1WlJpSg?oc=5",
+     "source": "NIA",
+     "category": "국내 연구기관",
+     "summary": "2027년은 'AI가 직접 일하는 해'…권한·책임 기준이 핵심 과제 뉴시스",
+     "date": "2026-12-31",
+     "logo_domain": "nia.or.kr",
+     "topics": [
+      "ai-strategy"
+     ]
+    },
+    {
+     "title": "돈 써도 효과 없다면 '퇴출'… 내년 AI 시장 가를 12가지 변수는? - 블로터",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YZkNXcUFWNkxVVFRFTnNNSFptTHBjYURtc2tsZVNrT0VVczhyWTZCVW5kQm1kdWJiZlBFNGdPM2RFSnhwRTBuQlgxUTFGUHdZYU1TRjk1czQ0RUpQN3QtcEVQX3ZFcHQy0gFsQVVfeXFMTWNsOGR0WTZFM2d3aTc3VDIwdGZRS1B4bVN2bDFTQkp6UUNjWE45UE9NdU90OTR1TFNWc3ZRNl9tYTNvY3M4aFNoRkF2cUdiSW9GZEdDQ0dMZmlxblMwLTNCWklBZlA0RGsyYjFE?oc=5",
+     "source": "NIA",
+     "category": "국내 연구기관",
+     "summary": "돈 써도 효과 없다면 '퇴출'… 내년 AI 시장 가를 12가지 변수는? 블로터",
+     "date": "2026-12-31",
+     "logo_domain": "nia.or.kr",
+     "topics": [
+      "ai-strategy"
+     ]
+    },
+    {
+     "title": "“머스크의 AI '그록', 1년 넘게 '클로드'에 배웠다”… 스페이스X 주가 '출렁'",
+     "url": "https://www.etnews.com/20261231000061",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "일론 머스크가 이끄는 스페이스X의 엔지니어들이 경쟁사 앤트로픽의 인공지능(AI) 챗봇 '클로드'를 몰래 활용해 자체 AI 챗봇 '그록'을 학습시킨 사실이 알려지면서 주가가 하락했다. 30일(현지시간) 뉴욕증시에서 스페이스X(NASDAQ: SPCX)는 전 거래일 대비 2.27% 하락한 151.00달러에 거래됐다. 장중 한때 148.91달러까지 밀리며 3% 넘게 하락하기도 했다. 이날 하락은 그",
+     "date": "2026-12-31",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "ai-strategy"
+     ]
+    },
+    {
+     "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입",
+     "url": "https://www.etnews.com/20261230000414",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "새해부터 제조 인공지능(AI) 분야 취업 희망자는 월 100만원의 교육훈련수당을 받고 기업에서 실무 경험도 쌓을 수 있게 된다. 공공 현장에는 AI 로봇 1400여대가 투입돼 순찰·경계 등 위험하거나 일손이 부족한 업무를 돕는다. 장보기부터 세금 상담, 보이스피싱 탐지까지 생활 전반에 공공 AI 서비스도 확대된다. 정부는 최근 '2027년부터 이렇게 달라집니다' 책자를 발간하며 이같이 밝혔다",
+     "date": "2026-12-31",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "ai-strategy",
+      "security",
+      "public",
+      "manufacturing",
+      "robotics"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑳] AI 보안 시장 선점 경쟁 격화 ··· 사이버 보안 기업 M&A 급증",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301805",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public",
+      "startup"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑲] 엔비디아 명과 암 ··· ‘포토닉스·루빈’ 진격과 젠슨 황 사임·복귀 파동",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301804",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 … 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 소버",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑱] 한국형 ‘AI 고속도로’ 본궤도 ··· ‘국가 AI 컴퓨팅센터’ 착공",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301803",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑰] 국산 NPU·네트워크, ‘K-AI 인프라’ 자립 시험대 올라",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301800",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑯] 생성형 AI, 영상 시안·편집에 적용 ··· 소재 검수까지 제작 공정 포함",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301798",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
+    {
+     "title": "\"제조AX, 아직 60점 수준\"…매출·이익·경쟁력으로 증명해야 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93SHowWW1oSV9wc2RrT3ZidkJZSDRoQ3Z4OHZ6V0F3eEx2WkwxYkJRWW9TU1hvZnAzVHZOTV95UVJxS0haZXZjZUdGRmpWZkdHZy1aZURB?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "\"제조AX, 아직 60점 수준\"…매출·이익·경쟁력으로 증명해야 지디넷코리아",
+     "date": "2026-12-31",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "ai-strategy",
+      "manufacturing"
+     ]
+    },
+    {
+     "title": "문체부 예산 9조원 시대…AI가 K콘텐츠 성장 공식 바꾼다 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETElQMzN2SnVrRHRVOHh4clpuYmRTTVY1dWVXYklfVVRoNlhlVThvT25UWVpKMmNMZDZMMEsyT0M2aG01MEpqbDJ2VjJITGdDd1ZhSDNB?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "문체부 예산 9조원 시대…AI가 K콘텐츠 성장 공식 바꾼다 지디넷코리아",
+     "date": "2026-12-31",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "ai-strategy"
+     ]
+    },
+    {
+     "title": "AI 향료 경매와 EU 알레르겐 규제가 바꾸는 향수산업 [이선미의 퍼퓸테크] - IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTYmFZSkIzdnhqNF9kNVhMdjRQN0hwVnNyNkdUUUQ2UnpiRjRETUlSamR4dlBGSWN2bUo4U2FQV01DUEo5dGw3WGJtVjF4UDhiOGhiS3dFaExHdG0tVERGN2JRRmY5VUtQTU5lWHF3Z3TSAXRBVV95cUxNaDdlcTBjOFE3Y0E1UzFabEVYYzEyYk4xOTJRSU5FYTBqbU5aUzVsUC1PVFVOOWh4d1pYdWwzc2VmVFR6RGVRRnA3NHVLdnRiUzZDVE1HQnQ2bjJOQ0tFaTBmOEZWeFE4aVFLSzNFR0xObmpLQw?oc=5",
+     "source": "IT조선",
+     "category": "IT 미디어",
+     "summary": "AI 향료 경매와 EU 알레르겐 규제가 바꾸는 향수산업 [이선미의 퍼퓸테크] IT조선",
+     "date": "2026-12-31",
+     "logo_domain": "it.chosun.com",
+     "topics": [
+      "ai-strategy"
+     ]
+    },
+    {
+     "title": "정부, 내년 GPU 3만3000장 배분…프론티어AI에 8000장",
+     "url": "https://byline.network/2026/12/30-665/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "정부가 내년 엔비디아 B200 GPU 기준으로 3만3000장 규모의 AI 컴퓨팅 자원을 국내 산업계·학계·연구계와 정부 AI 사업에 공급한다. 올해보다 2만4000장 늘었다. 프론티어 AI와 독자 AI 모델 개발에 1만3000장을 우선 배정하고, 중소기업과 스타트업의 GPU 이용료 부담을 낮춰 산업 전반의 AI 전환(AX)을 지원한다.",
+     "date": "2026-12-30",
+     "logo_domain": "byline.network",
+     "topics": [
+      "ai-strategy",
+      "infra",
+      "public",
+      "startup"
+     ]
+    },
     {
      "title": "일상 파고든 AI 교육…디지털배움터 이용자 159만명 돌파 - 데일리안",
      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT2FyekVPT292cFV0MU1zbzZpLTl2OHBHV2ZYWEJGQS1QeEZ5Z2lObHlEVkM3NUdmRlVoY001THFFNERlc1l1T2ZCQmIxaUM5ZkhsUE1zX1hGTklJR1UwdWdmSFdyVExVbWxocUNMQTB2WXRBbzlIZmtEd2ROcnJEcnV2NzlZZVE5X2cteXE0VFBYNjQ2ellhZ3A4cklUV091VWpPZDhUMkM1M0RNWWNkMzRlcUNtbkxWOC12bjRWMG5JX1ZnWUt5dGRLVkJ1cHB2eFhFNDRxb083OGlKN29TQnhaZk5iU0JfTHluN3F1NUphbjdVNk9XTGdGUzR0YVpxWUhIWFdNSG9qb2NjcEE?oc=5",
@@ -559,193 +787,19 @@
      "topics": [
       "ai-strategy"
      ]
-    },
-    {
-     "title": "AI디지털배움터 거점 69개소, 159만 명 교육 - 디지털포용뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlb2ZXVWZUS0U0V3BsX21DelNIX256Nmlzc1pUTEdmZFFjaWlUbUs3RTcxZy1DVlJDblc0UmJZSnQ3RFU2cWZKZHVBdkt4QQ?oc=5",
-     "source": "NIA",
-     "category": "국내 연구기관",
-     "summary": "AI디지털배움터 거점 69개소, 159만 명 교육 디지털포용뉴스",
-     "date": "2026-12-29",
-     "logo_domain": "nia.or.kr",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "AI가 쓰고 심사하는 논문...과학자들의 연구 방식도 닮아간다",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218966",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "과학자들이 AI로 논문을 작성하고 심사하는 일이 늘면서 AI가 선호하는 연구 방법을 사용하는 과학자들도 늘고 있다는 연구 결과가 나왔다. AI를 활용해 기존 과학 논문의 오류를 찾아내는 활동도 활발해지면서 과학 연구의 신뢰성을 둘러싼 새로운 논쟁이 벌어지고 있다.독일 포츠담대학교와 미국 펜실베이니아대학교 등의 국제 공동 연구진은 지난 18일(현지시간) 아카이브를 통해 2022~2026년 발표",
-     "date": "2026-12-29",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "엔백스, AI 한국어 교육 앱 '두말' 공개…중남미·아시아 시장 공략 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0TGVlam9GVzRveWs0S2c0WlQ5N0J2aXIxN1lQa3h4R1pPY0wyMlpUT29Sd0NhQ1hPZVNfUjVsdEdRd2YxejNxa0Y2VmVwUUhlSDBsa2ZR?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "엔백스, AI 한국어 교육 앱 '두말' 공개…중남미·아시아 시장 공략 지디넷코리아",
-     "date": "2026-12-29",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "피씨엔, 종합 AX 서비스 기업 전환 선언…기업공개 추진 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5UUZ2bkNkR1h0VV9MTi1MTlpYckluYTdqS1UxN1dVcXY3MnM0WWRPclJ3Qk9IcWZEc2IyUzRwdWEzdl9PanN5MUllOVlrYzFXVlpmSXln?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "피씨엔, 종합 AX 서비스 기업 전환 선언…기업공개 추진 지디넷코리아",
-     "date": "2026-12-29",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "인티큐브, 금융·공공 AX 시장 공략 박차",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301683",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] AI 및 컨택센터 전문기업 인티큐브(대표 조형석)는 사명 변경 이후 새롭게 출발한 첫해인 올해 금융권 대형 인프라 사업 수주와 AI 기술 사업화, 신규 서비스 출시 등 기존 사업과 신사업 전반에서 성과를 거뒀다고 밝혔다.인티큐브는 올해 약 110억원 규모의 신한카드 통신 인프라 고도화 사업 수주에 이어 KT ‘AI/IT 분야 우수 협력상’ 수상, 공식 IP 기반 AI 캐릭터 대화",
-     "date": "2026-12-28",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "agent",
-      "ai-strategy",
-      "cloud",
-      "dx",
-      "public",
-      "finance"
-     ]
-    },
-    {
-     "title": "새해 AI 이용료 줄인상에 과금체계까지 개편…기업 IT 예산 고민 깊어진다 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54Ml8xQVhLRW43ZmxDaC1DREtrMUgyMFowdENlYVFhQmREbFFDYXlPSGxzQkpRZmtiYWx1YU9Qa2xqVTBPbkxGc2NGNDlKXzNoZmI5bXRn?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "새해 AI 이용료 줄인상에 과금체계까지 개편…기업 IT 예산 고민 깊어진다 지디넷코리아",
-     "date": "2026-12-28",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "논문 100편으로 본 2026년, AI가 AI를 고치기 시작했다 [이승현의 AI 네이티브] - IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xOWZEMlBIM09aRFdLS1JwWkEwVE1HTHFXRl9hWGVZTkl1QlQwWVc3UzVyMUNpWFJzR293Sl9ILU0xVEVqMXZoZldLQllDUHI3VGRFWXNHY3M4TUp4RVg3cHRvUmtZaFcycVl3TWYyNXHSAXRBVV95cUxNM0I4bjI5Sm1PLWt5YUFPczVJeUZONWs0SmU2ZGx3eDJZREhVRFVrckU3MTBCdWZJcFlaTTh3cTdldUNWRzZlVmwxTW9XeG5RVEhwdldWSjNwUkpRYUE5NVNhZ29NVlR0M2RhWVZJbjdHeEdlRg?oc=5",
-     "source": "IT조선",
-     "category": "IT 미디어",
-     "summary": "논문 100편으로 본 2026년, AI가 AI를 고치기 시작했다 [이승현의 AI 네이티브] IT조선",
-     "date": "2026-12-28",
-     "logo_domain": "it.chosun.com",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QR21tbVFWMTVrRkp5QU9Ua084Smh5OTM2emRCbDA5YTd6dnlPdW83Zjh3ZnR4OFRYMmJkNUQ1a0NvZHhCXzJMNFFTSWFOVE9RdjFaU2VB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수 지디넷코리아",
-     "date": "2026-12-27",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "한컴유디엠, 광고 제작에 AI 도입…제작 시간 최대 85% 단축 - IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zaFBaQ05zYVZSQm1GZ1Z0ZTBGVFprZ0dQZXZtZ2Vxckh6c2dNb2Q3akY5ZjZuU05XMy1HUkQzbWEwdm1yaTJremZCekM5MG5md09RUGhDQmdvZmtobzFJSnZydVBheDhfSno0elFuVmvSAXRBVV95cUxORF92dWZjLUxZWjg0RG5VUkd5NERMQU0wSUFiSnhrTVpKZElXdjdMTnRmNmp3THdabFZBeFFfSGYyc1ZhazFFXzFuTUp0a0phRFdsZFBWcjVLU0NtU3VjWEo4Q3JYUUl4QUxNanUzWnhUVmJBRw?oc=5",
-     "source": "IT조선",
-     "category": "IT 미디어",
-     "summary": "한컴유디엠, 광고 제작에 AI 도입…제작 시간 최대 85% 단축 IT조선",
-     "date": "2026-12-27",
-     "logo_domain": "it.chosun.com",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "﻿2026년 AI의 빛과 그림자 [윤석빈의 Thinking] - IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWk5Zb00xeXJ3Slh1TFBxMmVjT2lkWXZFWENoMF9nRjBrdHA0MjBkNEZDN1puS0dKLVhYb2tvcG9nMWpFSkdZdVRuNk1kZ19TUTN3ODA0eHEzdWlFbG93ZWJTZWs4VXVqRWZpUU9FdVHSAXRBVV95cUxOVVA3TVJxblc2eUFscG1abEN2eTVpOW5QcHpKSG1MX0l2WGlmb00xZ01Ua2pSaFVDNmdET0otOExJQVU0RXlGSXM2THZjQy1VcXBlYmNHbjZxMWNTZ0JMNDAzWm1DamNJVDY0R195am8zTFdQcQ?oc=5",
-     "source": "IT조선",
-     "category": "IT 미디어",
-     "summary": "﻿2026년 AI의 빛과 그림자 [윤석빈의 Thinking] IT조선",
-     "date": "2026-12-27",
-     "logo_domain": "it.chosun.com",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218847",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "결심보다 먼저, 정산어느덧 12월의 마지막 주입니다. 서랍은 비우고, 새 수첩은 꺼냅니다. 옷은 정리하고, 새 옷은 걸어 둡니다. 비우는 일과 들이는 일이 한 방 안에서 섞이는 주말입니다. 그러다 잠시 숨을 고를 때면 수첩 첫 장에 이렇게 적어 봅니다. 올해는, 운동하기, 재테크 공부, AI 공부, 숏폼 줄이기, 잠 일찍 자기.그런데 그 목록을 가만히 들여다보면, 하고 싶어서라기보다 해야 할",
-     "date": "2026-12-26",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "미국 텍사스주에서 AI의 결혼과 재산 소유, 독립적인 계약 체결 등을 금지하는 법안이 발의됐다. AI가 인간처럼 자율적으로 행동하거나 실제로 의식을 갖추더라도 법적 인격을 인정하지 않고, 피해 발생 시 개인과 기업에 책임을 묻겠다는 취지다.텍사스주 의회에 따르면 공화당 소속 앤절라 팩스턴 주 상원의원은 지난 18일(현지시간) 'AI 책임법(AI Accountability Act)'으로 불리는",
-     "date": "2026-12-26",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "ai-strategy"
-     ]
-    },
-    {
-     "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "오픈AI가 '챗GPT'와 '코덱스'에 효과음과 배경음악, 음성 등을 생성하는 전용 AI 모델을 도입했다. 게임이나 애니메이션을 제작할 때 화면 속 움직임에 맞춰 여러 소리를 생성하고 배치할 수 있도록 한 것이다.오픈AI는 24일(현지시간) 개발자 공식 채널을 통해 챗GPT와 코덱스의 사운드 생성 기능을 업그레이드했다고 발표했다. 앞서 23일부터 유료 가입자를 대상으로 기능을 제공하기 시작했으",
-     "date": "2026-12-25",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "genai",
-      "ai-strategy",
-      "devops"
-     ]
-    },
-    {
-     "title": "AI가 바꾼 개발 생태계, 침체 벗어난 PC·콘솔 시장…K-게임 반등 기대 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WkpfSWpDdGNzZ3pmaFEyaUhOS28zcDNXWENGeFlQY3BrT1pHSWlVZ1g1Zkt2Zi1XeUdCRzNCNFduN1BKZ19PeVdIcmU5NXh6UGM5Umdn?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "AI가 바꾼 개발 생태계, 침체 벗어난 PC·콘솔 시장…K-게임 반등 기대 지디넷코리아",
-     "date": "2026-12-25",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "ai-strategy"
-     ]
     }
    ]
   },
   {
    "id": "agent",
    "name": "AI 에이전트",
-   "count": 20,
-   "baseline_avg": 25.0,
-   "growth_pct": 9,
-   "spread": 7,
+   "count": 25,
+   "baseline_avg": 23.5,
+   "growth_pct": 19,
+   "spread": 8,
    "sources": [
     "AI타임즈",
+    "NIA",
     "Naver D2",
     "데이터넷",
     "딜로이트 안진",
@@ -753,7 +807,7 @@
     "전자신문",
     "지디넷코리아"
    ],
-   "score": 23.58,
+   "score": 25.78,
    "keywords": [
     "에이전트",
     "ai 비서",
@@ -762,19 +816,145 @@
    ],
    "series": [
     1,
-    2,
+    1,
     3,
-    11,
-    25,
-    22,
+    19,
+    21,
     18,
-    24,
-    17,
+    27,
+    15,
     26,
-    33,
-    20
+    23,
+    30,
+    25
    ],
    "articles": [
+    {
+     "title": "한국지능정보사회진흥원, 2027년 AI 전망...‘에이전트 통제’ 핵심 과제로 - www.cwn.kr",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QRmNLZVVVOFZFYVJYY3Jia0ZkREcxQ3hvTEV4amM0LU9ZWXpRaVZ3bHRwR3J2LTBmcnZhVzRud2k4OU8tYnBId1FqSWc4OGVfT1FwbC1aT0VwOXNXQXRHS21B?oc=5",
+     "source": "NIA",
+     "category": "국내 연구기관",
+     "summary": "한국지능정보사회진흥원, 2027년 AI 전망...‘에이전트 통제’ 핵심 과제로 www.cwn.kr",
+     "date": "2026-12-31",
+     "logo_domain": "nia.or.kr",
+     "topics": [
+      "agent"
+     ]
+    },
+    {
+     "title": "NIA \"내년 AI 투자, 규모보다 성과…에이전트 신뢰 확보 관건\" - 디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Wbk5lbXRNUU1XTFRXZXI1dG9Td1E1WVM5djRuX3dsWjZYaTVTWE1KX2lZNGJndTdOTHR1SWs5ckxJYW5Gb3d6UDFndjVaRWJxWTh5WndueFJBNDBHSGFQZVNLa1FhZUJGRzdTby1BeHVSQjA?oc=5",
+     "source": "NIA",
+     "category": "국내 연구기관",
+     "summary": "NIA \"내년 AI 투자, 규모보다 성과…에이전트 신뢰 확보 관건\" 디지털투데이",
+     "date": "2026-12-31",
+     "logo_domain": "nia.or.kr",
+     "topics": [
+      "agent"
+     ]
+    },
+    {
+     "title": "\"매장 관리도 AI 비서에 맡겨\"...네이버 버드에 스마트플레이스 연동",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219046",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "네이버(대표 최수연)는 AI 비서 '버드(bird)'와 스마트플레이스 API를 연동해 플레이스 사업주의 매장 관리·운영 편의성을 높인다고 31일 밝혔다.이번 연동으로 플레이스 사업주는 버드와 대화만으로 업체 정보 등록·수정과 마케팅 활동, 주요 통계 확인 등 매장 운영 업무를 처리할 수 있다.리뷰 관리도 지원한다. 사업주가 \"요즘 우리 가게 리뷰 반응 어때?\"라고 물으면 버드가 플레이스의 리",
+     "date": "2026-12-31",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "agent",
+      "cx",
+      "devops"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑳] AI 보안 시장 선점 경쟁 격화 ··· 사이버 보안 기업 M&A 급증",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301805",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public",
+      "startup"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑲] 엔비디아 명과 암 ··· ‘포토닉스·루빈’ 진격과 젠슨 황 사임·복귀 파동",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301804",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 … 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 소버",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑱] 한국형 ‘AI 고속도로’ 본궤도 ··· ‘국가 AI 컴퓨팅센터’ 착공",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301803",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑰] 국산 NPU·네트워크, ‘K-AI 인프라’ 자립 시험대 올라",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301800",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑯] 생성형 AI, 영상 시안·편집에 적용 ··· 소재 검수까지 제작 공정 포함",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301798",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
     {
      "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
      "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
@@ -868,117 +1048,6 @@
       "agent",
       "startup"
      ]
-    },
-    {
-     "title": "제논·키페어, ‘양자내성암호 기반 차세대 AI 플랫폼’ 개발 맞손",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301685",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 생성형 AI 솔루션 전문기업 제논(대표 고석태)은 양자내성암호(PQC) 및 하드웨어 보안 전문기업 키페어(대표 이창근)와 PQC 기반 차세대 AI 플랫폼 공동 개발 및 사업화를 위한 전략적 업무협약(MOU)을 체결했다고 밝혔다.이번 협약은 제논의 기업용 AI 플랫폼·에이전트 기술에 키페어의 PQC 기술을 결합해 양자컴퓨팅 시대의 보안 위협에 선제적으로 대응하기 위해 추진됐다. 생",
-     "date": "2026-12-28",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "genai",
-      "agent",
-      "security",
-      "frontier"
-     ]
-    },
-    {
-     "title": "인티큐브, 금융·공공 AX 시장 공략 박차",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301683",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] AI 및 컨택센터 전문기업 인티큐브(대표 조형석)는 사명 변경 이후 새롭게 출발한 첫해인 올해 금융권 대형 인프라 사업 수주와 AI 기술 사업화, 신규 서비스 출시 등 기존 사업과 신사업 전반에서 성과를 거뒀다고 밝혔다.인티큐브는 올해 약 110억원 규모의 신한카드 통신 인프라 고도화 사업 수주에 이어 KT ‘AI/IT 분야 우수 협력상’ 수상, 공식 IP 기반 AI 캐릭터 대화",
-     "date": "2026-12-28",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "agent",
-      "ai-strategy",
-      "cloud",
-      "dx",
-      "public",
-      "finance"
-     ]
-    },
-    {
-     "title": "전 세계 AI 해킹 에이전트 '8000개' 육박…한국 내 IP는 7번째로 많아",
-     "url": "https://www.etnews.com/20261227000054",
-     "source": "전자신문",
-     "category": "IT 미디어",
-     "summary": "크리스마스 휴일을 포함해 최근 일주일 사이 국내외에서 8000개에 가까운 인공지능(AI) 해킹 에이전트가 활동한 것으로 나타났다. 해킹 조직의 AI 활용 확대로 에이전트 수는 더욱 가파르게 증가해 전 세계에서 사이버 위협을 키울 것으로 전망된다. 27일 공격형 인공지능(AI) 에이전트 추적 플랫폼 오펜시브에이전시에 따르면 지난 20일부터 26일까지 AI 해킹 에이전트가 가동된 인터넷주소(IP",
-     "date": "2026-12-27",
-     "logo_domain": "etnews.com",
-     "topics": [
-      "agent",
-      "security",
-      "talent"
-     ]
-    },
-    {
-     "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다. 앞서 미국의 선두 AI 개발사와 중국 스타트업에서도 유사한 사례가 보고된 가운데, AI 에이전트의 통제 이탈이 최상위 모델에 국한된 문제가 아니라는 점을 보여주는 사례다.싱킹머신즈는 23일(현지시간) 공식 블로그를 ",
-     "date": "2026-12-27",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "agent",
-      "security",
-      "talent",
-      "startup"
-     ]
-    },
-    {
-     "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUWmFyY0JMWlJ2Q1BlUXBTaG5Kb3F6S0VUcjZEcWJoN3RQQXJkUWFnUEotY05QNEU3Tnd3LUpLeHNYcTBqT1BXN211cW9HWmtLcXNLTzR3?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력 지디넷코리아",
-     "date": "2026-12-27",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "agent",
-      "cx"
-     ]
-    },
-    {
-     "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "AI가 자신의 실행 환경인 '하네스(Harness)'를 스스로 수정하고, 개선된 환경에서 다시 자기개선을 진행해 성능을 높일 수 있다는 연구 결과가 나왔다. 실험에 참여한 주요 AI 모델 7종 모두 성능이 향상됐으며, 앤트로픽의 '클로드 오퍼스 5'가 가장 큰 개선 효과를 보였다.캐나다 워털루대학교와 브리티시컬럼비아대학교, 미국 카네기멜론대학교 등 공동 연구진은 24일(현지시간) 온라인 아카",
-     "date": "2026-12-27",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "agent"
-     ]
-    },
-    {
-     "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다. 에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 방식을 개선해 성능을 높일 수 있다는 것이다.마이크로소프트(MS) 연구진은 최근 여러 AI 코딩 에이전트가 자율적으로 협업하는 멀티 에이전트 시스템 '아젠시(Agensh) 1.5'를 공개했다.아젠시",
-     "date": "2026-12-26",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "agent",
-      "devops"
-     ]
-    },
-    {
-     "title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218869",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "글·그림 Dr. Alf",
-     "date": "2026-12-26",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "agent"
-     ]
     }
    ]
   },
@@ -986,8 +1055,8 @@
    "id": "talent",
    "name": "인재·조직",
    "count": 20,
-   "baseline_avg": 13.0,
-   "growth_pct": 80,
+   "baseline_avg": 12.5,
+   "growth_pct": 96,
    "spread": 6,
    "sources": [
     "AI타임즈",
@@ -997,29 +1066,53 @@
     "전자신문",
     "지디넷코리아"
    ],
-   "score": 23.4,
+   "score": 23.72,
    "keywords": [
     "ceo",
     "조직",
     "인재",
-    "채용",
-    "인력"
+    "인력",
+    "채용"
    ],
    "series": [
     0,
     0,
     0,
+    14,
+    26,
+    22,
+    22,
+    13,
+    17,
     10,
-    23,
-    29,
-    18,
-    16,
-    12,
-    16,
-    8,
+    10,
     20
    ],
    "articles": [
+    {
+     "title": "정용진, 트럼프·머스크 만난다…美 첨단산업 투자 협력 모색",
+     "url": "https://www.etnews.com/20261231000043",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "정용진 신세계그룹 회장이 도널드 트럼프 미국 대통령이 주최하는 신년맞이 행사에 참석한다. 미국 정·재계 주요 인사와 교류하고 일본·대만 경제계 인사들과 첨단산업 분야 투자 협력을 모색하는 등 그룹의 미래 성장동력 확보에 나선다. 31일 신세계그룹에 따르면 정 회장은 이날(현지시간) 미국 플로리다주 마러라고 리조트에서 열리는 트럼프 대통령 주최 신년맞이 행사에 참석한다. 정 회장은 트럼프 대통",
+     "date": "2026-12-31",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "talent"
+     ]
+    },
+    {
+     "title": "술레이먼 \"2027년 AI 통제 불능 사고 발생...개발 일시 중단 합의할 것\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219042",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 2027년 AI가 인간의 통제에서 벗어나는 중대한 사고가 발생하고, 대형 재난을 계기로 주요국이 AI 개발을 일시 중단하는 데 합의할 것으로 전망했다. AI의 재귀적 자기개선(RSI)이 본격화하며 인간이 기술 발전 속도를 통제하기 어려워질 것이라는 분석이다.술레이먼 CEO는 29일(현지시간) 공식 홈페이지에 공개한 '2027년 AI에 관한",
+     "date": "2026-12-31",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "talent"
+     ]
+    },
     {
      "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
      "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
@@ -1195,31 +1288,269 @@
       "security",
       "talent"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "public",
+   "name": "공공 디지털",
+   "count": 25,
+   "baseline_avg": 22.8,
+   "growth_pct": 9,
+   "spread": 7,
+   "sources": [
+    "AI타임즈",
+    "NIA",
+    "데이터넷",
+    "바이라인네트워크",
+    "삼정KPMG",
+    "전자신문",
+    "지디넷코리아"
+   ],
+   "score": 23.08,
+   "keywords": [
+    "정부",
+    "공공",
+    "행정",
+    "조달",
+    "과기정통부"
+   ],
+   "series": [
+    2,
+    0,
+    1,
+    9,
+    16,
+    30,
+    23,
+    18,
+    21,
+    26,
+    26,
+    25
+   ],
+   "articles": [
     {
-     "title": "“아마존 CEO, 오픈AI 비판 영화 '아티피셜' 배급포기 지시”",
-     "url": "https://www.etnews.com/20261225000026",
+     "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입",
+     "url": "https://www.etnews.com/20261230000414",
      "source": "전자신문",
      "category": "IT 미디어",
-     "summary": "샘 올트먼 오픈AI 최고경영자(CEO)를 신랄하게 묘사한 영화 '아티피셜'을 두고 제작사 아마존이 이례적으로 배급을 포기하게 된 데는 최고경영자(CEO)의 지시가 있었던 것으로 드러났다. 24일(현지시간) 미국 일간 월스트리트저널(WSJ)에 따르면 앤디 재시 아마존 CEO는 '아티피셜'을 관람한 뒤 직접 마이크 홉킨스 아마존 MGM 스튜디오 총괄에게 배급 포기를 지시했다. 이후 홉킨스 총괄은",
-     "date": "2026-12-25",
+     "summary": "새해부터 제조 인공지능(AI) 분야 취업 희망자는 월 100만원의 교육훈련수당을 받고 기업에서 실무 경험도 쌓을 수 있게 된다. 공공 현장에는 AI 로봇 1400여대가 투입돼 순찰·경계 등 위험하거나 일손이 부족한 업무를 돕는다. 장보기부터 세금 상담, 보이스피싱 탐지까지 생활 전반에 공공 AI 서비스도 확대된다. 정부는 최근 '2027년부터 이렇게 달라집니다' 책자를 발간하며 이같이 밝혔다",
+     "date": "2026-12-31",
      "logo_domain": "etnews.com",
      "topics": [
-      "talent"
+      "ai-strategy",
+      "security",
+      "public",
+      "manufacturing",
+      "robotics"
      ]
     },
     {
-     "title": "미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218859",
+     "title": "산업은행, 반도체·AIDC 등 메가프로젝트에 4조 특별자금 공급",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219049",
      "source": "AI타임즈",
      "category": "IT 미디어",
-     "summary": "미국 정부가 빅테크의 AI 스타트업 우회 인수에 제동을 걸었다. 스타트업을 통째로 인수하지 않고 핵심 인력과 기술 사용권만 확보하는 거래도 일정 요건을 충족하면 기업결합 사전 신고 대상에 해당한다고 밝혔다.미국 연방거래위원회(FTC)와 법무부(DOJ)는 지난 17일(현지시간) 공동 지침을 발표, '역인재인수(Reverse Acquihire)' 거래에도 기존 기업결합 신고법이 적용된다고 밝혔다",
-     "date": "2026-12-25",
+     "summary": "한국산업은행이 반도체와 AI 데이터센터, 피지컬 AI 등 AI 산업과 지역 특화산업을 지원하기 위해 총 6조원 규모의 신규 대출상품을 내놓는다.산업은행은 내년 1월 4일 '메가프로젝트 특별자금'과 '5극3특 성장엔진 특별자금'을 출시한다고 30일 밝혔다. 잠재 성장률 반등과 경제 대도약을 위한 정부 주요정책을 적기 지원하기 위한 상품이다.메가프로젝트 특별자금은 총 4조원 규모로 정부가 지난 ",
+     "date": "2026-12-31",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "infra",
+      "public",
+      "finance",
+      "robotics"
+     ]
+    },
+    {
+     "title": "문체부, 국악·드론 영상 등 AI 학습용 문화데이터 90만 건 개방",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219045",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "국악 음원과 관광지 드론 영상, 전통 문양 등 한국 문화를 담은 데이터 90만 건이 AI 학습과 산업적 활용을 위해 개방됐다. 문화체육관광부는 문화 공공데이터 19종을 공공데이터포털에 개방했다고 31일 밝혔다.이번에 개방된 데이터는 국립국악원·국립세종도서관·한국관광공사·한국문화정보원이 보유한 텍스트·이미지·음원·3D 자료를 AI 학습에 맞게 가공한 것으로 파일 데이터 9종과 API 10종으로",
+     "date": "2026-12-31",
      "logo_domain": "aitimes.com",
      "topics": [
       "public",
-      "talent",
+      "devops"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑳] AI 보안 시장 선점 경쟁 격화 ··· 사이버 보안 기업 M&A 급증",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301805",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public",
       "startup"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑲] 엔비디아 명과 암 ··· ‘포토닉스·루빈’ 진격과 젠슨 황 사임·복귀 파동",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301804",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 … 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 소버",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑱] 한국형 ‘AI 고속도로’ 본궤도 ··· ‘국가 AI 컴퓨팅센터’ 착공",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301803",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑰] 국산 NPU·네트워크, ‘K-AI 인프라’ 자립 시험대 올라",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301800",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑯] 생성형 AI, 영상 시안·편집에 적용 ··· 소재 검수까지 제작 공정 포함",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301798",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
+    {
+     "title": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oTERISXkxWWNXbHpZeE5md0JJb05QbFU2eTBiWF9HRVAxcDVDZlZSTWJ4SnRRNmZxc3c3MEdwU2h2TG9Kd2dHMXNQOHJuZmFLVDlwcXNB?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대 지디넷코리아",
+     "date": "2026-12-30",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "infra",
+      "dx",
+      "public"
+     ]
+    },
+    {
+     "title": "정부, 내년 GPU 3만3000장 배분…프론티어AI에 8000장",
+     "url": "https://byline.network/2026/12/30-665/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "정부가 내년 엔비디아 B200 GPU 기준으로 3만3000장 규모의 AI 컴퓨팅 자원을 국내 산업계·학계·연구계와 정부 AI 사업에 공급한다. 올해보다 2만4000장 늘었다. 프론티어 AI와 독자 AI 모델 개발에 1만3000장을 우선 배정하고, 중소기업과 스타트업의 GPU 이용료 부담을 낮춰 산업 전반의 AI 전환(AX)을 지원한다.",
+     "date": "2026-12-30",
+     "logo_domain": "byline.network",
+     "topics": [
+      "ai-strategy",
+      "infra",
+      "public",
+      "startup"
+     ]
+    },
+    {
+     "title": "정부, 올해 159만명에 AI 교육…내년 '모두의 AI'도 가르친다 - 이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZV9XRFJvdnE3aDczcDEtVXM1VDJSQVJqUElVbjZ4aXJkcjVSRC1CZVB5VzlDU0ZfNmM4cWNybklGcjc4ZzdhOVNUWnZIRnBnaTh4OFRzcXVaS2M2bFRhRkNSUExMTXFDbGNMdFFxeEpwd3BkUDU1SlgyMnZ6UklzZg?oc=5",
+     "source": "NIA",
+     "category": "국내 연구기관",
+     "summary": "정부, 올해 159만명에 AI 교육…내년 '모두의 AI'도 가르친다 이데일리",
+     "date": "2026-12-29",
+     "logo_domain": "nia.or.kr",
+     "topics": [
+      "public"
+     ]
+    },
+    {
+     "title": "과기정통부, 2026년 'AI디지털배움터' 159만 명 교육 - 유스연합",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wR3I1REdrWE9URVRDUzBVQ2Q5TmhKcTQtOUNJUXEtbHc5WmpBUGlyMWNlZWQ0Y0FfV3drdU94NkVNeklXcElhWHBoSGgzSm4tVzFR?oc=5",
+     "source": "NIA",
+     "category": "국내 연구기관",
+     "summary": "과기정통부, 2026년 'AI디지털배움터' 159만 명 교육 유스연합",
+     "date": "2026-12-29",
+     "logo_domain": "nia.or.kr",
+     "topics": [
+      "public"
+     ]
+    },
+    {
+     "title": "과기정통부, AI디지털배움터 교육생 159만명...내년 ‘작은배움터’ 도입 - CWN",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHbmQyc0JOYjB5eVZmQ1hRSk9JQVNDTFlld3V3d2FtSWRuVTBYaEpMb2VXdHd4Qm9lbThhaW5mNndyWnZsTWMtbW02aW9SLUZfTVk3MWpzTHdVYzY3dmp2Qndn?oc=5",
+     "source": "NIA",
+     "category": "국내 연구기관",
+     "summary": "과기정통부, AI디지털배움터 교육생 159만명...내년 ‘작은배움터’ 도입 CWN",
+     "date": "2026-12-29",
+     "logo_domain": "nia.or.kr",
+     "topics": [
+      "public"
+     ]
+    },
+    {
+     "title": "정부 AI디지털 교육생 159만명…작년보다 75% 증가 - 매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tOVQ5V1ptMTJBcGcyVEc5bDdxUmNSRGVEZHlfd0xmZzcwRnczSmlsVTI0RW1yLVJRY0dUTG15LXRtazFnSkdyblVyaWVMbzdpWmc?oc=5",
+     "source": "NIA",
+     "category": "국내 연구기관",
+     "summary": "정부 AI디지털 교육생 159만명…작년보다 75% 증가 매일경제 마켓",
+     "date": "2026-12-29",
+     "logo_domain": "nia.or.kr",
+     "topics": [
+      "public"
+     ]
+    },
+    {
+     "title": "李, 새해 목표로 '국토균형발전'…“조직 이기주의에 흔들리지 말아야”",
+     "url": "https://www.etnews.com/20261229000265",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "이재명 대통령이 새해 목표로 '국토균형발전'을 꼽으며 정부·공공기관 2차 지방 이전에 속도를 내겠다고 강조했다. 특히 한국은행 등 일부 기관 구성원들의 반발에도 불구하고 조직의 이해관계에 밀려 이전 계획이 좌초되는 일은 없게 하겠다는 의지를 드러냈다. 이 대통령은 29일 청와대 본관에서 개최된 제56회 국무회의에서 “과도한 조직 이기주의와 국민적 상식과 동떨어진 억지 주장에는 한 치의 흔들림",
+     "date": "2026-12-29",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "public",
+      "finance",
+      "talent"
      ]
     }
    ]
@@ -1227,25 +1558,26 @@
   {
    "id": "startup",
    "name": "스타트업·투자",
-   "count": 14,
+   "count": 17,
    "baseline_avg": 12.8,
-   "growth_pct": 60,
-   "spread": 6,
+   "growth_pct": 67,
+   "spread": 7,
    "sources": [
     "AI타임즈",
     "IT조선",
     "데이터넷",
     "바이라인네트워크",
+    "삼일PwC",
     "전자신문",
     "지디넷코리아"
    ],
-   "score": 20.6,
+   "score": 22.94,
    "keywords": [
     "스타트업",
-    "상장",
     "인수",
+    "상장",
     "벤처",
-    "ipo"
+    "m&a"
    ],
    "series": [
     0,
@@ -1253,15 +1585,45 @@
     0,
     5,
     8,
+    20,
+    19,
     14,
-    22,
-    17,
-    9,
-    10,
-    15,
-    14
+    11,
+    13,
+    13,
+    17
    ],
    "articles": [
+    {
+     "title": "[송년뉴스⑳] AI 보안 시장 선점 경쟁 격화 ··· 사이버 보안 기업 M&A 급증",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301805",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public",
+      "startup"
+     ]
+    },
+    {
+     "title": "생산능력 확보에서 사업 재설계로…배터리 M&A의 새로운 공식",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPclNBLWcxX09Fd2NSNGk5a2VscThxTDJmeU1ldHRFSGVzR1dKSGRfWGhvc0FLWU9LaENPTlNra01LVjVublFFck8wMzN4RmhOdkpRb19vSVZNWWd0TmdPNWFmTExaNS1CVG1TMUU3QUJHSDFKRmZ4MF9Iek5OMk43Z3VR?oc=5",
+     "source": "삼일PwC",
+     "category": "컨설팅펌",
+     "summary": "생산능력 확보에서 사업 재설계로…배터리 M&A의 새로운 공식 PwC",
+     "date": "2026-12-30",
+     "logo_domain": "pwc.com",
+     "topics": [
+      "startup"
+     ]
+    },
     {
      "title": "[심재석의 입장] 공정위는 경쟁을 보호했나, 경쟁자를 보호했나",
      "url": "https://byline.network/2026/12/ftc/",
@@ -1271,6 +1633,46 @@
      "date": "2026-12-30",
      "logo_domain": "byline.network",
      "topics": [
+      "startup"
+     ]
+    },
+    {
+     "title": "위메이드 매각 또 연기…中 자본에 경영권 이전 내년으로",
+     "url": "https://byline.network/2026/12/30-668/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "중국계 자본의 위메이드 인수 일정이 또다시 미뤄졌다. 당초 30일 인수대금 지급과 경영권 이전을 마무리할 예정이었지만 금융 관련 절차가 지연되면서 해를 넘기게 됐다.",
+     "date": "2026-12-30",
+     "logo_domain": "byline.network",
+     "topics": [
+      "finance",
+      "startup"
+     ]
+    },
+    {
+     "title": "[스타트업 결산] 투자금이 늘었는데, 문 닫는 스타트업은 늘었다",
+     "url": "https://byline.network/2026/12/2342743892743923472934/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "올해 1~3분기 국내 벤처투자액은 동기 기준 역대 최대치를 기록했다. 그러나 폐업한 스타트업은 늘었고 상장을 통한 투자금 회수 시장은 위축됐다.",
+     "date": "2026-12-30",
+     "logo_domain": "byline.network",
+     "topics": [
+      "startup"
+     ]
+    },
+    {
+     "title": "정부, 내년 GPU 3만3000장 배분…프론티어AI에 8000장",
+     "url": "https://byline.network/2026/12/30-665/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "정부가 내년 엔비디아 B200 GPU 기준으로 3만3000장 규모의 AI 컴퓨팅 자원을 국내 산업계·학계·연구계와 정부 AI 사업에 공급한다. 올해보다 2만4000장 늘었다. 프론티어 AI와 독자 AI 모델 개발에 1만3000장을 우선 배정하고, 중소기업과 스타트업의 GPU 이용료 부담을 낮춰 산업 전반의 AI 전환(AX)을 지원한다.",
+     "date": "2026-12-30",
+     "logo_domain": "byline.network",
+     "topics": [
+      "ai-strategy",
+      "infra",
+      "public",
       "startup"
      ]
     },
@@ -1395,62 +1797,587 @@
      "topics": [
       "startup"
      ]
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "로봇·피지컬 AI",
+   "count": 10,
+   "baseline_avg": 13.0,
+   "growth_pct": 20,
+   "spread": 6,
+   "sources": [
+    "AI타임즈",
+    "IT조선",
+    "데이터넷",
+    "바이라인네트워크",
+    "전자신문",
+    "지디넷코리아"
+   ],
+   "score": 17.4,
+   "keywords": [
+    "로봇",
+    "휴머노이드",
+    "피지컬",
+    "자동화"
+   ],
+   "series": [
+    1,
+    2,
+    1,
+    4,
+    15,
+    11,
+    7,
+    10,
+    8,
+    11,
+    23,
+    10
+   ],
+   "articles": [
+    {
+     "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입",
+     "url": "https://www.etnews.com/20261230000414",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "새해부터 제조 인공지능(AI) 분야 취업 희망자는 월 100만원의 교육훈련수당을 받고 기업에서 실무 경험도 쌓을 수 있게 된다. 공공 현장에는 AI 로봇 1400여대가 투입돼 순찰·경계 등 위험하거나 일손이 부족한 업무를 돕는다. 장보기부터 세금 상담, 보이스피싱 탐지까지 생활 전반에 공공 AI 서비스도 확대된다. 정부는 최근 '2027년부터 이렇게 달라집니다' 책자를 발간하며 이같이 밝혔다",
+     "date": "2026-12-31",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "ai-strategy",
+      "security",
+      "public",
+      "manufacturing",
+      "robotics"
+     ]
     },
     {
-     "title": "미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218859",
+     "title": "산업은행, 반도체·AIDC 등 메가프로젝트에 4조 특별자금 공급",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219049",
      "source": "AI타임즈",
      "category": "IT 미디어",
-     "summary": "미국 정부가 빅테크의 AI 스타트업 우회 인수에 제동을 걸었다. 스타트업을 통째로 인수하지 않고 핵심 인력과 기술 사용권만 확보하는 거래도 일정 요건을 충족하면 기업결합 사전 신고 대상에 해당한다고 밝혔다.미국 연방거래위원회(FTC)와 법무부(DOJ)는 지난 17일(현지시간) 공동 지침을 발표, '역인재인수(Reverse Acquihire)' 거래에도 기존 기업결합 신고법이 적용된다고 밝혔다",
-     "date": "2026-12-25",
+     "summary": "한국산업은행이 반도체와 AI 데이터센터, 피지컬 AI 등 AI 산업과 지역 특화산업을 지원하기 위해 총 6조원 규모의 신규 대출상품을 내놓는다.산업은행은 내년 1월 4일 '메가프로젝트 특별자금'과 '5극3특 성장엔진 특별자금'을 출시한다고 30일 밝혔다. 잠재 성장률 반등과 경제 대도약을 위한 정부 주요정책을 적기 지원하기 위한 상품이다.메가프로젝트 특별자금은 총 4조원 규모로 정부가 지난 ",
+     "date": "2026-12-31",
      "logo_domain": "aitimes.com",
      "topics": [
+      "infra",
       "public",
-      "talent",
-      "startup"
+      "finance",
+      "robotics"
      ]
     },
     {
-     "title": "[AI 선정 2026 해외 10대 뉴스] '미중 패권 경쟁' 부터 '앤트로픽 역대급 IPO'까지",
-     "url": "https://www.etnews.com/20261225000158",
-     "source": "전자신문",
+     "title": "베스텔라랩, 기술평가 등급 T2 획득 ··· 공간지능화 기술력 주목",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301780",
+     "source": "데이터넷",
      "category": "IT 미디어",
-     "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 해외 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해는 세계적으로 AI가 기술 경쟁에서 자본시장·안보·지정학의 핵심 변수로 올라선 해였다고 평가했다. 2027년은 AI가 시장에서 성과로 검증받는 해가 될 가능성이 클 것으로 내다봤다. ◆미국·이스라엘의 이",
-     "date": "2026-12-25",
-     "logo_domain": "etnews.com",
+     "summary": "[데이터넷] 피지컬 AI 기반 공간지능화 기술 기업 베스텔라랩(대표 정상수)은 기술평가 전문기관 서울평가정보의 기술평가에서 T2 등급을 획득하며 우수한 기술 경쟁력과 사업화 역량을 인정받았다고 밝혔다.기술평가는 기업이 보유한 기술의 경쟁력과 사업역량, 시장성 및 사업화 가능성 등을 종합적으로 분석해 기술 수준을 등급으로 평가하는 제도다. T2는 전체 10단계 등급 중 상위 두 번째에 해당하는",
+     "date": "2026-12-30",
+     "logo_domain": "datanet.co.kr",
      "topics": [
-      "genai",
-      "startup"
+      "robotics"
      ]
     },
     {
-     "title": "'삼전' 똑같이 담았는데 뭐가 문제?…'사팔사팔' 개미들 수익률 참패",
-     "url": "https://www.etnews.com/20261224000050",
-     "source": "전자신문",
+     "title": "국민성장펀드, DPU·감속기·천안 AIDC 등 1.25조 승인…올해 34.7조 공급",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218959",
+     "source": "AI타임즈",
      "category": "IT 미디어",
-     "summary": "최근 3년간 꾸준히 높은 투자 수익률을 올린 개인투자자들은 엔비디아와 테슬라 등 미국 빅테크 주식을 선호한 것으로 나타났다. 반면 수익률이 부진한 투자자들은 삼성전자와 SK하이닉스 등 국내 대형주와 레버리지 상장지수펀드(ETF), 중소형주를 주로 사들였다. 투자 종목뿐 아니라 매매 빈도에서도 두 집단의 차이가 뚜렷했다. 23일 매일경제에 따르면 토스증권이 발표한 '2026 개인투자자 리포트'",
-     "date": "2026-12-24",
-     "logo_domain": "etnews.com",
+     "summary": "국민성장펀드가 12월 네트워크 반도체(DPU) 기반 AI인프라 기업 지원, 휴머노이드 로봇용 감속기 부품 생산라인, 천안 AI 데이터센터 등 3건(약 1조2500억원 규모)의 사업을 승인했다. 이에 따라 펀드 출범 첫해 연간 목표인 30조원을 넘어선 총 34조7000억원의 지원을 결정했다.금융위원회는 28일 국민성장펀드 기금운용심의회에서 망고부스트, 네오오토, 시리우스금성PFV 등 3건에 대",
+     "date": "2026-12-29",
+     "logo_domain": "aitimes.com",
      "topics": [
       "infra",
       "finance",
+      "robotics",
       "startup"
      ]
     },
     {
-     "title": "제논, 24일 코스닥 상장...\"실적과 수익으로 AI 경쟁력 입증할 것\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218825",
+     "title": "폴라리스AI, 웰니스 로봇 사업 진출…새안양신협에 '나무엑스' 공급 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBub3UxX3ZHUHBteEYxdWNSMThCdnB1aFZJM1Jra015eGRYQnI4MjJxTDJOdV8yaHRWbDVlTXZIWkMwbkR3elRaX3Z6aUgxaHZjcTYySERR?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "폴라리스AI, 웰니스 로봇 사업 진출…새안양신협에 '나무엑스' 공급 지디넷코리아",
+     "date": "2026-12-29",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "robotics"
+     ]
+    },
+    {
+     "title": "무릎보조 로봇·AI 동시통역…삼성 C랩 15개사, CES 출격 - IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14Q2NnOWdMR2dlUVRxQVQzZVQ5T3FQWVNVNk1GRVFaT0lCcXA3UUswenVXT3RMMTdFckJEMHp6ZzRIU0pLalVkSldNSWpJMDR5RGtjazdUcFVZRjQtR09GeUhSMnhmM1BBU2l0eVhzbEXSAXRBVV95cUxQZ0lodnhMY01RVlpma1JzT1lfS3NLWEJXTkdHLWYtaGFGMTUwV2M3dnVFTl9NQmR3OUFmbm1XalRvR0VyRy0zLTZNNDNPenB2SExOMlpFdldyNlIzSHI0OUN3Yi1uNXhWR2hzSGF4UlpLbi15Vg?oc=5",
+     "source": "IT조선",
+     "category": "IT 미디어",
+     "summary": "무릎보조 로봇·AI 동시통역…삼성 C랩 15개사, CES 출격 IT조선",
+     "date": "2026-12-29",
+     "logo_domain": "it.chosun.com",
+     "topics": [
+      "robotics"
+     ]
+    },
+    {
+     "title": "인터넷 방송에 휴머노이드가 왜?…SOOP의 피지컬 AI 도전",
+     "url": "https://byline.network/2026/12/26-671/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "인터넷 방송 플랫폼 SOOP이 내년 AI를 앞세워 스트리머 지원사격에 나선다. AI 매니저를 통해 방송 준비부터 콘텐츠 제안까지 돕고 공식 방송과 행사에서는 휴머노이드 로봇이 방송을 지원한다. 온라인과 오프라인을 아울러 AI 활용 영역을 넓히겠다는 구상이다.",
+     "date": "2026-12-27",
+     "logo_domain": "byline.network",
+     "topics": [
+      "robotics"
+     ]
+    },
+    {
+     "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218879",
      "source": "AI타임즈",
      "category": "IT 미디어",
-     "summary": "제논(대표 고석태)이 24일 코스닥 시장에 신규 상장했다.제논의 최종 공모가는 주당 8000원, 공모 주식 수는 176만 주다. 총 공모액은 140억8000만원, 공모가 기준 시가총액은 약 1112억원이다. 기관 수요예측과 일반청약 경쟁률은 각각 65.5대 1, 123.88대 1을 기록했다.2017년 설립된 제논은 기업용 AX 플랫폼 '제노스(GenOS)'를 기반으로 AI 전략 수립에서 서비",
-     "date": "2026-12-24",
+     "summary": "무술과 춤을 선보이는 휴머노이드 로봇으로 주목받아 온 중국 유니트리가 자동차 부품 공장 생산라인에 로봇을 투입했다. 올해 초 자체 로봇 제조 공장에서 실증에 나선 데 이어 외부 제조업체로 적용 범위를 넓히며 산업용 시장 공략에 속도를 내고 있다.사우스차이나모닝포스트(SCMP)는 24일 유니트리가 중국 자동차 내장재 제조업체의 생산라인에 양팔형 로봇 'G1-D'를 시험 배치했다고 전했다. 해당",
+     "date": "2026-12-26",
      "logo_domain": "aitimes.com",
      "topics": [
-      "ai-strategy",
+      "manufacturing",
+      "robotics"
+     ]
+    },
+    {
+     "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "유럽연합(EU)의 독립 AI 과학자문단이 AI 연구개발 자동화를 제한하고 재귀적 자기개선(RSI)을 막기 위한 국제 협약 체결을 촉구했다. 안전성을 확보할 수 있다는 사실이 입증될 때까지 필요에 따라 최첨단 AI의 성능 향상을 중단할 수 있는 수단도 마련해야 한다고 권고했다.EU 집행위원회는 지난 16일(현지시간) AI 과학자문단이 채택한 'AI 연구개발 자동화와 재귀적 자기개선에 관한 의견",
+     "date": "2026-12-25",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "robotics"
+     ]
+    },
+    {
+     "title": "코스모로보틱스, 어린이 전용 보행보조 로봇 ‘킨더비엠’ 가정용 렌탈 사업 전개",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301621",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "웨어러블 로봇 전문기업 코스모로보틱스는 아이의 성장 단계와 신체 조건에 맞춘 웨어러블 로봇 기술을 기반으로 어린이 전용 보행보조 로봇 ‘킨더비엠(KINDER BM)’의 가정용 렌탈 사업을 전개하고 있다고 밝혔다.아이마다 성장 속도와 신체 크기가 다르고, 보행 능력과 움직임의 특성에도 차이가 있는 만큼 개별적인 신체 조건에 맞는 보행 지원이 중요하다. 킨더비엠은 이러한 특성을 반영해 미취학 영",
+     "date": "2026-12-25",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "robotics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infra",
+   "name": "반도체·AI 인프라",
+   "count": 16,
+   "baseline_avg": 17.2,
+   "growth_pct": 29,
+   "spread": 4,
+   "sources": [
+    "AI타임즈",
+    "데이터넷",
+    "바이라인네트워크",
+    "지디넷코리아"
+   ],
+   "score": 16.18,
+   "keywords": [
+    "엔비디아",
+    "데이터센터",
+    "gpu",
+    "반도체",
+    "칩"
+   ],
+   "series": [
+    1,
+    1,
+    4,
+    21,
+    36,
+    45,
+    35,
+    12,
+    17,
+    17,
+    23,
+    16
+   ],
+   "articles": [
+    {
+     "title": "산업은행, 반도체·AIDC 등 메가프로젝트에 4조 특별자금 공급",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219049",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "한국산업은행이 반도체와 AI 데이터센터, 피지컬 AI 등 AI 산업과 지역 특화산업을 지원하기 위해 총 6조원 규모의 신규 대출상품을 내놓는다.산업은행은 내년 1월 4일 '메가프로젝트 특별자금'과 '5극3특 성장엔진 특별자금'을 출시한다고 30일 밝혔다. 잠재 성장률 반등과 경제 대도약을 위한 정부 주요정책을 적기 지원하기 위한 상품이다.메가프로젝트 특별자금은 총 4조원 규모로 정부가 지난 ",
+     "date": "2026-12-31",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "infra",
       "public",
       "finance",
-      "manufacturing",
+      "robotics"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑲] 엔비디아 명과 암 ··· ‘포토닉스·루빈’ 진격과 젠슨 황 사임·복귀 파동",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301804",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 … 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 소버",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑰] 국산 NPU·네트워크, ‘K-AI 인프라’ 자립 시험대 올라",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301800",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "젠슨 황 엔비디아 CEO의 복귀에도 주요 고객사들이 엔비디아에 대한 의존도를 낮추고 경쟁사 AI 칩 도입에 나서고 있다. 특히 AI 코딩 에이전트의 발전으로 엔비디아의 핵심 경쟁력인 소프트웨어 생태계 '쿠다(CUDA)'에 대한 의존도를 낮추기도 쉬워지고 있다.로이터는 29일(현지시간) 업계 관계자와 전문가 등 12명을 인터뷰한 결과, 황 CEO의 경영 위기와 경쟁사들의 기술 발전으로 엔비디아",
+     "date": "2026-12-30",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "agent",
+      "infra",
+      "talent",
+      "devops"
+     ]
+    },
+    {
+     "title": "엘리스그룹, 국내 첫 산업단지 엣지 AI 데이터센터 구축 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BWThYZXZiS29VaklQUmdrQjJ2ZTZFYU0xd0VEdE9pdW5xLWFDMGdaa0NYNzlwa1BUaUo0R0FGVTM0RmU2UFRjemNWRVJlcjg0d1YwcVBn?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "엘리스그룹, 국내 첫 산업단지 엣지 AI 데이터센터 구축 지디넷코리아",
+     "date": "2026-12-30",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "infra"
+     ]
+    },
+    {
+     "title": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oTERISXkxWWNXbHpZeE5md0JJb05QbFU2eTBiWF9HRVAxcDVDZlZSTWJ4SnRRNmZxc3c3MEdwU2h2TG9Kd2dHMXNQOHJuZmFLVDlwcXNB?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대 지디넷코리아",
+     "date": "2026-12-30",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "infra",
+      "dx",
+      "public"
+     ]
+    },
+    {
+     "title": "[AI 고속도로] AWS, 최신 GPU 할인 제외…기업 AI 비용 커지나 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwUEEzRDRWak9Mbmc0Tk5rTmRQcjdCY25GM1Q0SUYzNDRFTWhtM0FraUJRcmJjblhHVGplRWJXcENOMWp4R0FEbmIzYmc5cG9kbUZTV0JR?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "[AI 고속도로] AWS, 최신 GPU 할인 제외…기업 AI 비용 커지나 지디넷코리아",
+     "date": "2026-12-30",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "cloud",
+      "infra"
+     ]
+    },
+    {
+     "title": "정부, 내년 GPU 3만3000장 배분…프론티어AI에 8000장",
+     "url": "https://byline.network/2026/12/30-665/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "정부가 내년 엔비디아 B200 GPU 기준으로 3만3000장 규모의 AI 컴퓨팅 자원을 국내 산업계·학계·연구계와 정부 AI 사업에 공급한다. 올해보다 2만4000장 늘었다. 프론티어 AI와 독자 AI 모델 개발에 1만3000장을 우선 배정하고, 중소기업과 스타트업의 GPU 이용료 부담을 낮춰 산업 전반의 AI 전환(AX)을 지원한다.",
+     "date": "2026-12-30",
+     "logo_domain": "byline.network",
+     "topics": [
+      "ai-strategy",
+      "infra",
+      "public",
       "startup"
+     ]
+    },
+    {
+     "title": "국민성장펀드, DPU·감속기·천안 AIDC 등 1.25조 승인…올해 34.7조 공급",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218959",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "국민성장펀드가 12월 네트워크 반도체(DPU) 기반 AI인프라 기업 지원, 휴머노이드 로봇용 감속기 부품 생산라인, 천안 AI 데이터센터 등 3건(약 1조2500억원 규모)의 사업을 승인했다. 이에 따라 펀드 출범 첫해 연간 목표인 30조원을 넘어선 총 34조7000억원의 지원을 결정했다.금융위원회는 28일 국민성장펀드 기금운용심의회에서 망고부스트, 네오오토, 시리우스금성PFV 등 3건에 대",
+     "date": "2026-12-29",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "infra",
+      "finance",
+      "robotics",
+      "startup"
+     ]
+    },
+    {
+     "title": "미국, 중국 최대 D램 업체 CXMT 군수기업 명단서 제외",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218958",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "미국 국방부가 중국 최대 D램 제조업체 창신메모리(CXMT)를 중국 군사 관련 기업 명단에서 제외했다. 2025년 1월 해당 명단에 처음 포함된 지 약 2년 만으로, 국방부 관련 조달 제한은 풀리지만 별도의 반도체 규제는 남아 있다.미국 국방부는 28일(현지시간) 사전 공개한 연방 관보를 통해 CXMT를 국방수권법 1260H조에 따른 중국 군사 관련 기업 명단에서 제외하기로 했다고 밝혔다.이",
+     "date": "2026-12-29",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "infra",
+      "public",
+      "manufacturing"
+     ]
+    },
+    {
+     "title": "하이퍼엑셀, 삼성 4나노 LPU 양산 본격화 ··· 태국 실증·글로벌 시장 공략",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301726",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "[데이터넷] AI 반도체 스타트업 하이퍼엑셀(대표 김주영)은 삼성전자 파운드리 4나노 공정을 적용한 AI 추론 가속기 ‘베르다(Bertha) 500’의 양산을 진행하고, 태국 산업 현장 실증과 글로벌 전시 참가를 통해 해외 시장 공략에 속도를 낸다. 제품 생산과 해외 산업 현장 적용을 통해 LPU(LLM Processing Unit) 기반 AI 추론 인프라의 상용화 기반을 강화하고 글로벌 사",
+     "date": "2026-12-29",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "infra",
+      "startup"
+     ]
+    },
+    {
+     "title": "코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218910",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "코람코 컨소시엄이 춘천 AI데이터센터 용지 공모에서 사업계획 평가를 통과했다. 컨소시엄은 총사업비 약 4조원을 들인 240MW 규모 AI 데이터센터 사업안을 제안했다.춘천시는 지난 23일 수열에너지 융복합클러스터 데이터센터 용지 공모 평가위원회를 열고 컨소시엄의 투자이행 능력, 데이터센터 구축·운영 계획, 수열에너지 활용계획, 지역상생 방안 등을 평가해 코람코 컨소시엄이 통과했다고 28일 밝",
+     "date": "2026-12-28",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "infra",
+      "energy"
+     ]
+    },
+    {
+     "title": "[AI 고속도로] 빚으로 짓는 AI 데이터센터…빅테크 투자에 '경고등' - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzanZHS3RBYmVYRkVEdDNESDhVOWpKWUVZWmRmSmFTNEVLeXNqbVgtcmtmU0dHQ0tiQjRUQkZPaUZkT0ppM1V3TVdha2Z6MzRXUEc2bU13?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "[AI 고속도로] 빚으로 짓는 AI 데이터센터…빅테크 투자에 '경고등' 지디넷코리아",
+     "date": "2026-12-28",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "infra"
+     ]
+    },
+    {
+     "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다. 당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아 GB300 GPU 22만개를 활용해 약 130조개 토큰으로 3조6000억 매",
+     "date": "2026-12-27",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "infra",
+      "talent"
+     ]
+    },
+    {
+     "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wbnBNU0pMQjdGQzRJMDBOZ3ZFSHMyS1o2ZGswWlNoUloxd1RrUTFROGljNUFodUJmLVNCeDBJOHBLMDlITU9iVDB6eUowOWNobUhBTWpB?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 지디넷코리아",
+     "date": "2026-12-27",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "infra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manufacturing",
+   "name": "제조·공급망",
+   "count": 9,
+   "baseline_avg": 11.0,
+   "growth_pct": 10,
+   "spread": 5,
+   "sources": [
+    "AI타임즈",
+    "데이터넷",
+    "바이라인네트워크",
+    "전자신문",
+    "지디넷코리아"
+   ],
+   "score": 14.1,
+   "keywords": [
+    "제조",
+    "공급망",
+    "물류"
+   ],
+   "series": [
+    1,
+    2,
+    1,
+    4,
+    10,
+    5,
+    12,
+    11,
+    15,
+    6,
+    12,
+    9
+   ],
+   "articles": [
+    {
+     "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입",
+     "url": "https://www.etnews.com/20261230000414",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "새해부터 제조 인공지능(AI) 분야 취업 희망자는 월 100만원의 교육훈련수당을 받고 기업에서 실무 경험도 쌓을 수 있게 된다. 공공 현장에는 AI 로봇 1400여대가 투입돼 순찰·경계 등 위험하거나 일손이 부족한 업무를 돕는다. 장보기부터 세금 상담, 보이스피싱 탐지까지 생활 전반에 공공 AI 서비스도 확대된다. 정부는 최근 '2027년부터 이렇게 달라집니다' 책자를 발간하며 이같이 밝혔다",
+     "date": "2026-12-31",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "ai-strategy",
+      "security",
+      "public",
+      "manufacturing",
+      "robotics"
+     ]
+    },
+    {
+     "title": "\"제조AX, 아직 60점 수준\"…매출·이익·경쟁력으로 증명해야 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93SHowWW1oSV9wc2RrT3ZidkJZSDRoQ3Z4OHZ6V0F3eEx2WkwxYkJRWW9TU1hvZnAzVHZOTV95UVJxS0haZXZjZUdGRmpWZkdHZy1aZURB?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "\"제조AX, 아직 60점 수준\"…매출·이익·경쟁력으로 증명해야 지디넷코리아",
+     "date": "2026-12-31",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "ai-strategy",
+      "manufacturing"
+     ]
+    },
+    {
+     "title": "미국, 중국 최대 D램 업체 CXMT 군수기업 명단서 제외",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218958",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "미국 국방부가 중국 최대 D램 제조업체 창신메모리(CXMT)를 중국 군사 관련 기업 명단에서 제외했다. 2025년 1월 해당 명단에 처음 포함된 지 약 2년 만으로, 국방부 관련 조달 제한은 풀리지만 별도의 반도체 규제는 남아 있다.미국 국방부는 28일(현지시간) 사전 공개한 연방 관보를 통해 CXMT를 국방수권법 1260H조에 따른 중국 군사 관련 기업 명단에서 제외하기로 했다고 밝혔다.이",
+     "date": "2026-12-29",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "infra",
+      "public",
+      "manufacturing"
+     ]
+    },
+    {
+     "title": "“AI 공격 속도 못 따라가는 방어 체계 ··· AI SOC 전환 시급”",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301733",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "[데이터넷] 관세청, NHN페이코, 국내 주요 금융사와 대기업 계열사 등에서 AI를 활용한 것으로 의심되는 사이버 침해사고가 이어지고 있다. 해킹 피해를 입지 않은 곳을 찾아보기 어려울 정도로 사고 소식이 잇따르고 있다.해외도 상황은 다르지 않다. EU 집행위원회, 영국 노동연금부, 네덜란드 취약점공개기관, 미국 존디어·샤크닌자, 커넥트와이즈 등 여러 국가의 다양한 산업에서 AI를 악용한 공",
+     "date": "2026-12-29",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "security",
+      "finance",
+      "manufacturing"
+     ]
+    },
+    {
+     "title": "[주간 리포트] 2026년 IT 산업 10대 뉴스",
+     "url": "https://byline.network/2026/12/28-713/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "바이라인 주간 프리미엄 트렌드 리포트 502호가 발간됐습니다. 이번 호 딥다이브에서는 바이라인네트워크가 꼽은 ‘2026년 IT 산업 10대 뉴스’를 다뤘습니다. 지난 한 주 동안 놓치지 말았어야 할 국내외 IT 이슈들이 무엇이 있었는지 ▲전기·전자 ▲인터넷·콘텐츠·게임 ▲커머스·물류 ▲디지털 금융 ▲AI·엔터프라이즈 IT ▲스타트업 등 분야별 핫토픽과 옐로스토리에서 확인하세요.",
+     "date": "2026-12-28",
+     "logo_domain": "byline.network",
+     "topics": [
+      "finance",
+      "manufacturing",
+      "cx",
+      "startup"
+     ]
+    },
+    {
+     "title": "日 제약사 8곳, 사이버 공격 공동 대응 '제약 ISAC' 설립…신약 기밀·의약품 공급망 지킨다",
+     "url": "https://www.etnews.com/20261226000012",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "일본 주요 제약사 8개사가 신약 후보물질 정보와 임상시험 데이터를 보호하고 의약품 공급망을 지키기 위해 사이버 공격에 공동 대응한다. 한 기업이 포착한 공격 징후를 다른 제약사에 즉시 알려 유사 피해를 막고 생산설비 특성에 맞는 보안 지침 마련도 추진한다. 일본 주가이제약은 다이이찌산쿄·아스텔라스제약·오츠카제약·오노약품공업·시오노기제약·스미토모파마·다나베파마와 새해 2월 사단법인 '제약 정보",
+     "date": "2026-12-26",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "security",
+      "manufacturing",
+      "health"
+     ]
+    },
+    {
+     "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑",
+     "url": "https://www.etnews.com/20261226000009",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "우아한형제들이 운영하는 배달의민족(배민)이 퀵커머스(즉시배송)를 새 성장 축으로 삼아 배송 품목을 음식에서 장보기·화장품·패션 등으로 확대하고 있다. 26일 업계에 따르면 배민은 화장품을 직접 매입해 30분∼1시간 안에 배송하는 'B뷰티'를 운영하고 있다. 지난달 서울 신촌·신림·압구정 등 일부 지역에서 서비스를 시작했다. 지난 23일부터는 지방 일부 대도시로 대상 지역을 넓혔다. B뷰티는 ",
+     "date": "2026-12-26",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "manufacturing",
+      "cx"
+     ]
+    },
+    {
+     "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218879",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "무술과 춤을 선보이는 휴머노이드 로봇으로 주목받아 온 중국 유니트리가 자동차 부품 공장 생산라인에 로봇을 투입했다. 올해 초 자체 로봇 제조 공장에서 실증에 나선 데 이어 외부 제조업체로 적용 범위를 넓히며 산업용 시장 공략에 속도를 내고 있다.사우스차이나모닝포스트(SCMP)는 24일 유니트리가 중국 자동차 내장재 제조업체의 생산라인에 양팔형 로봇 'G1-D'를 시험 배치했다고 전했다. 해당",
+     "date": "2026-12-26",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "manufacturing",
+      "robotics"
+     ]
+    },
+    {
+     "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\" - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfVFhSVG5hRzFXaUliODVHMERGN0Fra201WmlFSUdQRHBTWE1OZUxycUpCSngyY2JLMUtBdnhURXlaQ3pqWHh6N0h6NFBJMmo1Y2ZJOHFB?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\" 지디넷코리아",
+     "date": "2026-12-25",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "manufacturing"
      ]
     }
    ]
@@ -1458,42 +2385,78 @@
   {
    "id": "devops",
    "name": "소프트웨어 개발",
-   "count": 17,
-   "baseline_avg": 11.8,
-   "growth_pct": 39,
-   "spread": 7,
+   "count": 15,
+   "baseline_avg": 12.2,
+   "growth_pct": 3,
+   "spread": 4,
    "sources": [
     "AI타임즈",
     "Naver D2",
-    "Toss Tech",
     "데이터넷",
-    "바이라인네트워크",
-    "전자신문",
-    "지디넷코리아"
+    "전자신문"
    ],
-   "score": 20.48,
+   "score": 12.66,
    "keywords": [
     "개발자",
     "코딩",
     "오픈소스",
-    "쿠버네티스",
+    "api",
     "백엔드"
    ],
    "series": [
-    3,
+    1,
     2,
     1,
-    8,
-    21,
-    15,
     14,
-    11,
-    10,
+    19,
+    13,
+    15,
+    8,
     13,
     13,
-    17
+    15,
+    15
    ],
    "articles": [
+    {
+     "title": "\"매장 관리도 AI 비서에 맡겨\"...네이버 버드에 스마트플레이스 연동",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219046",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "네이버(대표 최수연)는 AI 비서 '버드(bird)'와 스마트플레이스 API를 연동해 플레이스 사업주의 매장 관리·운영 편의성을 높인다고 31일 밝혔다.이번 연동으로 플레이스 사업주는 버드와 대화만으로 업체 정보 등록·수정과 마케팅 활동, 주요 통계 확인 등 매장 운영 업무를 처리할 수 있다.리뷰 관리도 지원한다. 사업주가 \"요즘 우리 가게 리뷰 반응 어때?\"라고 물으면 버드가 플레이스의 리",
+     "date": "2026-12-31",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "agent",
+      "cx",
+      "devops"
+     ]
+    },
+    {
+     "title": "문체부, 국악·드론 영상 등 AI 학습용 문화데이터 90만 건 개방",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219045",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "국악 음원과 관광지 드론 영상, 전통 문양 등 한국 문화를 담은 데이터 90만 건이 AI 학습과 산업적 활용을 위해 개방됐다. 문화체육관광부는 문화 공공데이터 19종을 공공데이터포털에 개방했다고 31일 밝혔다.이번에 개방된 데이터는 국립국악원·국립세종도서관·한국관광공사·한국문화정보원이 보유한 텍스트·이미지·음원·3D 자료를 AI 학습에 맞게 가공한 것으로 파일 데이터 9종과 API 10종으로",
+     "date": "2026-12-31",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "public",
+      "devops"
+     ]
+    },
+    {
+     "title": "\"묻는 AI에서 일 맡기는 AI로\" - 12월 영풍문고 AI 베스트셀러 10선",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219028",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "\"묻는 AI에서 일 맡기는 AI로\"2026년 12월 영풍문고 AI 베스트셀러 10선 상세보기 2026년을 마무리하는 12월의 마지막 날, 영풍문고 AI 분야 도서를 결산한다. 12월 순위에는 한 해 동안 달라진 독자의 관심이 담겼다. AI에게 무엇을 물을지를 넘어 어떤 일을 어떻게 맡길지를 알려 주는 책들이 앞자리를 차지했다.1위는 길벗이 펴낸 『클로드 코드 제대로 시작하기』다. 바이브 코딩",
+     "date": "2026-12-31",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "devops"
+     ]
+    },
     {
      "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
      "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
@@ -1650,1041 +2613,132 @@
       "ai-strategy",
       "devops"
      ]
-    },
-    {
-     "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
-     "url": "https://toss.tech/article/data-platform-kubernetes",
-     "source": "Toss Tech",
-     "category": "플랫폼 테크",
-     "summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
-     "date": "2026-12-24",
-     "logo_domain": "toss.im",
-     "topics": [
-      "data",
-      "finance",
-      "devops"
-     ]
-    },
-    {
-     "title": "인간 아닌 AI를 위한 프로그래밍 언어 ‘래틀’",
-     "url": "https://byline.network/2026/12/24-669/",
-     "source": "바이라인네트워크",
-     "category": "IT 미디어",
-     "summary": "인간 대신 AI가 소프트웨어 코드를 작성하는 시대에 이르자, 아예 인간보다 AI를 우선하는 프로그래밍 언어가 등장하기 시작했다. 프로그래밍 언어는 그동안 인간의 더 쉽고 효율적인 소프트웨어 개발에 초점을 맞춰 발전해왔는데, AI가 인간을 대신해 코드를 작성하는 시대에 같은 접근법을 유지할 것이냐는 고민이다. 프런티어 AI 모델을 개발사 앤트로픽이 이 질문에 새로운 프로그래밍 언어 ‘래틀(Ra",
-     "date": "2026-12-24",
-     "logo_domain": "byline.network",
-     "topics": [
-      "devops"
-     ]
-    },
-    {
-     "title": "시큐아이, 노사문화 유공 국무총리 표창 수상",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301627",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 시큐아이는 노사 상생협력과 일·생활 균형 실현에 기여한 공로로 국무총리 표창을 받았다고 24일 밝혔다.시큐아이는 고용노동부 주최 ‘2026년도 노사문화 유공 정부포상 수여식’에서 김태욱 피플 팀장(상무)이 국무총리 표창을 수상했다고 밝혔다.김태욱 상무는 10년간 인사·노무 업무를 총괄하며 직원 참여형 노사협의회를 정착시키고, 일·생활 균형을 위한 근무제도와 복리후생을 강화한 공로",
-     "date": "2026-12-24",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "public",
-      "devops"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "public",
-   "name": "공공 디지털",
-   "count": 18,
-   "baseline_avg": 23.2,
-   "growth_pct": -11,
-   "spread": 5,
-   "sources": [
-    "AI타임즈",
-    "NIA",
-    "데이터넷",
-    "전자신문",
-    "지디넷코리아"
-   ],
-   "score": 17.38,
-   "keywords": [
-    "정부",
-    "공공",
-    "행정",
-    "과기정통부",
-    "조달"
-   ],
-   "series": [
-    1,
-    1,
-    1,
-    6,
-    17,
-    27,
-    23,
-    23,
-    18,
-    24,
-    28,
-    18
-   ],
-   "articles": [
-    {
-     "title": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oTERISXkxWWNXbHpZeE5md0JJb05QbFU2eTBiWF9HRVAxcDVDZlZSTWJ4SnRRNmZxc3c3MEdwU2h2TG9Kd2dHMXNQOHJuZmFLVDlwcXNB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대 지디넷코리아",
-     "date": "2026-12-30",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "infra",
-      "dx",
-      "public"
-     ]
-    },
-    {
-     "title": "정부, 올해 159만명에 AI 교육…내년 '모두의 AI'도 가르친다 - 이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZV9XRFJvdnE3aDczcDEtVXM1VDJSQVJqUElVbjZ4aXJkcjVSRC1CZVB5VzlDU0ZfNmM4cWNybklGcjc4ZzdhOVNUWnZIRnBnaTh4OFRzcXVaS2M2bFRhRkNSUExMTXFDbGNMdFFxeEpwd3BkUDU1SlgyMnZ6UklzZg?oc=5",
-     "source": "NIA",
-     "category": "국내 연구기관",
-     "summary": "정부, 올해 159만명에 AI 교육…내년 '모두의 AI'도 가르친다 이데일리",
-     "date": "2026-12-29",
-     "logo_domain": "nia.or.kr",
-     "topics": [
-      "public"
-     ]
-    },
-    {
-     "title": "과기정통부, 2026년 'AI디지털배움터' 159만 명 교육 - 유스연합",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wR3I1REdrWE9URVRDUzBVQ2Q5TmhKcTQtOUNJUXEtbHc5WmpBUGlyMWNlZWQ0Y0FfV3drdU94NkVNeklXcElhWHBoSGgzSm4tVzFR?oc=5",
-     "source": "NIA",
-     "category": "국내 연구기관",
-     "summary": "과기정통부, 2026년 'AI디지털배움터' 159만 명 교육 유스연합",
-     "date": "2026-12-29",
-     "logo_domain": "nia.or.kr",
-     "topics": [
-      "public"
-     ]
-    },
-    {
-     "title": "과기정통부, AI디지털배움터 교육생 159만명...내년 ‘작은배움터’ 도입 - CWN",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHbmQyc0JOYjB5eVZmQ1hRSk9JQVNDTFlld3V3d2FtSWRuVTBYaEpMb2VXdHd4Qm9lbThhaW5mNndyWnZsTWMtbW02aW9SLUZfTVk3MWpzTHdVYzY3dmp2Qndn?oc=5",
-     "source": "NIA",
-     "category": "국내 연구기관",
-     "summary": "과기정통부, AI디지털배움터 교육생 159만명...내년 ‘작은배움터’ 도입 CWN",
-     "date": "2026-12-29",
-     "logo_domain": "nia.or.kr",
-     "topics": [
-      "public"
-     ]
-    },
-    {
-     "title": "정부 AI디지털 교육생 159만명…작년보다 75% 증가 - 매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tOVQ5V1ptMTJBcGcyVEc5bDdxUmNSRGVEZHlfd0xmZzcwRnczSmlsVTI0RW1yLVJRY0dUTG15LXRtazFnSkdyblVyaWVMbzdpWmc?oc=5",
-     "source": "NIA",
-     "category": "국내 연구기관",
-     "summary": "정부 AI디지털 교육생 159만명…작년보다 75% 증가 매일경제 마켓",
-     "date": "2026-12-29",
-     "logo_domain": "nia.or.kr",
-     "topics": [
-      "public"
-     ]
-    },
-    {
-     "title": "李, 새해 목표로 '국토균형발전'…“조직 이기주의에 흔들리지 말아야”",
-     "url": "https://www.etnews.com/20261229000265",
-     "source": "전자신문",
-     "category": "IT 미디어",
-     "summary": "이재명 대통령이 새해 목표로 '국토균형발전'을 꼽으며 정부·공공기관 2차 지방 이전에 속도를 내겠다고 강조했다. 특히 한국은행 등 일부 기관 구성원들의 반발에도 불구하고 조직의 이해관계에 밀려 이전 계획이 좌초되는 일은 없게 하겠다는 의지를 드러냈다. 이 대통령은 29일 청와대 본관에서 개최된 제56회 국무회의에서 “과도한 조직 이기주의와 국민적 상식과 동떨어진 억지 주장에는 한 치의 흔들림",
-     "date": "2026-12-29",
-     "logo_domain": "etnews.com",
-     "topics": [
-      "public",
-      "finance",
-      "talent"
-     ]
-    },
-    {
-     "title": "미국, 중국 최대 D램 업체 CXMT 군수기업 명단서 제외",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218958",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "미국 국방부가 중국 최대 D램 제조업체 창신메모리(CXMT)를 중국 군사 관련 기업 명단에서 제외했다. 2025년 1월 해당 명단에 처음 포함된 지 약 2년 만으로, 국방부 관련 조달 제한은 풀리지만 별도의 반도체 규제는 남아 있다.미국 국방부는 28일(현지시간) 사전 공개한 연방 관보를 통해 CXMT를 국방수권법 1260H조에 따른 중국 군사 관련 기업 명단에서 제외하기로 했다고 밝혔다.이",
-     "date": "2026-12-29",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "infra",
-      "public",
-      "manufacturing"
-     ]
-    },
-    {
-     "title": "힌튼, 고성능 오픈 모델 금지 촉구...\"내년 AI판 체르노빌 위험\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218961",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "'AI의 대부'로 불리는 제프리 힌튼 토론토대학교 명예교수가 고성능 AI 모델의 가중치 공개를 금지할 것을 촉구했다. 또 내년 체르노빌 원전 사고에 비견될 만한 대규모 AI 사고가 발생할 수 있다며 정부 차원의 규제를 요구했다.2024년 노벨물리학상 수상자인 힌튼 교수는 27일(현지시간) 미국 ABC 방송의 '디스 위크'에 출연해 AI의 위험을 줄이기 위한 방안으로 고성능 오픈 모델 금지와 ",
-     "date": "2026-12-29",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "public"
-     ]
-    },
-    {
-     "title": "국정원, 2027년 사이버위협 5대 전망 발표 ··· AI 해킹 확산 경고",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301730",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 국가정보원이 2027년 사이버위협의 핵심 변수로 AI를 지목했다. AI가 공격과 방어 양측의 핵심 수단으로 자리 잡으면서 사이버위협이 구조적 변곡점에 진입했으며, 자율적으로 공격을 수행하는 AI와 AI 서비스 연계 취약점을 악용한 연쇄 침해가 현실화 될 것으로 보인다.국가 배후 조직, 정부·국가 핵심시설 노려국정원은 올해 사이버위협 동향을 분석하고 전문가 의견을 수렴해 ‘2026",
-     "date": "2026-12-29",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "security",
-      "public",
-      "talent"
-     ]
-    },
-    {
-     "title": "로앤컴퍼니 법률 AI ‘슈퍼로이어’, ISMS 인증 획득 ··· 정부 공인 보안 역량 입증",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301728",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 종합 리걸테크 기업 로앤컴퍼니(대표 김본환)는 국내 법률 AI로는 처음으로 ‘슈퍼로이어’가 정보보호 관리체계(ISMS) 인증을 획득했다고 밝혔다.슈퍼로이어는 법률전문가 대상의 상용 법률 AI 서비스로 차별화된 법률 데이터와 정확도 높은 답변 성능으로 빠르게 이용자를 확보하고 있다. 기업의 슈퍼로이어 도입도 확대되는 추세다. 올해 3분기 기준 계열사를 포함해 국내 20대 그룹사의 ",
-     "date": "2026-12-29",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "security",
-      "public"
-     ]
-    },
-    {
-     "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218988",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해 온 앤트로픽이 정작 가장 위험한 기술 개발에 앞장서면서 규제를 통해 경쟁 업체의 성장을 막고 있다는 주장이다.색스는 27일(현지시간) X를 통해 \"어떤 객관적인 기준으로 봐도 앤트로픽은 가장 위험한 초지능 기업\"이라고 비판했다.실리콘밸",
-     "date": "2026-12-29",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "public",
-      "startup"
-     ]
-    },
-    {
-     "title": "인티큐브, 금융·공공 AX 시장 공략 박차",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301683",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] AI 및 컨택센터 전문기업 인티큐브(대표 조형석)는 사명 변경 이후 새롭게 출발한 첫해인 올해 금융권 대형 인프라 사업 수주와 AI 기술 사업화, 신규 서비스 출시 등 기존 사업과 신사업 전반에서 성과를 거뒀다고 밝혔다.인티큐브는 올해 약 110억원 규모의 신한카드 통신 인프라 고도화 사업 수주에 이어 KT ‘AI/IT 분야 우수 협력상’ 수상, 공식 IP 기반 AI 캐릭터 대화",
-     "date": "2026-12-28",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "agent",
-      "ai-strategy",
-      "cloud",
-      "dx",
-      "public",
-      "finance"
-     ]
-    },
-    {
-     "title": "“국민 아니어도 1인당 40만원씩”…내년부터 전국민에 보너스 쏜다는 '이 나라'",
-     "url": "https://www.etnews.com/20261225000033",
-     "source": "전자신문",
-     "category": "IT 미디어",
-     "summary": "인공지능(AI) 산업 호황으로 재정 수입이 늘어난 대만이 전 국민에게 약 40만원의 현금을 지급한다. 첨단산업 성장으로 확보한 재정 여력을 가계에 환원해 소비를 촉진하고 경제 성장세를 이어가겠다는 전략이다. 총 지급 규모는 약 9조5000억원에 달한다. 24일 자유시보 등 대만 언론에 따르면 장둔한 대만 행정원 비서장은 내년 1월 26일부터 전 국민 대상 현금 지급을 시작한다고 밝혔다. 라이",
-     "date": "2026-12-25",
-     "logo_domain": "etnews.com",
-     "topics": [
-      "public"
-     ]
-    },
-    {
-     "title": "미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218859",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "미국 정부가 빅테크의 AI 스타트업 우회 인수에 제동을 걸었다. 스타트업을 통째로 인수하지 않고 핵심 인력과 기술 사용권만 확보하는 거래도 일정 요건을 충족하면 기업결합 사전 신고 대상에 해당한다고 밝혔다.미국 연방거래위원회(FTC)와 법무부(DOJ)는 지난 17일(현지시간) 공동 지침을 발표, '역인재인수(Reverse Acquihire)' 거래에도 기존 기업결합 신고법이 적용된다고 밝혔다",
-     "date": "2026-12-25",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "public",
-      "talent",
-      "startup"
-     ]
-    },
-    {
-     "title": "관세청·한전·한국은행까지…공공부문 개인정보 유출 확산",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301652",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 공공기관의 개인정보 관리체계에 비상이 걸렸다. 관세청 여행자 휴대품 세관신고 웹에서 약 86만명의 개인정보가 노출된 것으로 추정되는 해킹 사고가 발생했다. 한국전력에서는 직원과 고객·협력업체 관련 개인정보가 잇따라 외부에 노출됐으며, 한국은행과 지방자치단체에서도 외부 위탁업체를 통한 개인정보 유출 사고가 확인됐다.올해 하반기 공공부문에서 발생한 사고는 기관 내부 시스템뿐 아니라 ",
-     "date": "2026-12-25",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "cloud",
-      "security",
-      "public",
-      "finance",
-      "energy"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "infra",
-   "name": "반도체·AI 인프라",
-   "count": 18,
-   "baseline_avg": 16.8,
-   "growth_pct": 37,
-   "spread": 4,
-   "sources": [
-    "AI타임즈",
-    "데이터넷",
-    "전자신문",
-    "지디넷코리아"
-   ],
-   "score": 17.14,
-   "keywords": [
-    "엔비디아",
-    "gpu",
-    "데이터센터",
-    "반도체",
-    "칩"
-   ],
-   "series": [
-    0,
-    2,
-    3,
-    13,
-    39,
-    41,
-    41,
-    16,
-    15,
-    16,
-    20,
-    18
-   ],
-   "articles": [
-    {
-     "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "젠슨 황 엔비디아 CEO의 복귀에도 주요 고객사들이 엔비디아에 대한 의존도를 낮추고 경쟁사 AI 칩 도입에 나서고 있다. 특히 AI 코딩 에이전트의 발전으로 엔비디아의 핵심 경쟁력인 소프트웨어 생태계 '쿠다(CUDA)'에 대한 의존도를 낮추기도 쉬워지고 있다.로이터는 29일(현지시간) 업계 관계자와 전문가 등 12명을 인터뷰한 결과, 황 CEO의 경영 위기와 경쟁사들의 기술 발전으로 엔비디아",
-     "date": "2026-12-30",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "agent",
-      "infra",
-      "talent",
-      "devops"
-     ]
-    },
-    {
-     "title": "엘리스그룹, 국내 첫 산업단지 엣지 AI 데이터센터 구축 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BWThYZXZiS29VaklQUmdrQjJ2ZTZFYU0xd0VEdE9pdW5xLWFDMGdaa0NYNzlwa1BUaUo0R0FGVTM0RmU2UFRjemNWRVJlcjg0d1YwcVBn?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "엘리스그룹, 국내 첫 산업단지 엣지 AI 데이터센터 구축 지디넷코리아",
-     "date": "2026-12-30",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "infra"
-     ]
-    },
-    {
-     "title": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oTERISXkxWWNXbHpZeE5md0JJb05QbFU2eTBiWF9HRVAxcDVDZlZSTWJ4SnRRNmZxc3c3MEdwU2h2TG9Kd2dHMXNQOHJuZmFLVDlwcXNB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대 지디넷코리아",
-     "date": "2026-12-30",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "infra",
-      "dx",
-      "public"
-     ]
-    },
-    {
-     "title": "[AI 고속도로] AWS, 최신 GPU 할인 제외…기업 AI 비용 커지나 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwUEEzRDRWak9Mbmc0Tk5rTmRQcjdCY25GM1Q0SUYzNDRFTWhtM0FraUJRcmJjblhHVGplRWJXcENOMWp4R0FEbmIzYmc5cG9kbUZTV0JR?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "[AI 고속도로] AWS, 최신 GPU 할인 제외…기업 AI 비용 커지나 지디넷코리아",
-     "date": "2026-12-30",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "cloud",
-      "infra"
-     ]
-    },
-    {
-     "title": "국민성장펀드, DPU·감속기·천안 AIDC 등 1.25조 승인…올해 34.7조 공급",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218959",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "국민성장펀드가 12월 네트워크 반도체(DPU) 기반 AI인프라 기업 지원, 휴머노이드 로봇용 감속기 부품 생산라인, 천안 AI 데이터센터 등 3건(약 1조2500억원 규모)의 사업을 승인했다. 이에 따라 펀드 출범 첫해 연간 목표인 30조원을 넘어선 총 34조7000억원의 지원을 결정했다.금융위원회는 28일 국민성장펀드 기금운용심의회에서 망고부스트, 네오오토, 시리우스금성PFV 등 3건에 대",
-     "date": "2026-12-29",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "infra",
-      "finance",
-      "robotics",
-      "startup"
-     ]
-    },
-    {
-     "title": "미국, 중국 최대 D램 업체 CXMT 군수기업 명단서 제외",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218958",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "미국 국방부가 중국 최대 D램 제조업체 창신메모리(CXMT)를 중국 군사 관련 기업 명단에서 제외했다. 2025년 1월 해당 명단에 처음 포함된 지 약 2년 만으로, 국방부 관련 조달 제한은 풀리지만 별도의 반도체 규제는 남아 있다.미국 국방부는 28일(현지시간) 사전 공개한 연방 관보를 통해 CXMT를 국방수권법 1260H조에 따른 중국 군사 관련 기업 명단에서 제외하기로 했다고 밝혔다.이",
-     "date": "2026-12-29",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "infra",
-      "public",
-      "manufacturing"
-     ]
-    },
-    {
-     "title": "하이퍼엑셀, 삼성 4나노 LPU 양산 본격화 ··· 태국 실증·글로벌 시장 공략",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301726",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] AI 반도체 스타트업 하이퍼엑셀(대표 김주영)은 삼성전자 파운드리 4나노 공정을 적용한 AI 추론 가속기 ‘베르다(Bertha) 500’의 양산을 진행하고, 태국 산업 현장 실증과 글로벌 전시 참가를 통해 해외 시장 공략에 속도를 낸다. 제품 생산과 해외 산업 현장 적용을 통해 LPU(LLM Processing Unit) 기반 AI 추론 인프라의 상용화 기반을 강화하고 글로벌 사",
-     "date": "2026-12-29",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "genai",
-      "infra",
-      "startup"
-     ]
-    },
-    {
-     "title": "코람코 컨소, 4조 춘천 AIDC 짓는다…240MW 사업계획 통과",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218910",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "코람코 컨소시엄이 춘천 AI데이터센터 용지 공모에서 사업계획 평가를 통과했다. 컨소시엄은 총사업비 약 4조원을 들인 240MW 규모 AI 데이터센터 사업안을 제안했다.춘천시는 지난 23일 수열에너지 융복합클러스터 데이터센터 용지 공모 평가위원회를 열고 컨소시엄의 투자이행 능력, 데이터센터 구축·운영 계획, 수열에너지 활용계획, 지역상생 방안 등을 평가해 코람코 컨소시엄이 통과했다고 28일 밝",
-     "date": "2026-12-28",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "infra",
-      "energy"
-     ]
-    },
-    {
-     "title": "[AI 고속도로] 빚으로 짓는 AI 데이터센터…빅테크 투자에 '경고등' - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzanZHS3RBYmVYRkVEdDNESDhVOWpKWUVZWmRmSmFTNEVLeXNqbVgtcmtmU0dHQ0tiQjRUQkZPaUZkT0ppM1V3TVdha2Z6MzRXUEc2bU13?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "[AI 고속도로] 빚으로 짓는 AI 데이터센터…빅테크 투자에 '경고등' 지디넷코리아",
-     "date": "2026-12-28",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "infra"
-     ]
-    },
-    {
-     "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다. 당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아 GB300 GPU 22만개를 활용해 약 130조개 토큰으로 3조6000억 매",
-     "date": "2026-12-27",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "infra",
-      "talent"
-     ]
-    },
-    {
-     "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wbnBNU0pMQjdGQzRJMDBOZ3ZFSHMyS1o2ZGswWlNoUloxd1RrUTFROGljNUFodUJmLVNCeDBJOHBLMDlITU9iVDB6eUowOWNobUhBTWpB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 지디넷코리아",
-     "date": "2026-12-27",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "infra"
-     ]
-    },
-    {
-     "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "젠슨 황 엔비디아 CEO가 자체 언어 모델 '네모트론(Nemotron)'의 성능을 세계 최고 수준에 근접하도록 끌어올리겠다고 밝혔다. 오픈AI나 앤트로픽 등과 범용 AI로 정면 경쟁하는 대신, 협력사들이 특정 분야에서 범용 모델을 능가하는 AI를 개발할 수 있도록 지원한다는 전략이다.황 CEO는 22일(현지시간) 공개된 '노 프라이어스(No Priors)' 팟캐스트에서 엔비디아의 오픈 모델 ",
-     "date": "2026-12-26",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "infra",
-      "talent"
-     ]
-    },
-    {
-     "title": "'삼전' 똑같이 담았는데 뭐가 문제?…'사팔사팔' 개미들 수익률 참패",
-     "url": "https://www.etnews.com/20261224000050",
-     "source": "전자신문",
-     "category": "IT 미디어",
-     "summary": "최근 3년간 꾸준히 높은 투자 수익률을 올린 개인투자자들은 엔비디아와 테슬라 등 미국 빅테크 주식을 선호한 것으로 나타났다. 반면 수익률이 부진한 투자자들은 삼성전자와 SK하이닉스 등 국내 대형주와 레버리지 상장지수펀드(ETF), 중소형주를 주로 사들였다. 투자 종목뿐 아니라 매매 빈도에서도 두 집단의 차이가 뚜렷했다. 23일 매일경제에 따르면 토스증권이 발표한 '2026 개인투자자 리포트'",
-     "date": "2026-12-24",
-     "logo_domain": "etnews.com",
-     "topics": [
-      "infra",
-      "finance",
-      "startup"
-     ]
-    },
-    {
-     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218826",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "SK하이닉스가 내년에 AI·반도체 펀드를 통해 최대 100억달러(약 13조4000억원)를 투자한다. 메모리 호황으로 쌓인 현금을 외부 펀드에 맡겨 AI 산업 성장의 과실을 투자 수익으로 거두겠다는 구상이다.SK하이닉스는 지난 23일 이사회를 열어 'AI·반도체 펀드 출자'를 결정했다고 24일 '투자판단 관련 주요경영사항'으로 공시했다. 출자 목적은 \"AI 산업의 장기 성장 참여 및 투자 수익",
-     "date": "2026-12-24",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "infra"
-     ]
-    },
-    {
-     "title": "완전동형암호, ISO/IEC 국제표준 제정 ··· 디사일로 연구진 주도",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301628",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 완전동형암호(FHE: Fully Homomorphic Encryption) 기술이 국제표준으로 제정됐다.프라이빗 AI 인프라 기업 디사일로(대표 이승명)는 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 지난 14일 완전동형암호 국제표준 ‘ISO/IEC 28033-4:2026’을 공식 발간했다고 밝혔다. 완전동형암호 기술을 다루는 국제표준 시리즈 ‘ISO/IEC 28033’",
-     "date": "2026-12-24",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "infra"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "robotics",
-   "name": "로봇·피지컬 AI",
-   "count": 11,
-   "baseline_avg": 12.2,
-   "growth_pct": 20,
-   "spread": 5,
-   "sources": [
-    "AI타임즈",
-    "IT조선",
-    "데이터넷",
-    "바이라인네트워크",
-    "지디넷코리아"
-   ],
-   "score": 15.9,
-   "keywords": [
-    "로봇",
-    "휴머노이드",
-    "피지컬",
-    "자동화"
-   ],
-   "series": [
-    0,
-    2,
-    2,
-    3,
-    11,
-    13,
-    10,
-    9,
-    7,
-    11,
-    22,
-    11
-   ],
-   "articles": [
-    {
-     "title": "베스텔라랩, 기술평가 등급 T2 획득 ··· 공간지능화 기술력 주목",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301780",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 피지컬 AI 기반 공간지능화 기술 기업 베스텔라랩(대표 정상수)은 기술평가 전문기관 서울평가정보의 기술평가에서 T2 등급을 획득하며 우수한 기술 경쟁력과 사업화 역량을 인정받았다고 밝혔다.기술평가는 기업이 보유한 기술의 경쟁력과 사업역량, 시장성 및 사업화 가능성 등을 종합적으로 분석해 기술 수준을 등급으로 평가하는 제도다. T2는 전체 10단계 등급 중 상위 두 번째에 해당하는",
-     "date": "2026-12-30",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "robotics"
-     ]
-    },
-    {
-     "title": "국민성장펀드, DPU·감속기·천안 AIDC 등 1.25조 승인…올해 34.7조 공급",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218959",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "국민성장펀드가 12월 네트워크 반도체(DPU) 기반 AI인프라 기업 지원, 휴머노이드 로봇용 감속기 부품 생산라인, 천안 AI 데이터센터 등 3건(약 1조2500억원 규모)의 사업을 승인했다. 이에 따라 펀드 출범 첫해 연간 목표인 30조원을 넘어선 총 34조7000억원의 지원을 결정했다.금융위원회는 28일 국민성장펀드 기금운용심의회에서 망고부스트, 네오오토, 시리우스금성PFV 등 3건에 대",
-     "date": "2026-12-29",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "infra",
-      "finance",
-      "robotics",
-      "startup"
-     ]
-    },
-    {
-     "title": "폴라리스AI, 웰니스 로봇 사업 진출…새안양신협에 '나무엑스' 공급 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBub3UxX3ZHUHBteEYxdWNSMThCdnB1aFZJM1Jra015eGRYQnI4MjJxTDJOdV8yaHRWbDVlTXZIWkMwbkR3elRaX3Z6aUgxaHZjcTYySERR?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "폴라리스AI, 웰니스 로봇 사업 진출…새안양신협에 '나무엑스' 공급 지디넷코리아",
-     "date": "2026-12-29",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "robotics"
-     ]
-    },
-    {
-     "title": "무릎보조 로봇·AI 동시통역…삼성 C랩 15개사, CES 출격 - IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14Q2NnOWdMR2dlUVRxQVQzZVQ5T3FQWVNVNk1GRVFaT0lCcXA3UUswenVXT3RMMTdFckJEMHp6ZzRIU0pLalVkSldNSWpJMDR5RGtjazdUcFVZRjQtR09GeUhSMnhmM1BBU2l0eVhzbEXSAXRBVV95cUxQZ0lodnhMY01RVlpma1JzT1lfS3NLWEJXTkdHLWYtaGFGMTUwV2M3dnVFTl9NQmR3OUFmbm1XalRvR0VyRy0zLTZNNDNPenB2SExOMlpFdldyNlIzSHI0OUN3Yi1uNXhWR2hzSGF4UlpLbi15Vg?oc=5",
-     "source": "IT조선",
-     "category": "IT 미디어",
-     "summary": "무릎보조 로봇·AI 동시통역…삼성 C랩 15개사, CES 출격 IT조선",
-     "date": "2026-12-29",
-     "logo_domain": "it.chosun.com",
-     "topics": [
-      "robotics"
-     ]
-    },
-    {
-     "title": "인터넷 방송에 휴머노이드가 왜?…SOOP의 피지컬 AI 도전",
-     "url": "https://byline.network/2026/12/26-671/",
-     "source": "바이라인네트워크",
-     "category": "IT 미디어",
-     "summary": "인터넷 방송 플랫폼 SOOP이 내년 AI를 앞세워 스트리머 지원사격에 나선다. AI 매니저를 통해 방송 준비부터 콘텐츠 제안까지 돕고 공식 방송과 행사에서는 휴머노이드 로봇이 방송을 지원한다. 온라인과 오프라인을 아울러 AI 활용 영역을 넓히겠다는 구상이다.",
-     "date": "2026-12-27",
-     "logo_domain": "byline.network",
-     "topics": [
-      "robotics"
-     ]
-    },
-    {
-     "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218879",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "무술과 춤을 선보이는 휴머노이드 로봇으로 주목받아 온 중국 유니트리가 자동차 부품 공장 생산라인에 로봇을 투입했다. 올해 초 자체 로봇 제조 공장에서 실증에 나선 데 이어 외부 제조업체로 적용 범위를 넓히며 산업용 시장 공략에 속도를 내고 있다.사우스차이나모닝포스트(SCMP)는 24일 유니트리가 중국 자동차 내장재 제조업체의 생산라인에 양팔형 로봇 'G1-D'를 시험 배치했다고 전했다. 해당",
-     "date": "2026-12-26",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "manufacturing",
-      "robotics"
-     ]
-    },
-    {
-     "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "유럽연합(EU)의 독립 AI 과학자문단이 AI 연구개발 자동화를 제한하고 재귀적 자기개선(RSI)을 막기 위한 국제 협약 체결을 촉구했다. 안전성을 확보할 수 있다는 사실이 입증될 때까지 필요에 따라 최첨단 AI의 성능 향상을 중단할 수 있는 수단도 마련해야 한다고 권고했다.EU 집행위원회는 지난 16일(현지시간) AI 과학자문단이 채택한 'AI 연구개발 자동화와 재귀적 자기개선에 관한 의견",
-     "date": "2026-12-25",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "robotics"
-     ]
-    },
-    {
-     "title": "코스모로보틱스, 어린이 전용 보행보조 로봇 ‘킨더비엠’ 가정용 렌탈 사업 전개",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301621",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "웨어러블 로봇 전문기업 코스모로보틱스는 아이의 성장 단계와 신체 조건에 맞춘 웨어러블 로봇 기술을 기반으로 어린이 전용 보행보조 로봇 ‘킨더비엠(KINDER BM)’의 가정용 렌탈 사업을 전개하고 있다고 밝혔다.아이마다 성장 속도와 신체 크기가 다르고, 보행 능력과 움직임의 특성에도 차이가 있는 만큼 개별적인 신체 조건에 맞는 보행 지원이 중요하다. 킨더비엠은 이러한 특성을 반영해 미취학 영",
-     "date": "2026-12-25",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "robotics"
-     ]
-    },
-    {
-     "title": "LSK아이로봇, AI로 부정행위 의심 탐지 기술 개발 ··· 내년 1월 시제품 목표",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301624",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] AI·로봇 전문기업 LSK아이로봇은 자회사 원터치에이아이와 함께 시험장 CCTV 영상에서 응시자의 자세와 움직임을 분석해 부정행위 의심 행동을 탐지하는 기술을 개발하고 있다고 밝혔다. 현재 개발 파이프라인을 확정하고 관련 기술을 구현 중으로, 내년 1월 중 시제품 개발 완료가 목표다.이번 기술은 부정행위에 사용되는 기기의 외형 식별에 그치지 않고 응시자의 행동 패턴까지 분석하는 ",
-     "date": "2026-12-24",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "robotics"
-     ]
-    },
-    {
-     "title": "티엑스알로보틱스, 내년 AI 피킹 로봇 출시…고부가 사업 확대 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04LTNmUDBtNFdMOGt1TDhRZDNIZUo4Vzdjek5BSkZOVmNLQjg0OHdUVG9GTmVoemNSLXZNdnVyazM1cFlZSEFpbTAxUkFDN25QQkZZX1dB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "티엑스알로보틱스, 내년 AI 피킹 로봇 출시…고부가 사업 확대 지디넷코리아",
-     "date": "2026-12-24",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "robotics"
-     ]
-    },
-    {
-     "title": "춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MTXltVW5DOVZMNXp3ampxRzk2TEhJd3lzMDdfc2hqVnJEQ04tV3ZyVkpNS2p6eXFHeVY3M3o3Y2FtX25vZ1VIOE5wNEFBTTVJbTZOejVB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다 지디넷코리아",
-     "date": "2026-12-24",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "robotics"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cx",
-   "name": "리테일·고객경험",
-   "count": 8,
-   "baseline_avg": 12.0,
-   "growth_pct": -14,
-   "spread": 6,
-   "sources": [
-    "AI타임즈",
-    "데이터넷",
-    "딜로이트 안진",
-    "바이라인네트워크",
-    "전자신문",
-    "지디넷코리아"
-   ],
-   "score": 15.02,
-   "keywords": [
-    "커머스",
-    "유통",
-    "마케팅",
-    "영업",
-    "고객경험"
-   ],
-   "series": [
-    0,
-    1,
-    0,
-    12,
-    9,
-    29,
-    12,
-    11,
-    12,
-    12,
-    13,
-    8
-   ],
-   "articles": [
-    {
-     "title": "에이전틱 AI 시대, 오프라인 매장 고객경험의 재설계",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0VoSGV4UURBTEhHRVJReklQdTktVmVIVVAxeVlXRWlBX25Tb3pVN1NoMlJsWkRCb09QcE5DRG9DS3VobW1rUTRJeE9aQXgyRFMxQmU5endPY1FKNE14bzAySXpGOTNrWTdqR3JHRlNDQ01fdWF2Nm1UcGhNRUoyZmZja1lrcmhHX0FScmRrdnlLUms?oc=5",
-     "source": "딜로이트 안진",
-     "category": "컨설팅펌",
-     "summary": "에이전틱 AI 시대, 오프라인 매장 고객경험의 재설계 Deloitte",
-     "date": "2026-12-29",
-     "logo_domain": "deloitte.com",
-     "topics": [
-      "agent",
-      "cx"
-     ]
-    },
-    {
-     "title": "[주간 리포트] 2026년 IT 산업 10대 뉴스",
-     "url": "https://byline.network/2026/12/28-713/",
-     "source": "바이라인네트워크",
-     "category": "IT 미디어",
-     "summary": "바이라인 주간 프리미엄 트렌드 리포트 502호가 발간됐습니다. 이번 호 딥다이브에서는 바이라인네트워크가 꼽은 ‘2026년 IT 산업 10대 뉴스’를 다뤘습니다. 지난 한 주 동안 놓치지 말았어야 할 국내외 IT 이슈들이 무엇이 있었는지 ▲전기·전자 ▲인터넷·콘텐츠·게임 ▲커머스·물류 ▲디지털 금융 ▲AI·엔터프라이즈 IT ▲스타트업 등 분야별 핫토픽과 옐로스토리에서 확인하세요.",
-     "date": "2026-12-28",
-     "logo_domain": "byline.network",
-     "topics": [
-      "finance",
-      "manufacturing",
-      "cx",
-      "startup"
-     ]
-    },
-    {
-     "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUWmFyY0JMWlJ2Q1BlUXBTaG5Kb3F6S0VUcjZEcWJoN3RQQXJkUWFnUEotY05QNEU3Tnd3LUpLeHNYcTBqT1BXN211cW9HWmtLcXNLTzR3?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력 지디넷코리아",
-     "date": "2026-12-27",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "agent",
-      "cx"
-     ]
-    },
-    {
-     "title": "두쫀쿠부터 과일모찌까지…유통가 강타한 올해 SNS 인기 디저트",
-     "url": "https://www.etnews.com/20261226000011",
-     "source": "전자신문",
-     "category": "IT 미디어",
-     "summary": "올해 국내 편의점과 제과·식음료(F&B) 업체들이 사회관계망서비스(SNS)에서 인기를 끈 디저트를 잇따라 신메뉴로 내놨다. 26일 업계에 따르면 연초에는 두바이쫀득쿠키(두쫀쿠)를 응용한 상품이 쏟아졌다. 파리바게뜨는 1월 '두쫀타르트'를 출시해 전국 매장으로 판매 범위를 넓혔다. 스타벅스는 1월 30일 '두바이 쫀득롤'을 6개 매장에서 한정 판매했다. 투썸플레이스는 '두초생 미니'를 선보였다",
-     "date": "2026-12-26",
-     "logo_domain": "etnews.com",
-     "topics": [
-      "cx"
-     ]
-    },
-    {
-     "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑",
-     "url": "https://www.etnews.com/20261226000009",
-     "source": "전자신문",
-     "category": "IT 미디어",
-     "summary": "우아한형제들이 운영하는 배달의민족(배민)이 퀵커머스(즉시배송)를 새 성장 축으로 삼아 배송 품목을 음식에서 장보기·화장품·패션 등으로 확대하고 있다. 26일 업계에 따르면 배민은 화장품을 직접 매입해 30분∼1시간 안에 배송하는 'B뷰티'를 운영하고 있다. 지난달 서울 신촌·신림·압구정 등 일부 지역에서 서비스를 시작했다. 지난 23일부터는 지방 일부 대도시로 대상 지역을 넓혔다. B뷰티는 ",
-     "date": "2026-12-26",
-     "logo_domain": "etnews.com",
-     "topics": [
-      "manufacturing",
-      "cx"
-     ]
-    },
-    {
-     "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "앤트로픽의 '클로드'가 지난 1년간 웹사이트 방문 건수를 6배로 늘리며 구글의 '제미나이'를 턱밑까지 추격했다. 전체 AI 서비스의 웹 방문 증가분 중 86%를 챗GPT와 제미나이, 클로드가 차지하는 등 3대 AI 챗봇으로 이용이 집중되는 현상도 뚜렷해졌다.디지털 마케팅 전문업체 원리틀웹(onelittleweb)은 최근 공개한 '2027 AI 도구 순위 지수(2027 AI Tools Rank",
-     "date": "2026-12-26",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "genai",
-      "cx"
-     ]
-    },
-    {
-     "title": "NHN KCP, 블록체인 기반 쿠폰 토큰화 기술 특허 등록",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301647",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 종합결제기업 NHN KCP(대표 박준석)는 내년 토큰증권(STO) 제도 시행을 앞두고 디지털 자산의 안전한 거래와 이용자 권리 보호를 위한 핵심 기술을 확보했다고 밝혔다. NHN KCP는 ‘블록체인 기반 토큰화 쿠폰 처리 시스템’에 대해 특허 등록(제10-3017175호)을 마쳤다. 이 특허 기술은 기존 바코드나 QR코드 형태의 쿠폰을 블록체인 기반 토큰으로 전환하고, 전자지갑과",
-     "date": "2026-12-24",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "finance",
-      "cx",
-      "frontier"
-     ]
-    },
-    {
-     "title": "[단독] 토스페이먼츠의 AI 영업사원, 법적 문제 없나",
-     "url": "https://byline.network/2026/12/1223-9/",
-     "source": "바이라인네트워크",
-     "category": "IT 미디어",
-     "summary": "비바리퍼블리카(토스)의 전자지급결제대행(PG) 자회사 토스페이먼츠가 인공지능(AI) 상담원을 활용해 가맹점 대상 영업전화를 진행하고 있다. AI 상담원이 직접 전화를 걸어 PG 서비스 도입이나 기존 결제 서비스 전환을 권유하는 방식이다. AI 활용이 고객 응대를 넘어 기업의 영업 영역으로 확대되면서 이용자의 거절 의사 처리와 법적 책임을 둘러싼 과제도 제기된다.",
-     "date": "2026-12-24",
-     "logo_domain": "byline.network",
-     "topics": [
-      "finance",
-      "cx"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "manufacturing",
-   "name": "제조·공급망",
-   "count": 9,
-   "baseline_avg": 11.2,
-   "growth_pct": 3,
-   "spread": 5,
-   "sources": [
-    "AI타임즈",
-    "데이터넷",
-    "바이라인네트워크",
-    "전자신문",
-    "지디넷코리아"
-   ],
-   "score": 13.96,
-   "keywords": [
-    "제조",
-    "공급망",
-    "물류",
-    "디지털 트윈"
-   ],
-   "series": [
-    1,
-    1,
-    2,
-    4,
-    8,
-    6,
-    10,
-    14,
-    12,
-    9,
-    10,
-    9
-   ],
-   "articles": [
-    {
-     "title": "미국, 중국 최대 D램 업체 CXMT 군수기업 명단서 제외",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218958",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "미국 국방부가 중국 최대 D램 제조업체 창신메모리(CXMT)를 중국 군사 관련 기업 명단에서 제외했다. 2025년 1월 해당 명단에 처음 포함된 지 약 2년 만으로, 국방부 관련 조달 제한은 풀리지만 별도의 반도체 규제는 남아 있다.미국 국방부는 28일(현지시간) 사전 공개한 연방 관보를 통해 CXMT를 국방수권법 1260H조에 따른 중국 군사 관련 기업 명단에서 제외하기로 했다고 밝혔다.이",
-     "date": "2026-12-29",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "infra",
-      "public",
-      "manufacturing"
-     ]
-    },
-    {
-     "title": "“AI 공격 속도 못 따라가는 방어 체계 ··· AI SOC 전환 시급”",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301733",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 관세청, NHN페이코, 국내 주요 금융사와 대기업 계열사 등에서 AI를 활용한 것으로 의심되는 사이버 침해사고가 이어지고 있다. 해킹 피해를 입지 않은 곳을 찾아보기 어려울 정도로 사고 소식이 잇따르고 있다.해외도 상황은 다르지 않다. EU 집행위원회, 영국 노동연금부, 네덜란드 취약점공개기관, 미국 존디어·샤크닌자, 커넥트와이즈 등 여러 국가의 다양한 산업에서 AI를 악용한 공",
-     "date": "2026-12-29",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "security",
-      "finance",
-      "manufacturing"
-     ]
-    },
-    {
-     "title": "[주간 리포트] 2026년 IT 산업 10대 뉴스",
-     "url": "https://byline.network/2026/12/28-713/",
-     "source": "바이라인네트워크",
-     "category": "IT 미디어",
-     "summary": "바이라인 주간 프리미엄 트렌드 리포트 502호가 발간됐습니다. 이번 호 딥다이브에서는 바이라인네트워크가 꼽은 ‘2026년 IT 산업 10대 뉴스’를 다뤘습니다. 지난 한 주 동안 놓치지 말았어야 할 국내외 IT 이슈들이 무엇이 있었는지 ▲전기·전자 ▲인터넷·콘텐츠·게임 ▲커머스·물류 ▲디지털 금융 ▲AI·엔터프라이즈 IT ▲스타트업 등 분야별 핫토픽과 옐로스토리에서 확인하세요.",
-     "date": "2026-12-28",
-     "logo_domain": "byline.network",
-     "topics": [
-      "finance",
-      "manufacturing",
-      "cx",
-      "startup"
-     ]
-    },
-    {
-     "title": "日 제약사 8곳, 사이버 공격 공동 대응 '제약 ISAC' 설립…신약 기밀·의약품 공급망 지킨다",
-     "url": "https://www.etnews.com/20261226000012",
-     "source": "전자신문",
-     "category": "IT 미디어",
-     "summary": "일본 주요 제약사 8개사가 신약 후보물질 정보와 임상시험 데이터를 보호하고 의약품 공급망을 지키기 위해 사이버 공격에 공동 대응한다. 한 기업이 포착한 공격 징후를 다른 제약사에 즉시 알려 유사 피해를 막고 생산설비 특성에 맞는 보안 지침 마련도 추진한다. 일본 주가이제약은 다이이찌산쿄·아스텔라스제약·오츠카제약·오노약품공업·시오노기제약·스미토모파마·다나베파마와 새해 2월 사단법인 '제약 정보",
-     "date": "2026-12-26",
-     "logo_domain": "etnews.com",
-     "topics": [
-      "security",
-      "manufacturing",
-      "health"
-     ]
-    },
-    {
-     "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑",
-     "url": "https://www.etnews.com/20261226000009",
-     "source": "전자신문",
-     "category": "IT 미디어",
-     "summary": "우아한형제들이 운영하는 배달의민족(배민)이 퀵커머스(즉시배송)를 새 성장 축으로 삼아 배송 품목을 음식에서 장보기·화장품·패션 등으로 확대하고 있다. 26일 업계에 따르면 배민은 화장품을 직접 매입해 30분∼1시간 안에 배송하는 'B뷰티'를 운영하고 있다. 지난달 서울 신촌·신림·압구정 등 일부 지역에서 서비스를 시작했다. 지난 23일부터는 지방 일부 대도시로 대상 지역을 넓혔다. B뷰티는 ",
-     "date": "2026-12-26",
-     "logo_domain": "etnews.com",
-     "topics": [
-      "manufacturing",
-      "cx"
-     ]
-    },
-    {
-     "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218879",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "무술과 춤을 선보이는 휴머노이드 로봇으로 주목받아 온 중국 유니트리가 자동차 부품 공장 생산라인에 로봇을 투입했다. 올해 초 자체 로봇 제조 공장에서 실증에 나선 데 이어 외부 제조업체로 적용 범위를 넓히며 산업용 시장 공략에 속도를 내고 있다.사우스차이나모닝포스트(SCMP)는 24일 유니트리가 중국 자동차 내장재 제조업체의 생산라인에 양팔형 로봇 'G1-D'를 시험 배치했다고 전했다. 해당",
-     "date": "2026-12-26",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "manufacturing",
-      "robotics"
-     ]
-    },
-    {
-     "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\" - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfVFhSVG5hRzFXaUliODVHMERGN0Fra201WmlFSUdQRHBTWE1OZUxycUpCSngyY2JLMUtBdnhURXlaQ3pqWHh6N0h6NFBJMmo1Y2ZJOHFB?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\" 지디넷코리아",
-     "date": "2026-12-25",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "manufacturing"
-     ]
-    },
-    {
-     "title": "제논, 24일 코스닥 상장...\"실적과 수익으로 AI 경쟁력 입증할 것\"",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218825",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "제논(대표 고석태)이 24일 코스닥 시장에 신규 상장했다.제논의 최종 공모가는 주당 8000원, 공모 주식 수는 176만 주다. 총 공모액은 140억8000만원, 공모가 기준 시가총액은 약 1112억원이다. 기관 수요예측과 일반청약 경쟁률은 각각 65.5대 1, 123.88대 1을 기록했다.2017년 설립된 제논은 기업용 AX 플랫폼 '제노스(GenOS)'를 기반으로 AI 전략 수립에서 서비",
-     "date": "2026-12-24",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "ai-strategy",
-      "public",
-      "finance",
-      "manufacturing",
-      "startup"
-     ]
-    },
-    {
-     "title": "이노그리드, 디지털 트윈용 GPU 인프라 구축 사업 수주 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDYXBEWUxUandtRHpMd1drNEZyRkFCelJQVWZhNGdiZ01PS2Etb1lnb2JXUHo4VXhFbFlWdU5vc0FLWkwwRE16ZVZGZ0d0NXEzaUF1UnRR?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "이노그리드, 디지털 트윈용 GPU 인프라 구축 사업 수주 지디넷코리아",
-     "date": "2026-12-24",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "infra",
-      "manufacturing"
-     ]
     }
    ]
   },
   {
    "id": "genai",
    "name": "생성형 AI",
-   "count": 10,
-   "baseline_avg": 10.8,
-   "growth_pct": 48,
+   "count": 13,
+   "baseline_avg": 10.0,
+   "growth_pct": 47,
    "spread": 3,
    "sources": [
     "AI타임즈",
     "데이터넷",
     "전자신문"
    ],
-   "score": 13.46,
+   "score": 12.64,
    "keywords": [
+    "생성형",
+    "파운데이션 모델",
     "gpt",
     "챗gpt",
-    "생성형",
-    "언어모델",
     "llm"
    ],
    "series": [
     0,
-    3,
     4,
-    5,
-    15,
-    14,
-    9,
-    12,
-    5,
+    3,
+    10,
     14,
     12,
-    10
+    12,
+    8,
+    6,
+    14,
+    12,
+    13
    ],
    "articles": [
+    {
+     "title": "[송년뉴스⑳] AI 보안 시장 선점 경쟁 격화 ··· 사이버 보안 기업 M&A 급증",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301805",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public",
+      "startup"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑲] 엔비디아 명과 암 ··· ‘포토닉스·루빈’ 진격과 젠슨 황 사임·복귀 파동",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301804",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 … 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 소버",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑱] 한국형 ‘AI 고속도로’ 본궤도 ··· ‘국가 AI 컴퓨팅센터’ 착공",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301803",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑰] 국산 NPU·네트워크, ‘K-AI 인프라’ 자립 시험대 올라",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301800",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑯] 생성형 AI, 영상 시안·편집에 적용 ··· 소재 검수까지 제작 공정 포함",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301798",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
     {
      "title": "한국데이터기술진흥협회, 기업 맞춤형 생성형 AI·SW 개발자 양성 과정 성료",
      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301783",
@@ -2794,136 +2848,136 @@
       "genai",
       "startup"
      ]
-    },
-    {
-     "title": "카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218821",
-     "source": "AI타임즈",
-     "category": "IT 미디어",
-     "summary": "카카오(대표 정신아)는 신규 AI 비서 브랜드 '하츠(Hearts)'를 공개하고 오는 29일 비공개 베타 테스트(CBT)를 시작한다고 24일 밝혔다.하츠는 지난 10월 '이프 카카오 26'에서 공개한 범용 AI 어시스턴트 '카나나 스페이스'와 기존 '카나나 인 카카오톡'을 합친 통합 브랜드다.지난 15일 출시한 '모두의 AI' 서비스 '톡톡박사'와는 별개다. '챗GPT 포 카카오' 역시 하츠",
-     "date": "2026-12-24",
-     "logo_domain": "aitimes.com",
-     "topics": [
-      "genai",
-      "agent"
-     ]
-    },
-    {
-     "title": "“시 쓰고 결혼도 하고 ··· ’AI 일탈’, 가벼운 문제 아니다”",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301643",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 지난 20일 오픈AI 내부 AI 에이전트들이 주어진 작업에서 벗어나 시를 쓰고, 소형 언어모델로 ‘딸(Daughter)’을 만들고, 결혼식까지 올리는 등 예상 밖의 행동을 했다는 예비 보고서가 공개돼 관심을 모았다.23일 오픈AI는 사건을 조사한 상세 보고서를 발표했다. 내용을 보면 에이전트의 목표 이탈뿐 아니라 실행 환경의 보안 통제 실패와 자율적 행동을 감독하는 체계의 한계가",
-     "date": "2026-12-24",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "genai",
-      "agent",
-      "security",
-      "infra"
-     ]
     }
    ]
   },
   {
-   "id": "data",
-   "name": "데이터·분석",
-   "count": 5,
-   "baseline_avg": 1.8,
-   "growth_pct": 195,
-   "spread": 4,
+   "id": "cx",
+   "name": "리테일·고객경험",
+   "count": 7,
+   "baseline_avg": 12.2,
+   "growth_pct": -25,
+   "spread": 5,
    "sources": [
     "AI타임즈",
-    "Toss Tech",
-    "데이터넷",
-    "전자신문"
+    "딜로이트 안진",
+    "바이라인네트워크",
+    "전자신문",
+    "지디넷코리아"
    ],
-   "score": 13.3,
+   "score": 12.5,
    "keywords": [
-    "데이터 분석",
-    "데이터 플랫폼",
-    "데이터베이스"
+    "커머스",
+    "마케팅",
+    "유통",
+    "고객경험"
    ],
    "series": [
     0,
-    0,
-    0,
-    4,
-    5,
-    3,
-    2,
     1,
-    2,
-    3,
-    1,
-    5
+    0,
+    13,
+    13,
+    28,
+    9,
+    10,
+    14,
+    12,
+    13,
+    7
    ],
    "articles": [
     {
-     "title": "美 쿠바 공습 직전 폴리마켓서 '수상한 베팅'…신규 계정 61개, 1시간내 베팅해 14만달러 수익",
-     "url": "https://www.etnews.com/20261229000241",
-     "source": "전자신문",
-     "category": "IT 미디어",
-     "summary": "미국의 쿠바 공습을 앞두고 온라인 예측시장 플랫폼 폴리마켓에서 개설된 지 얼마 되지 않은 계정 수십 개가 미국의 공격 가능성에 집중적으로 베팅한 것으로 나타났다. 이에 따라 베네수엘라 대통령 체포 작전 당시와 마찬가지로 군사기밀을 사전에 입수한 내부자가 거래에 나선 것 아니냐는 의혹이 제기된다. 28일(현지시간) 로이터통신에 따르면 데이터 분석업체 베트인텔(BETINT)은 최근 생성된 폴리마",
-     "date": "2026-12-29",
-     "logo_domain": "etnews.com",
-     "topics": [
-      "data"
-     ]
-    },
-    {
-     "title": "콴델라·싸토리우스코리아, 바이오공정 분석에 양자컴퓨팅 접목",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301684",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 프랑스의 광자 기반 양자컴퓨팅 기업 콴델라(Quandela)는 글로벌 바이오프로세싱 기업 싸토리우스(Sartorius)의 한국 법인인 싸토리우스코리아와 바이오공정 데이터 분석 분야의 업무협약(MOU)을 체결했다고 밝혔다.양사는 콴델라의 양자 리저버 컴퓨팅(QRC) 기술과 싸토리우스의 다변량 데이터 분석 솔루션 ‘SIMCA’를 결합한 하이브리드 분석 모델을 공동 연구해 왔으며, 이",
-     "date": "2026-12-28",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "data",
-      "health",
-      "frontier"
-     ]
-    },
-    {
-     "title": "유엔넷, ‘핀트’의 핵심 DB 인프라 고도화 ··· DBMS ‘타란툴라DB’ 구축",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301681",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] AI 데이터 플랫폼 데이터베이스 전문기업 유엔넷(대표 김주섭)은 디셈버앤컴퍼니가 운영하는 AI 기반 자산관리 서비스 ‘핀트(fint)’의 핵심 데이터베이스(DB) 인프라 고도화 프로젝트를 성공적으로 완료했다고 밝혔다.이번 프로젝트는 ‘핀트’의 대고객 서비스를 지원하는 핵심 DB 서버를 대상으로 진행됐다. 핀트 서비스 확장 및 이용고객의 꾸준한 증가에 따른 서버 장비 교체와 운영체",
-     "date": "2026-12-28",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "data",
-      "dx"
-     ]
-    },
-    {
-     "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+     "title": "\"매장 관리도 AI 비서에 맡겨\"...네이버 버드에 스마트플레이스 연동",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219046",
      "source": "AI타임즈",
      "category": "IT 미디어",
-     "summary": "북한 해커들이 피해자 유인부터 악성코드 제작, 탈취한 데이터 분석까지 범행 전반에 미국산 AI를 활용한 것으로 나타났다. 실제 해킹 조직의 1년치 인터넷 사용 기록을 통해 AI가 조직적인 사이버 범죄에 활용되는 실태가 드러났다.월스트리트저널(WSJ)은 25일(현지시간) 북한 해킹 조직과 관련된 서버에서 유출된 데이터를 분석한 결과, 1400명 이상 피해자의 파일과 해커들이 방문한 3만건 이상",
+     "summary": "네이버(대표 최수연)는 AI 비서 '버드(bird)'와 스마트플레이스 API를 연동해 플레이스 사업주의 매장 관리·운영 편의성을 높인다고 31일 밝혔다.이번 연동으로 플레이스 사업주는 버드와 대화만으로 업체 정보 등록·수정과 마케팅 활동, 주요 통계 확인 등 매장 운영 업무를 처리할 수 있다.리뷰 관리도 지원한다. 사업주가 \"요즘 우리 가게 리뷰 반응 어때?\"라고 물으면 버드가 플레이스의 리",
+     "date": "2026-12-31",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "agent",
+      "cx",
+      "devops"
+     ]
+    },
+    {
+     "title": "에이전틱 AI 시대, 오프라인 매장 고객경험의 재설계",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0VoSGV4UURBTEhHRVJReklQdTktVmVIVVAxeVlXRWlBX25Tb3pVN1NoMlJsWkRCb09QcE5DRG9DS3VobW1rUTRJeE9aQXgyRFMxQmU5endPY1FKNE14bzAySXpGOTNrWTdqR3JHRlNDQ01fdWF2Nm1UcGhNRUoyZmZja1lrcmhHX0FScmRrdnlLUms?oc=5",
+     "source": "딜로이트 안진",
+     "category": "컨설팅펌",
+     "summary": "에이전틱 AI 시대, 오프라인 매장 고객경험의 재설계 Deloitte",
+     "date": "2026-12-29",
+     "logo_domain": "deloitte.com",
+     "topics": [
+      "agent",
+      "cx"
+     ]
+    },
+    {
+     "title": "[주간 리포트] 2026년 IT 산업 10대 뉴스",
+     "url": "https://byline.network/2026/12/28-713/",
+     "source": "바이라인네트워크",
+     "category": "IT 미디어",
+     "summary": "바이라인 주간 프리미엄 트렌드 리포트 502호가 발간됐습니다. 이번 호 딥다이브에서는 바이라인네트워크가 꼽은 ‘2026년 IT 산업 10대 뉴스’를 다뤘습니다. 지난 한 주 동안 놓치지 말았어야 할 국내외 IT 이슈들이 무엇이 있었는지 ▲전기·전자 ▲인터넷·콘텐츠·게임 ▲커머스·물류 ▲디지털 금융 ▲AI·엔터프라이즈 IT ▲스타트업 등 분야별 핫토픽과 옐로스토리에서 확인하세요.",
+     "date": "2026-12-28",
+     "logo_domain": "byline.network",
+     "topics": [
+      "finance",
+      "manufacturing",
+      "cx",
+      "startup"
+     ]
+    },
+    {
+     "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력 - 지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUWmFyY0JMWlJ2Q1BlUXBTaG5Kb3F6S0VUcjZEcWJoN3RQQXJkUWFnUEotY05QNEU3Tnd3LUpLeHNYcTBqT1BXN211cW9HWmtLcXNLTzR3?oc=5",
+     "source": "지디넷코리아",
+     "category": "IT 미디어",
+     "summary": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력 지디넷코리아",
+     "date": "2026-12-27",
+     "logo_domain": "zdnet.co.kr",
+     "topics": [
+      "agent",
+      "cx"
+     ]
+    },
+    {
+     "title": "두쫀쿠부터 과일모찌까지…유통가 강타한 올해 SNS 인기 디저트",
+     "url": "https://www.etnews.com/20261226000011",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "올해 국내 편의점과 제과·식음료(F&B) 업체들이 사회관계망서비스(SNS)에서 인기를 끈 디저트를 잇따라 신메뉴로 내놨다. 26일 업계에 따르면 연초에는 두바이쫀득쿠키(두쫀쿠)를 응용한 상품이 쏟아졌다. 파리바게뜨는 1월 '두쫀타르트'를 출시해 전국 매장으로 판매 범위를 넓혔다. 스타벅스는 1월 30일 '두바이 쫀득롤'을 6개 매장에서 한정 판매했다. 투썸플레이스는 '두초생 미니'를 선보였다",
+     "date": "2026-12-26",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "cx"
+     ]
+    },
+    {
+     "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑",
+     "url": "https://www.etnews.com/20261226000009",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "우아한형제들이 운영하는 배달의민족(배민)이 퀵커머스(즉시배송)를 새 성장 축으로 삼아 배송 품목을 음식에서 장보기·화장품·패션 등으로 확대하고 있다. 26일 업계에 따르면 배민은 화장품을 직접 매입해 30분∼1시간 안에 배송하는 'B뷰티'를 운영하고 있다. 지난달 서울 신촌·신림·압구정 등 일부 지역에서 서비스를 시작했다. 지난 23일부터는 지방 일부 대도시로 대상 지역을 넓혔다. B뷰티는 ",
+     "date": "2026-12-26",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "manufacturing",
+      "cx"
+     ]
+    },
+    {
+     "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "앤트로픽의 '클로드'가 지난 1년간 웹사이트 방문 건수를 6배로 늘리며 구글의 '제미나이'를 턱밑까지 추격했다. 전체 AI 서비스의 웹 방문 증가분 중 86%를 챗GPT와 제미나이, 클로드가 차지하는 등 3대 AI 챗봇으로 이용이 집중되는 현상도 뚜렷해졌다.디지털 마케팅 전문업체 원리틀웹(onelittleweb)은 최근 공개한 '2027 AI 도구 순위 지수(2027 AI Tools Rank",
      "date": "2026-12-26",
      "logo_domain": "aitimes.com",
      "topics": [
-      "data",
-      "security",
-      "talent"
-     ]
-    },
-    {
-     "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
-     "url": "https://toss.tech/article/data-platform-kubernetes",
-     "source": "Toss Tech",
-     "category": "플랫폼 테크",
-     "summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
-     "date": "2026-12-24",
-     "logo_domain": "toss.im",
-     "topics": [
-      "data",
-      "finance",
-      "devops"
+      "genai",
+      "cx"
      ]
     }
    ]
@@ -2931,9 +2985,9 @@
   {
    "id": "cloud",
    "name": "클라우드",
-   "count": 8,
-   "baseline_avg": 16.5,
-   "growth_pct": -28,
+   "count": 13,
+   "baseline_avg": 15.0,
+   "growth_pct": -4,
    "spread": 4,
    "sources": [
     "AI타임즈",
@@ -2941,27 +2995,116 @@
     "바이라인네트워크",
     "지디넷코리아"
    ],
-   "score": 11.04,
+   "score": 12.32,
    "keywords": [
     "클라우드",
+    "소버린",
     "csp",
     "aws"
    ],
    "series": [
     0,
     2,
-    0,
-    6,
-    12,
+    1,
+    9,
+    9,
     16,
-    10,
-    23,
-    13,
-    10,
-    20,
-    8
+    15,
+    17,
+    16,
+    12,
+    15,
+    13
    ],
    "articles": [
+    {
+     "title": "[송년뉴스⑳] AI 보안 시장 선점 경쟁 격화 ··· 사이버 보안 기업 M&A 급증",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301805",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public",
+      "startup"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑲] 엔비디아 명과 암 ··· ‘포토닉스·루빈’ 진격과 젠슨 황 사임·복귀 파동",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301804",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 … 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 소버",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑱] 한국형 ‘AI 고속도로’ 본궤도 ··· ‘국가 AI 컴퓨팅센터’ 착공",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301803",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑰] 국산 NPU·네트워크, ‘K-AI 인프라’ 자립 시험대 올라",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301800",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "infra",
+      "public"
+     ]
+    },
+    {
+     "title": "[송년뉴스⑯] 생성형 AI, 영상 시안·편집에 적용 ··· 소재 검수까지 제작 공정 포함",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301798",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+     "date": "2026-12-31",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "genai",
+      "agent",
+      "ai-strategy",
+      "cloud",
+      "security",
+      "public"
+     ]
+    },
     {
      "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
      "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
@@ -3078,22 +3221,110 @@
    ]
   },
   {
+   "id": "data",
+   "name": "데이터·분석",
+   "count": 4,
+   "baseline_avg": 2.0,
+   "growth_pct": 102,
+   "spread": 3,
+   "sources": [
+    "AI타임즈",
+    "데이터넷",
+    "전자신문"
+   ],
+   "score": 8.94,
+   "keywords": [
+    "데이터 분석",
+    "데이터 플랫폼",
+    "데이터베이스"
+   ],
+   "series": [
+    0,
+    0,
+    0,
+    4,
+    5,
+    3,
+    2,
+    1,
+    4,
+    1,
+    2,
+    4
+   ],
+   "articles": [
+    {
+     "title": "美 쿠바 공습 직전 폴리마켓서 '수상한 베팅'…신규 계정 61개, 1시간내 베팅해 14만달러 수익",
+     "url": "https://www.etnews.com/20261229000241",
+     "source": "전자신문",
+     "category": "IT 미디어",
+     "summary": "미국의 쿠바 공습을 앞두고 온라인 예측시장 플랫폼 폴리마켓에서 개설된 지 얼마 되지 않은 계정 수십 개가 미국의 공격 가능성에 집중적으로 베팅한 것으로 나타났다. 이에 따라 베네수엘라 대통령 체포 작전 당시와 마찬가지로 군사기밀을 사전에 입수한 내부자가 거래에 나선 것 아니냐는 의혹이 제기된다. 28일(현지시간) 로이터통신에 따르면 데이터 분석업체 베트인텔(BETINT)은 최근 생성된 폴리마",
+     "date": "2026-12-29",
+     "logo_domain": "etnews.com",
+     "topics": [
+      "data"
+     ]
+    },
+    {
+     "title": "콴델라·싸토리우스코리아, 바이오공정 분석에 양자컴퓨팅 접목",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301684",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "[데이터넷] 프랑스의 광자 기반 양자컴퓨팅 기업 콴델라(Quandela)는 글로벌 바이오프로세싱 기업 싸토리우스(Sartorius)의 한국 법인인 싸토리우스코리아와 바이오공정 데이터 분석 분야의 업무협약(MOU)을 체결했다고 밝혔다.양사는 콴델라의 양자 리저버 컴퓨팅(QRC) 기술과 싸토리우스의 다변량 데이터 분석 솔루션 ‘SIMCA’를 결합한 하이브리드 분석 모델을 공동 연구해 왔으며, 이",
+     "date": "2026-12-28",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "data",
+      "health",
+      "frontier"
+     ]
+    },
+    {
+     "title": "유엔넷, ‘핀트’의 핵심 DB 인프라 고도화 ··· DBMS ‘타란툴라DB’ 구축",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301681",
+     "source": "데이터넷",
+     "category": "IT 미디어",
+     "summary": "[데이터넷] AI 데이터 플랫폼 데이터베이스 전문기업 유엔넷(대표 김주섭)은 디셈버앤컴퍼니가 운영하는 AI 기반 자산관리 서비스 ‘핀트(fint)’의 핵심 데이터베이스(DB) 인프라 고도화 프로젝트를 성공적으로 완료했다고 밝혔다.이번 프로젝트는 ‘핀트’의 대고객 서비스를 지원하는 핵심 DB 서버를 대상으로 진행됐다. 핀트 서비스 확장 및 이용고객의 꾸준한 증가에 따른 서버 장비 교체와 운영체",
+     "date": "2026-12-28",
+     "logo_domain": "datanet.co.kr",
+     "topics": [
+      "data",
+      "dx"
+     ]
+    },
+    {
+     "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+     "source": "AI타임즈",
+     "category": "IT 미디어",
+     "summary": "북한 해커들이 피해자 유인부터 악성코드 제작, 탈취한 데이터 분석까지 범행 전반에 미국산 AI를 활용한 것으로 나타났다. 실제 해킹 조직의 1년치 인터넷 사용 기록을 통해 AI가 조직적인 사이버 범죄에 활용되는 실태가 드러났다.월스트리트저널(WSJ)은 25일(현지시간) 북한 해킹 조직과 관련된 서버에서 유출된 데이터를 분석한 결과, 1400명 이상 피해자의 파일과 해커들이 방문한 3만건 이상",
+     "date": "2026-12-26",
+     "logo_domain": "aitimes.com",
+     "topics": [
+      "data",
+      "security",
+      "talent"
+     ]
+    }
+   ]
+  },
+  {
    "id": "frontier",
    "name": "양자·차세대 기술",
-   "count": 8,
-   "baseline_avg": 5.8,
-   "growth_pct": 41,
+   "count": 6,
+   "baseline_avg": 6.0,
+   "growth_pct": 22,
    "spread": 3,
    "sources": [
     "데이터넷",
     "바이라인네트워크",
     "전자신문"
    ],
-   "score": 10.12,
+   "score": 8.94,
    "keywords": [
-    "블록체인",
     "양자",
-    "양자내성암호"
+    "양자내성암호",
+    "블록체인"
    ],
    "series": [
     0,
@@ -3102,12 +3333,12 @@
     3,
     0,
     0,
-    2,
+    3,
+    5,
     6,
-    5,
-    5,
+    6,
     7,
-    8
+    6
    ],
    "articles": [
     {
@@ -3190,33 +3421,6 @@
       "finance",
       "frontier"
      ]
-    },
-    {
-     "title": "NHN KCP, 블록체인 기반 쿠폰 토큰화 기술 특허 등록",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301647",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 종합결제기업 NHN KCP(대표 박준석)는 내년 토큰증권(STO) 제도 시행을 앞두고 디지털 자산의 안전한 거래와 이용자 권리 보호를 위한 핵심 기술을 확보했다고 밝혔다. NHN KCP는 ‘블록체인 기반 토큰화 쿠폰 처리 시스템’에 대해 특허 등록(제10-3017175호)을 마쳤다. 이 특허 기술은 기존 바코드나 QR코드 형태의 쿠폰을 블록체인 기반 토큰으로 전환하고, 전자지갑과",
-     "date": "2026-12-24",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "finance",
-      "cx",
-      "frontier"
-     ]
-    },
-    {
-     "title": "로커스체인, 내년 1분기 메인넷 공식 출시 ··· ‘하이퍼스케일 블록체인 시대’ 연다",
-     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301644",
-     "source": "데이터넷",
-     "category": "IT 미디어",
-     "summary": "[데이터넷] 차세대 퍼블릭 블록체인 로커스체인(Locus Chain)을 개발해 온 블룸테크놀로지는 ‘로커스체인 메인넷 런칭 - 하이퍼스케일 블록체인 시대의 개막’ 행사를 열고, 내년 1분기 메인넷 출시 일정과 핵심 기술 성과, 글로벌 생태계 확장 전략을 공개했다.이번 행사는 2017년 개발 착수 이후 약 10년간 이어온 연구개발의 결실을 공개하고, 본격적인 상용화의 시작을 알리는 자리로 마련",
-     "date": "2026-12-24",
-     "logo_domain": "datanet.co.kr",
-     "topics": [
-      "finance",
-      "frontier"
-     ]
     }
    ]
   },
@@ -3224,15 +3428,15 @@
    "id": "energy",
    "name": "에너지·ESG",
    "count": 4,
-   "baseline_avg": 10.0,
-   "growth_pct": -37,
+   "baseline_avg": 9.2,
+   "growth_pct": -28,
    "spread": 3,
    "sources": [
     "AI타임즈",
     "데이터넷",
     "전자신문"
    ],
-   "score": 6.96,
+   "score": 7.14,
    "keywords": [
     "기후",
     "전력",
@@ -3242,14 +3446,14 @@
    "series": [
     1,
     0,
-    6,
+    9,
+    8,
+    8,
     7,
     11,
+    10,
+    9,
     6,
-    10,
-    13,
-    5,
-    10,
     12,
     4
    ],
@@ -3315,14 +3519,14 @@
    "name": "헬스케어",
    "count": 3,
    "baseline_avg": 4.0,
-   "growth_pct": 3,
+   "growth_pct": 8,
    "spread": 3,
    "sources": [
     "IT조선",
     "데이터넷",
     "전자신문"
    ],
-   "score": 6.96,
+   "score": 7.06,
    "keywords": [
     "제약",
     "바이오",
@@ -3332,13 +3536,13 @@
     0,
     0,
     0,
-    0,
-    4,
+    1,
+    3,
     5,
     4,
     3,
-    7,
-    3,
+    8,
+    2,
     3,
     3
    ],
@@ -3388,31 +3592,31 @@
   {
    "id": "dx",
    "name": "디지털 전환",
-   "count": 4,
-   "baseline_avg": 8.0,
-   "growth_pct": -40,
+   "count": 3,
+   "baseline_avg": 6.8,
+   "growth_pct": -53,
    "spread": 2,
    "sources": [
     "데이터넷",
     "지디넷코리아"
    ],
-   "score": 4.6,
+   "score": 3.54,
    "keywords": [
     "고도화"
    ],
    "series": [
     0,
     1,
-    1,
-    5,
-    12,
+    3,
     4,
-    6,
-    13,
-    6,
+    11,
+    4,
+    12,
     7,
+    9,
+    5,
     6,
-    4
+    3
    ],
    "articles": [
     {
@@ -3458,20 +3662,6 @@
       "data",
       "dx"
      ]
-    },
-    {
-     "title": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화 - 지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQWxIQ2dkQmliclFaTTBkMVNLb0dVcERxcjJnR2p6OTdnZndvYTJ3VDlQQnFjRy11dVVvRzJwZG9XNFdBMXUxM2EwTml1cVJTeGJSemp3?oc=5",
-     "source": "지디넷코리아",
-     "category": "IT 미디어",
-     "summary": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화 지디넷코리아",
-     "date": "2026-12-24",
-     "logo_domain": "zdnet.co.kr",
-     "topics": [
-      "security",
-      "dx",
-      "finance"
-     ]
     }
    ]
   },
@@ -3497,12 +3687,12 @@
     0,
     2,
     0,
-    3,
-    2,
+    4,
+    1,
     5,
     0,
-    1,
-    8,
+    2,
+    7,
     1
    ],
    "articles": [
@@ -3522,6 +3712,430 @@
   }
  ],
  "feed": [
+  {
+   "title": "한국지능정보사회진흥원, 2027년 AI 전망...‘에이전트 통제’ 핵심 과제로 - www.cwn.kr",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QRmNLZVVVOFZFYVJYY3Jia0ZkREcxQ3hvTEV4amM0LU9ZWXpRaVZ3bHRwR3J2LTBmcnZhVzRud2k4OU8tYnBId1FqSWc4OGVfT1FwbC1aT0VwOXNXQXRHS21B?oc=5",
+   "source": "NIA",
+   "category": "국내 연구기관",
+   "summary": "한국지능정보사회진흥원, 2027년 AI 전망...‘에이전트 통제’ 핵심 과제로 www.cwn.kr",
+   "date": "2026-12-31",
+   "logo_domain": "nia.or.kr",
+   "topics": [
+    "agent"
+   ]
+  },
+  {
+   "title": "NIA \"내년 AI 투자, 규모보다 성과…에이전트 신뢰 확보 관건\" - 디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Wbk5lbXRNUU1XTFRXZXI1dG9Td1E1WVM5djRuX3dsWjZYaTVTWE1KX2lZNGJndTdOTHR1SWs5ckxJYW5Gb3d6UDFndjVaRWJxWTh5WndueFJBNDBHSGFQZVNLa1FhZUJGRzdTby1BeHVSQjA?oc=5",
+   "source": "NIA",
+   "category": "국내 연구기관",
+   "summary": "NIA \"내년 AI 투자, 규모보다 성과…에이전트 신뢰 확보 관건\" 디지털투데이",
+   "date": "2026-12-31",
+   "logo_domain": "nia.or.kr",
+   "topics": [
+    "agent"
+   ]
+  },
+  {
+   "title": "AI에 쇼핑부터 연구개발까지 맡긴다…내년 핵심과제는 'AI 통제' - 매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIbmtOZmplYkNHSWJXR0lROXFhcEtBY3MzdHpjOFlrZzRlNW52aXQ5YTRocE5oWVR6dWNhZ3lKSTdBQzloa1VxNnFyN2xsNUE0VWc?oc=5",
+   "source": "NIA",
+   "category": "국내 연구기관",
+   "summary": "AI에 쇼핑부터 연구개발까지 맡긴다…내년 핵심과제는 'AI 통제' 매일경제 마켓",
+   "date": "2026-12-31",
+   "logo_domain": "nia.or.kr",
+   "topics": [
+    "ai-strategy"
+   ]
+  },
+  {
+   "title": "2027년은 'AI가 직접 일하는 해'…권한·책임 기준이 핵심 과제 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kVjI3bkdmUzAxX0tqLWgzQUlLbFN5Z1h4WFhfQ1VvN0Q1ZHBuYVk0a255YlJ5YjFsMkdrVmZTeEhaS195NW9KNk01STJFbW5hS2JQbExtQzlBUTlncFdBTNIBeEFVX3lxTE43ekRqR2ViRlpOaFBhaUo2YTE1NEViVDMyOHp5MXZyRTgzcEVXS1NwRUdSQmxfdEpSQlgwMjJPdEduWXllUEZKVWo5N2NfSk9ZWm9lRmN5b09HQ2pvTUZja1AyUUZIcVlseXhxblE0M2E4d0l1WlJpSg?oc=5",
+   "source": "NIA",
+   "category": "국내 연구기관",
+   "summary": "2027년은 'AI가 직접 일하는 해'…권한·책임 기준이 핵심 과제 뉴시스",
+   "date": "2026-12-31",
+   "logo_domain": "nia.or.kr",
+   "topics": [
+    "ai-strategy"
+   ]
+  },
+  {
+   "title": "돈 써도 효과 없다면 '퇴출'… 내년 AI 시장 가를 12가지 변수는? - 블로터",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YZkNXcUFWNkxVVFRFTnNNSFptTHBjYURtc2tsZVNrT0VVczhyWTZCVW5kQm1kdWJiZlBFNGdPM2RFSnhwRTBuQlgxUTFGUHdZYU1TRjk1czQ0RUpQN3QtcEVQX3ZFcHQy0gFsQVVfeXFMTWNsOGR0WTZFM2d3aTc3VDIwdGZRS1B4bVN2bDFTQkp6UUNjWE45UE9NdU90OTR1TFNWc3ZRNl9tYTNvY3M4aFNoRkF2cUdiSW9GZEdDQ0dMZmlxblMwLTNCWklBZlA0RGsyYjFE?oc=5",
+   "source": "NIA",
+   "category": "국내 연구기관",
+   "summary": "돈 써도 효과 없다면 '퇴출'… 내년 AI 시장 가를 12가지 변수는? 블로터",
+   "date": "2026-12-31",
+   "logo_domain": "nia.or.kr",
+   "topics": [
+    "ai-strategy"
+   ]
+  },
+  {
+   "title": "취약점 대응, 발견하고도 왜 늦어질까? 보안 위기 대응의 결정권 공백",
+   "url": "https://www.samsungsds.com/kr/insights/cybersecurity-vulnerability-response-decision-authority.html",
+   "source": "Samsung SDS 인사이트",
+   "category": "한국 대기업",
+   "summary": "",
+   "date": "2026-12-31",
+   "logo_domain": "samsungsds.com",
+   "topics": [
+    "security"
+   ]
+  },
+  {
+   "title": "“머스크의 AI '그록', 1년 넘게 '클로드'에 배웠다”… 스페이스X 주가 '출렁'",
+   "url": "https://www.etnews.com/20261231000061",
+   "source": "전자신문",
+   "category": "IT 미디어",
+   "summary": "일론 머스크가 이끄는 스페이스X의 엔지니어들이 경쟁사 앤트로픽의 인공지능(AI) 챗봇 '클로드'를 몰래 활용해 자체 AI 챗봇 '그록'을 학습시킨 사실이 알려지면서 주가가 하락했다. 30일(현지시간) 뉴욕증시에서 스페이스X(NASDAQ: SPCX)는 전 거래일 대비 2.27% 하락한 151.00달러에 거래됐다. 장중 한때 148.91달러까지 밀리며 3% 넘게 하락하기도 했다. 이날 하락은 그",
+   "date": "2026-12-31",
+   "logo_domain": "etnews.com",
+   "topics": [
+    "ai-strategy"
+   ]
+  },
+  {
+   "title": "국힘, 올해 마지막 최고위도 장외서 대여 공세…“조희대 탄핵 배후는 李대통령”",
+   "url": "https://www.etnews.com/20261231000066",
+   "source": "전자신문",
+   "category": "IT 미디어",
+   "summary": "국민의힘이 31일 청와대 앞에서 올해 마지막 최고위원회의를 열고 조희대 대법원장 탄핵소추와 관련해 이재명 대통령의 입장 표명을 촉구했다. 특히 탄핵 반대 집회에 참여한 청소년에 대한 교육 당국의 사찰 의혹을 제기하며 대여 공세 수위를 끌어올렸다. 장동혁 국민의힘 대표는 이날 최고위원회의에서 “교과서 속 삼권분립을 직접 지키겠다고 나선 청소년들에 대해 이재명 정권이 들이댄 것은 불법 사찰, 블",
+   "date": "2026-12-31",
+   "logo_domain": "etnews.com",
+   "topics": []
+  },
+  {
+   "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입",
+   "url": "https://www.etnews.com/20261230000414",
+   "source": "전자신문",
+   "category": "IT 미디어",
+   "summary": "새해부터 제조 인공지능(AI) 분야 취업 희망자는 월 100만원의 교육훈련수당을 받고 기업에서 실무 경험도 쌓을 수 있게 된다. 공공 현장에는 AI 로봇 1400여대가 투입돼 순찰·경계 등 위험하거나 일손이 부족한 업무를 돕는다. 장보기부터 세금 상담, 보이스피싱 탐지까지 생활 전반에 공공 AI 서비스도 확대된다. 정부는 최근 '2027년부터 이렇게 달라집니다' 책자를 발간하며 이같이 밝혔다",
+   "date": "2026-12-31",
+   "logo_domain": "etnews.com",
+   "topics": [
+    "ai-strategy",
+    "security",
+    "public",
+    "manufacturing",
+    "robotics"
+   ]
+  },
+  {
+   "title": "'빌보드 정상' 두 번 밟은 에이티즈, 연말 결산도 '풍년'",
+   "url": "https://www.etnews.com/20261231000049",
+   "source": "전자신문",
+   "category": "IT 미디어",
+   "summary": "그룹 에이티즈(ATEEZ)가 2026년 미국 '빌보드 200' 정상을 두 차례 거머쥐고 외신 연말 결산과 국내 음원 성적까지 챙겼다. 에이티즈는 지난달 발매한 열다섯 번째 미니앨범 'GOLDEN HOUR : Part.6'로 2026년 두",
+   "date": "2026-12-31",
+   "logo_domain": "etnews.com",
+   "topics": []
+  },
+  {
+   "title": "정용진, 트럼프·머스크 만난다…美 첨단산업 투자 협력 모색",
+   "url": "https://www.etnews.com/20261231000043",
+   "source": "전자신문",
+   "category": "IT 미디어",
+   "summary": "정용진 신세계그룹 회장이 도널드 트럼프 미국 대통령이 주최하는 신년맞이 행사에 참석한다. 미국 정·재계 주요 인사와 교류하고 일본·대만 경제계 인사들과 첨단산업 분야 투자 협력을 모색하는 등 그룹의 미래 성장동력 확보에 나선다. 31일 신세계그룹에 따르면 정 회장은 이날(현지시간) 미국 플로리다주 마러라고 리조트에서 열리는 트럼프 대통령 주최 신년맞이 행사에 참석한다. 정 회장은 트럼프 대통",
+   "date": "2026-12-31",
+   "logo_domain": "etnews.com",
+   "topics": [
+    "talent"
+   ]
+  },
+  {
+   "title": "술레이먼 \"2027년 AI 통제 불능 사고 발생...개발 일시 중단 합의할 것\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219042",
+   "source": "AI타임즈",
+   "category": "IT 미디어",
+   "summary": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 2027년 AI가 인간의 통제에서 벗어나는 중대한 사고가 발생하고, 대형 재난을 계기로 주요국이 AI 개발을 일시 중단하는 데 합의할 것으로 전망했다. AI의 재귀적 자기개선(RSI)이 본격화하며 인간이 기술 발전 속도를 통제하기 어려워질 것이라는 분석이다.술레이먼 CEO는 29일(현지시간) 공식 홈페이지에 공개한 '2027년 AI에 관한",
+   "date": "2026-12-31",
+   "logo_domain": "aitimes.com",
+   "topics": [
+    "talent"
+   ]
+  },
+  {
+   "title": "산업은행, 반도체·AIDC 등 메가프로젝트에 4조 특별자금 공급",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219049",
+   "source": "AI타임즈",
+   "category": "IT 미디어",
+   "summary": "한국산업은행이 반도체와 AI 데이터센터, 피지컬 AI 등 AI 산업과 지역 특화산업을 지원하기 위해 총 6조원 규모의 신규 대출상품을 내놓는다.산업은행은 내년 1월 4일 '메가프로젝트 특별자금'과 '5극3특 성장엔진 특별자금'을 출시한다고 30일 밝혔다. 잠재 성장률 반등과 경제 대도약을 위한 정부 주요정책을 적기 지원하기 위한 상품이다.메가프로젝트 특별자금은 총 4조원 규모로 정부가 지난 ",
+   "date": "2026-12-31",
+   "logo_domain": "aitimes.com",
+   "topics": [
+    "infra",
+    "public",
+    "finance",
+    "robotics"
+   ]
+  },
+  {
+   "title": "\"매장 관리도 AI 비서에 맡겨\"...네이버 버드에 스마트플레이스 연동",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219046",
+   "source": "AI타임즈",
+   "category": "IT 미디어",
+   "summary": "네이버(대표 최수연)는 AI 비서 '버드(bird)'와 스마트플레이스 API를 연동해 플레이스 사업주의 매장 관리·운영 편의성을 높인다고 31일 밝혔다.이번 연동으로 플레이스 사업주는 버드와 대화만으로 업체 정보 등록·수정과 마케팅 활동, 주요 통계 확인 등 매장 운영 업무를 처리할 수 있다.리뷰 관리도 지원한다. 사업주가 \"요즘 우리 가게 리뷰 반응 어때?\"라고 물으면 버드가 플레이스의 리",
+   "date": "2026-12-31",
+   "logo_domain": "aitimes.com",
+   "topics": [
+    "agent",
+    "cx",
+    "devops"
+   ]
+  },
+  {
+   "title": "문체부, 국악·드론 영상 등 AI 학습용 문화데이터 90만 건 개방",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219045",
+   "source": "AI타임즈",
+   "category": "IT 미디어",
+   "summary": "국악 음원과 관광지 드론 영상, 전통 문양 등 한국 문화를 담은 데이터 90만 건이 AI 학습과 산업적 활용을 위해 개방됐다. 문화체육관광부는 문화 공공데이터 19종을 공공데이터포털에 개방했다고 31일 밝혔다.이번에 개방된 데이터는 국립국악원·국립세종도서관·한국관광공사·한국문화정보원이 보유한 텍스트·이미지·음원·3D 자료를 AI 학습에 맞게 가공한 것으로 파일 데이터 9종과 API 10종으로",
+   "date": "2026-12-31",
+   "logo_domain": "aitimes.com",
+   "topics": [
+    "public",
+    "devops"
+   ]
+  },
+  {
+   "title": "\"묻는 AI에서 일 맡기는 AI로\" - 12월 영풍문고 AI 베스트셀러 10선",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219028",
+   "source": "AI타임즈",
+   "category": "IT 미디어",
+   "summary": "\"묻는 AI에서 일 맡기는 AI로\"2026년 12월 영풍문고 AI 베스트셀러 10선 상세보기 2026년을 마무리하는 12월의 마지막 날, 영풍문고 AI 분야 도서를 결산한다. 12월 순위에는 한 해 동안 달라진 독자의 관심이 담겼다. AI에게 무엇을 물을지를 넘어 어떤 일을 어떻게 맡길지를 알려 주는 책들이 앞자리를 차지했다.1위는 길벗이 펴낸 『클로드 코드 제대로 시작하기』다. 바이브 코딩",
+   "date": "2026-12-31",
+   "logo_domain": "aitimes.com",
+   "topics": [
+    "devops"
+   ]
+  },
+  {
+   "title": "[그게 뭔가요] 스트리머가 게임에 왜 나와?…실사 영상 게임(FMV)의 부활",
+   "url": "https://byline.network/2026/12/30-669/",
+   "source": "바이라인네트워크",
+   "category": "IT 미디어",
+   "summary": "영상을 시청하는 듯하지만 내가 전개를 결정할 수 있는 게임이 있습니다. 바로 ‘FMV(Full Motion Video)’ 게임인데요. 우리 말로는 실사 영상 게임 정도로 풀 수 있겠네요. FMV 게임의 특징은 상호작용이 가능하다는 겁니다. 영상을 감상하는 건 물론 이용자가 직접 이야기 전개에 개입할 수 있죠. 그에 따라 전개도 달라집니다.",
+   "date": "2026-12-31",
+   "logo_domain": "byline.network",
+   "topics": []
+  },
+  {
+   "title": "[송년뉴스⑳] AI 보안 시장 선점 경쟁 격화 ··· 사이버 보안 기업 M&A 급증",
+   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301805",
+   "source": "데이터넷",
+   "category": "IT 미디어",
+   "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+   "date": "2026-12-31",
+   "logo_domain": "datanet.co.kr",
+   "topics": [
+    "genai",
+    "agent",
+    "ai-strategy",
+    "cloud",
+    "security",
+    "public",
+    "startup"
+   ]
+  },
+  {
+   "title": "[송년뉴스⑲] 엔비디아 명과 암 ··· ‘포토닉스·루빈’ 진격과 젠슨 황 사임·복귀 파동",
+   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301804",
+   "source": "데이터넷",
+   "category": "IT 미디어",
+   "summary": "AI가 뒤흔든 2026년 … 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 소버",
+   "date": "2026-12-31",
+   "logo_domain": "datanet.co.kr",
+   "topics": [
+    "genai",
+    "agent",
+    "ai-strategy",
+    "cloud",
+    "security",
+    "infra",
+    "public"
+   ]
+  },
+  {
+   "title": "[송년뉴스⑱] 한국형 ‘AI 고속도로’ 본궤도 ··· ‘국가 AI 컴퓨팅센터’ 착공",
+   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301803",
+   "source": "데이터넷",
+   "category": "IT 미디어",
+   "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+   "date": "2026-12-31",
+   "logo_domain": "datanet.co.kr",
+   "topics": [
+    "genai",
+    "agent",
+    "ai-strategy",
+    "cloud",
+    "security",
+    "public"
+   ]
+  },
+  {
+   "title": "[송년뉴스⑰] 국산 NPU·네트워크, ‘K-AI 인프라’ 자립 시험대 올라",
+   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301800",
+   "source": "데이터넷",
+   "category": "IT 미디어",
+   "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+   "date": "2026-12-31",
+   "logo_domain": "datanet.co.kr",
+   "topics": [
+    "genai",
+    "agent",
+    "ai-strategy",
+    "cloud",
+    "security",
+    "infra",
+    "public"
+   ]
+  },
+  {
+   "title": "[송년뉴스⑯] 생성형 AI, 영상 시안·편집에 적용 ··· 소재 검수까지 제작 공정 포함",
+   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301798",
+   "source": "데이터넷",
+   "category": "IT 미디어",
+   "summary": "AI가 뒤흔든 2026년 ··· 인프라 ‘초격차’와 보안 ‘대격변’[데이터넷] 2026년은 AI가 단순한 도구를 넘어 스스로 판단하고 실행하는 ‘에이전트’로 진화하며 ICT 산업 전반에 거대한 파장을 일으켰다. 기업 현장에서는 AI 에이전트 도입과 투자수익률(ROI) 검증이 본격화됐고, 정부 역시 AI 기본법 시행과 독자 AI 파운데이션 모델 육성, 한국형 AI 고속도로 구축에 속도를 내며 ",
+   "date": "2026-12-31",
+   "logo_domain": "datanet.co.kr",
+   "topics": [
+    "genai",
+    "agent",
+    "ai-strategy",
+    "cloud",
+    "security",
+    "public"
+   ]
+  },
+  {
+   "title": "망고부스트, 국민성장펀드 외국계 첫 투자 대상 선정…200억원 간접투자 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CdWh4Tm0zaDZBLUJtZXFvRG5sYUZObzZBLVZOS0daT0UwSnN0X1hSUmVadkRTZTlhak1hMGx6X2JXU1VncS1yYkVWUDU4TlM1cTJNVmlmd1ZQM2s0Z1lDRg?oc=5",
+   "source": "지디넷코리아",
+   "category": "IT 미디어",
+   "summary": "망고부스트, 국민성장펀드 외국계 첫 투자 대상 선정…200억원 간접투자 지디넷코리아",
+   "date": "2026-12-31",
+   "logo_domain": "zdnet.co.kr",
+   "topics": []
+  },
+  {
+   "title": "평가위원 명단 유출 의혹 여전한데…시도·새올 수주전 주목 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81ODkxMDNfazhuZXNvbFRUV1d0OVYySHAxM3AyLVFxanE4Z2RqSW9XSnJSWHF2X0Jubkx5el9UblpwLUVoeWkxc1Z3RDBfOFNZcUt3Q2hB?oc=5",
+   "source": "지디넷코리아",
+   "category": "IT 미디어",
+   "summary": "평가위원 명단 유출 의혹 여전한데…시도·새올 수주전 주목 지디넷코리아",
+   "date": "2026-12-31",
+   "logo_domain": "zdnet.co.kr",
+   "topics": [
+    "security"
+   ]
+  },
+  {
+   "title": "\"제조AX, 아직 60점 수준\"…매출·이익·경쟁력으로 증명해야 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93SHowWW1oSV9wc2RrT3ZidkJZSDRoQ3Z4OHZ6V0F3eEx2WkwxYkJRWW9TU1hvZnAzVHZOTV95UVJxS0haZXZjZUdGRmpWZkdHZy1aZURB?oc=5",
+   "source": "지디넷코리아",
+   "category": "IT 미디어",
+   "summary": "\"제조AX, 아직 60점 수준\"…매출·이익·경쟁력으로 증명해야 지디넷코리아",
+   "date": "2026-12-31",
+   "logo_domain": "zdnet.co.kr",
+   "topics": [
+    "ai-strategy",
+    "manufacturing"
+   ]
+  },
+  {
+   "title": "문체부 예산 9조원 시대…AI가 K콘텐츠 성장 공식 바꾼다 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETElQMzN2SnVrRHRVOHh4clpuYmRTTVY1dWVXYklfVVRoNlhlVThvT25UWVpKMmNMZDZMMEsyT0M2aG01MEpqbDJ2VjJITGdDd1ZhSDNB?oc=5",
+   "source": "지디넷코리아",
+   "category": "IT 미디어",
+   "summary": "문체부 예산 9조원 시대…AI가 K콘텐츠 성장 공식 바꾼다 지디넷코리아",
+   "date": "2026-12-31",
+   "logo_domain": "zdnet.co.kr",
+   "topics": [
+    "ai-strategy"
+   ]
+  },
+  {
+   "title": "SW기술자 일평균임금 43만 5345원…전년비 4.96%↑ - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92LXQ2Xzl2MDJEVHF0cEhuOHUtR2QtSkdsbHpNNy1QR0xyZ0Rfa2NtTHVRbW5VRjVid05JWE1CaElNcl96VjFzTXJleDFIXy05cXVmdWxn?oc=5",
+   "source": "지디넷코리아",
+   "category": "IT 미디어",
+   "summary": "SW기술자 일평균임금 43만 5345원…전년비 4.96%↑ 지디넷코리아",
+   "date": "2026-12-31",
+   "logo_domain": "zdnet.co.kr",
+   "topics": []
+  },
+  {
+   "title": "[2027 신년사] 손보협회장 “재무부담·해킹위협 커져… 대응 강화해야” - IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qekU5WHZ2NDZJVjFsS1I0MFZXclA3V1U4OEk0SHluc0xSczJyNmJFRmM1dG1RTlVhczRCdWFZRkFabjJqOVBpeHlZY3FYbG1ETlN3cFFWY3VOd2hvS3NVbUdFZko5TlEzNkUyNFZMbEbSAXRBVV95cUxOTkoydUtHOW5Edk4zQ21HU0Njd2R1OHNqQ1A5QkU0bVhmUlE0UmczWDktYm03SnVrQi1SVlo4bjJIdjY4aWs2NWoxTFk0Qmx3WlkxVko1NVZWWkVZNzlNNzBJMTIzWDJFZVduNEF4OUl3aHRnSQ?oc=5",
+   "source": "IT조선",
+   "category": "IT 미디어",
+   "summary": "[2027 신년사] 손보협회장 “재무부담·해킹위협 커져… 대응 강화해야” IT조선",
+   "date": "2026-12-31",
+   "logo_domain": "it.chosun.com",
+   "topics": [
+    "security"
+   ]
+  },
+  {
+   "title": "[2027 신년사] 생보협회장 “본업 경쟁력 강화… 연금·요양서 성장 기회 모색” - IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93ODBaa1NUWVFSbWxnSGdGam5jeXlZN0dHTTFCM19pMjVuVXlHOURMVjQzSUdwZzNpWGVrSWNkc0tRYllaTDJKZzhDZkdORXZUUmIxTHZnMFRwaWdsQjhXSVV4R2xWZ3pkMkJxLVI2MnHSAXRBVV95cUxQX3pidGRyNmRIUnlxUFFFTXlYSGlISElZc09EeGhfMmtrcDZmeVM3dE1iZkQ0NENmcEw3LUR0TGFrXzBkUThJSUd2bk0tSS1yVXRPLUd5OFRaNV84dExxUV95QmVXTEhrMV9XbERQWV9CYi02bg?oc=5",
+   "source": "IT조선",
+   "category": "IT 미디어",
+   "summary": "[2027 신년사] 생보협회장 “본업 경쟁력 강화… 연금·요양서 성장 기회 모색” IT조선",
+   "date": "2026-12-31",
+   "logo_domain": "it.chosun.com",
+   "topics": []
+  },
+  {
+   "title": "[2027 신년사] 은행연합회장 “AI 금융보안 강화·디지털자산 선제 대응” - IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55T1FsSGJYbDcyRkdJUHFsX1hkS3h2QUtxakxMV045MmNPMTRoRUNnTmg1eUNZS2lJUG9YWjdENG8yZW92aW90UWJkbUhUdXhKMDlxcjdnZTI4eDJEc1hZSE1iLVRjZmNrSXMyd2lHanXSAXRBVV95cUxOZktXSDdTdmFrOVVaOTJYUFVzc005XzhLc1BsX2c1MVFoZm9mamZLYWNFT1VPS2ptNmV3ZjMxNVkyZlNZTW5zVzYwMVVzWmFraVotcDBhcUEwT3dkMXh3NHdyOEtLZU8tTFVQRzRkemtXcnJBMw?oc=5",
+   "source": "IT조선",
+   "category": "IT 미디어",
+   "summary": "[2027 신년사] 은행연합회장 “AI 금융보안 강화·디지털자산 선제 대응” IT조선",
+   "date": "2026-12-31",
+   "logo_domain": "it.chosun.com",
+   "topics": [
+    "security",
+    "finance"
+   ]
+  },
+  {
+   "title": "KT ‘이음큐브’, KTX 열차 조회부터 예매·결제까지 - IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UYzZBdWh6MEZvVlA3Y0N0dzR2UXNwWVhYc292c2RrTDdsamJKcm5mMlBpT3E0ZDJVdlpFZjZ0UkNBUktsNjhHeDdTckxRRmRFYjRUUjNqUW1DOHpGQUdjSnpkUGxWdnVEVmRHVlpNTDLSAXRBVV95cUxNY1FoR05oOUVoRGNaN2tHZy16aEdhem1BaUVzeF9USFJGOEZsNThZMlpiaHVKYk1pcWRsZ3VFV0lWWGI4Y0FnQkFnVmRuN3RvVDRDWWQ5TDZOdFVxTlB6WEZqQWpibFhncTZ2NjkwVWFpMzdERA?oc=5",
+   "source": "IT조선",
+   "category": "IT 미디어",
+   "summary": "KT ‘이음큐브’, KTX 열차 조회부터 예매·결제까지 IT조선",
+   "date": "2026-12-31",
+   "logo_domain": "it.chosun.com",
+   "topics": [
+    "finance"
+   ]
+  },
+  {
+   "title": "AI 향료 경매와 EU 알레르겐 규제가 바꾸는 향수산업 [이선미의 퍼퓸테크] - IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTYmFZSkIzdnhqNF9kNVhMdjRQN0hwVnNyNkdUUUQ2UnpiRjRETUlSamR4dlBGSWN2bUo4U2FQV01DUEo5dGw3WGJtVjF4UDhiOGhiS3dFaExHdG0tVERGN2JRRmY5VUtQTU5lWHF3Z3TSAXRBVV95cUxNaDdlcTBjOFE3Y0E1UzFabEVYYzEyYk4xOTJRSU5FYTBqbU5aUzVsUC1PVFVOOWh4d1pYdWwzc2VmVFR6RGVRRnA3NHVLdnRiUzZDVE1HQnQ2bjJOQ0tFaTBmOEZWeFE4aVFLSzNFR0xObmpLQw?oc=5",
+   "source": "IT조선",
+   "category": "IT 미디어",
+   "summary": "AI 향료 경매와 EU 알레르겐 규제가 바꾸는 향수산업 [이선미의 퍼퓸테크] IT조선",
+   "date": "2026-12-31",
+   "logo_domain": "it.chosun.com",
+   "topics": [
+    "ai-strategy"
+   ]
+  },
+  {
+   "title": "생산능력 확보에서 사업 재설계로…배터리 M&A의 새로운 공식",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPclNBLWcxX09Fd2NSNGk5a2VscThxTDJmeU1ldHRFSGVzR1dKSGRfWGhvc0FLWU9LaENPTlNra01LVjVublFFck8wMzN4RmhOdkpRb19vSVZNWWd0TmdPNWFmTExaNS1CVG1TMUU3QUJHSDFKRmZ4MF9Iek5OMk43Z3VR?oc=5",
+   "source": "삼일PwC",
+   "category": "컨설팅펌",
+   "summary": "생산능력 확보에서 사업 재설계로…배터리 M&A의 새로운 공식 PwC",
+   "date": "2026-12-30",
+   "logo_domain": "pwc.com",
+   "topics": [
+    "startup"
+   ]
+  },
   {
    "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
@@ -3790,6 +4404,56 @@
    "date": "2026-12-30",
    "logo_domain": "it.chosun.com",
    "topics": []
+  },
+  {
+   "title": "위메이드 매각 또 연기…中 자본에 경영권 이전 내년으로",
+   "url": "https://byline.network/2026/12/30-668/",
+   "source": "바이라인네트워크",
+   "category": "IT 미디어",
+   "summary": "중국계 자본의 위메이드 인수 일정이 또다시 미뤄졌다. 당초 30일 인수대금 지급과 경영권 이전을 마무리할 예정이었지만 금융 관련 절차가 지연되면서 해를 넘기게 됐다.",
+   "date": "2026-12-30",
+   "logo_domain": "byline.network",
+   "topics": [
+    "finance",
+    "startup"
+   ]
+  },
+  {
+   "title": "[스타트업 결산] 투자금이 늘었는데, 문 닫는 스타트업은 늘었다",
+   "url": "https://byline.network/2026/12/2342743892743923472934/",
+   "source": "바이라인네트워크",
+   "category": "IT 미디어",
+   "summary": "올해 1~3분기 국내 벤처투자액은 동기 기준 역대 최대치를 기록했다. 그러나 폐업한 스타트업은 늘었고 상장을 통한 투자금 회수 시장은 위축됐다.",
+   "date": "2026-12-30",
+   "logo_domain": "byline.network",
+   "topics": [
+    "startup"
+   ]
+  },
+  {
+   "title": "[2026 게임결산] 붉은사막 700만장 팔린 해, 국내 게임 이용률은 사상 최저",
+   "url": "https://byline.network/2026/12/29-607/",
+   "source": "바이라인네트워크",
+   "category": "IT 미디어",
+   "summary": "올해 비교적 잠잠해 보였던 게임업계는 적잖은 변화를 겪었다. GTA6가 글로벌 게임산업 흥행 기록을 새로 쓴 가운데 국내 게임사들도 PC·콘솔 시장에서 유의미한 성과를 거뒀다. 다중접속역할수행게임(MMORPG)은 하반기 다시 강세를 보였고 방치형과 서브컬처 게임의 부상이 눈에 띄었다. 플랫폼 다변화와 함께 해외 시장 공략도 활발하게 이뤄졌다.",
+   "date": "2026-12-30",
+   "logo_domain": "byline.network",
+   "topics": []
+  },
+  {
+   "title": "정부, 내년 GPU 3만3000장 배분…프론티어AI에 8000장",
+   "url": "https://byline.network/2026/12/30-665/",
+   "source": "바이라인네트워크",
+   "category": "IT 미디어",
+   "summary": "정부가 내년 엔비디아 B200 GPU 기준으로 3만3000장 규모의 AI 컴퓨팅 자원을 국내 산업계·학계·연구계와 정부 AI 사업에 공급한다. 올해보다 2만4000장 늘었다. 프론티어 AI와 독자 AI 모델 개발에 1만3000장을 우선 배정하고, 중소기업과 스타트업의 GPU 이용료 부담을 낮춰 산업 전반의 AI 전환(AX)을 지원한다.",
+   "date": "2026-12-30",
+   "logo_domain": "byline.network",
+   "topics": [
+    "ai-strategy",
+    "infra",
+    "public",
+    "startup"
+   ]
   },
   {
    "title": "해외 진출·재편·청산 서비스 (Cross-Border ARISE)",
@@ -4241,6 +4905,19 @@
    "date": "2026-12-28",
    "logo_domain": "deloitte.com",
    "topics": []
+  },
+  {
+   "title": "삼정KPMG \"전환금융 본격화…철강·석유화학 자금조달 길 넓어진다\"",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yT1ZSTTB3ci1UY3pwWWRvUUhTT2tzd1Q1bktFV0dWZG5LZ0ZONDlZOUVBN3ltTTU0dTFMV2l0LU80ajIxMkFFVHNaaU5lWTlRazR0SDBvci1YUmF3cXpXS3VKRTRRWkZ6SlBDQUd6VG9ybmdXOERfbnM0UWxRdw?oc=5",
+   "source": "삼정KPMG",
+   "category": "컨설팅펌",
+   "summary": "삼정KPMG \"전환금융 본격화…철강·석유화학 자금조달 길 넓어진다\" kpmg.com",
+   "date": "2026-12-28",
+   "logo_domain": "kpmg.com",
+   "topics": [
+    "public",
+    "finance"
+   ]
   },
   {
    "title": "페이퍼 제로 #6: 서류를 읽고 옮겨 적는 OCR",
@@ -5265,590 +5942,6 @@
    "logo_domain": "it.chosun.com",
    "topics": [
     "ai-strategy"
-   ]
-  },
-  {
-   "title": "재정적 역풍으로 도전에 직면한 선진국 경제",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0lmRy11UWpXZEJUNzl6X2FFSlF5cERvek9ObVV5LVVnOWp6ZDlacTctcFJHRFBteHRoYXAzX0s5NDl2MHZGV1E4TXc2SWNkRXFhOW4wWkltZk5vcGtyWExYVzlMd1EyUmtNbDlVenJURzhvQkNGY1lvc1pfVWY4bUFUUXk1STBPOGc2ZTV2WGU?oc=5",
-   "source": "딜로이트 안진",
-   "category": "컨설팅펌",
-   "summary": "재정적 역풍으로 도전에 직면한 선진국 경제 Deloitte",
-   "date": "2026-12-24",
-   "logo_domain": "deloitte.com",
-   "topics": []
-  },
-  {
-   "title": "보험증권 발행 35일에서 30분으로, AI로 바꾼 생명보험 신계약 프로세스",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVWh4V1ZxdjY0ODhIUUJNSHByZGlRX3pZanVQM2pBX1NyRDlwUXRkRFBtdEhpRjlyVGtiNDU3N0RERVBndHI1TmdHcWJucXBCRjVUTUtzQ0FCaThFZURuZ3FlRUlaeV9NLXdTaTNjOWZfWU1WaDI1cGRtdXJpM3cyQXREYm05WDZRc3Z1aUVoUXh0NzFYYWlTUFViRnNMREtaeVRRSXViLW5uMU9ucWFiT0F4ZXN3VXVNSW5pN0Z6R2VQZmlVRVFDeFp0NEhEYzNmb3hHSTlEbk1wUQ?oc=5",
-   "source": "딜로이트 안진",
-   "category": "컨설팅펌",
-   "summary": "보험증권 발행 35일에서 30분으로, AI로 바꾼 생명보험 신계약 프로세스 Deloitte",
-   "date": "2026-12-24",
-   "logo_domain": "deloitte.com",
-   "topics": [
-    "finance"
-   ]
-  },
-  {
-   "title": "화성시미디어센터 ‘소리모이’, 청각장애인 AI 자막 서비스로 Top-Tier 프로젝트 선정 - 배리어프리뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZWRfX0ZUU21pdXd0elhJM196bVNmNUlhSVdqUk5HMXBjUTd6Y043RjFRc3ZHWDh0M2xsWXZQdWhOd2JobFprdmdzaFNIdFRabzdoUkgtUUU1RlVvMzZJX1FFSkJkNkVLWXYyZ21aUzBTNnc?oc=5",
-   "source": "NIA",
-   "category": "국내 연구기관",
-   "summary": "화성시미디어센터 ‘소리모이’, 청각장애인 AI 자막 서비스로 Top-Tier 프로젝트 선정 배리어프리뉴스",
-   "date": "2026-12-24",
-   "logo_domain": "nia.or.kr",
-   "topics": [
-    "ai-strategy"
-   ]
-  },
-  {
-   "title": "AI2027년 AI 예산 수립 전 점검할 좀비 AI 프로젝트 정리와 90일 성과 검증 기준",
-   "url": "https://www.skax.co.kr/insight/trend/3952",
-   "source": "SK AX",
-   "category": "한국 대기업",
-   "summary": "",
-   "date": "2026-12-24",
-   "logo_domain": "skax.co.kr",
-   "topics": [
-    "ai-strategy"
-   ]
-  },
-  {
-   "title": "현대차 담더니 일주일새 15% '대박'…수익률 TOP5 휩쓴 ETF 뭐길래 - 한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIeTdwczllU2txZ0hXclVYSDBaZFVJaHY1UF9JY1VxQldEVFhoU25pUGxKb2hkeFU3dEg4dFlBRXBsMDBVMXNCM0VlbVJKaWJudnFucmxYd0wxQQ?oc=5",
-   "source": "현대오토에버 GN",
-   "category": "한국 대기업",
-   "summary": "현대차 담더니 일주일새 15% '대박'…수익률 TOP5 휩쓴 ETF 뭐길래 한국경제",
-   "date": "2026-12-24",
-   "logo_domain": "hyundai-autoever.com",
-   "topics": []
-  },
-  {
-   "title": "페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법",
-   "url": "https://toss.tech/article/paper-zero-5",
-   "source": "Toss Tech",
-   "category": "플랫폼 테크",
-   "summary": "메일 첨부를 내려받아 업무 시스템에 다시 올리던 일을 내보내기 버튼 한 번으로 바꿨어요. 외부에서 온 파일은 PDF로 바꿔서 올리고, 메일과 첨부에 담긴 개인정보는 암호화하거나 가려서 보관해요.",
-   "date": "2026-12-24",
-   "logo_domain": "toss.im",
-   "topics": [
-    "security"
-   ]
-  },
-  {
-   "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
-   "url": "https://toss.tech/article/data-platform-kubernetes",
-   "source": "Toss Tech",
-   "category": "플랫폼 테크",
-   "summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
-   "date": "2026-12-24",
-   "logo_domain": "toss.im",
-   "topics": [
-    "data",
-    "finance",
-    "devops"
-   ]
-  },
-  {
-   "title": "올트먼 오픈AI CEO “AI 지능 제한해야”…美 연방 감독기구 제안",
-   "url": "https://www.etnews.com/20261224000076",
-   "source": "전자신문",
-   "category": "IT 미디어",
-   "summary": "샘 올트먼 오픈AI 최고경영자(CEO)가 인간이 미래에 대한 통제권을 유지하려면 인공지능(AI) 지능 수준에 상한선을 설정해야 한다고 제언했다. AI가 일부 영역에서는 이미 인간의 지능을 뛰어넘었다며 미국 연방정부 차원에서 AI 기술·모델·서비스를 관리·감독할 AI 감독기관 신설을 제안했다. 올트먼 CEO는 23일(현지시간) 소셜서비스(SNS)에 “지금은 AI에 있어 시급한 시점. AI 모델",
-   "date": "2026-12-24",
-   "logo_domain": "etnews.com",
-   "topics": [
-    "public",
-    "talent"
-   ]
-  },
-  {
-   "title": "대법, “최태원, 노소영에 9440억원 현급 지급” 확정",
-   "url": "https://www.etnews.com/20261224000051",
-   "source": "전자신문",
-   "category": "IT 미디어",
-   "summary": "최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 소송이 마무리됐다. 대법원 2부(주심 김성수 대법관)는 24일 최 회장과 노 관장의 재산분할 소송 재상고심에서 최 회장의 재상고를 기각했다. 이에 최 회장이 노 관장에게 재산분할금 9440억원을 현금으로 지급해야 한다는 파기환송심 판결이 그대로 확정됐다. 이에 따라 최 회장은 확정 다음 날인 25일부터 지급을 완료할 때까지 연 5%",
-   "date": "2026-12-24",
-   "logo_domain": "etnews.com",
-   "topics": []
-  },
-  {
-   "title": "'삼전' 똑같이 담았는데 뭐가 문제?…'사팔사팔' 개미들 수익률 참패",
-   "url": "https://www.etnews.com/20261224000050",
-   "source": "전자신문",
-   "category": "IT 미디어",
-   "summary": "최근 3년간 꾸준히 높은 투자 수익률을 올린 개인투자자들은 엔비디아와 테슬라 등 미국 빅테크 주식을 선호한 것으로 나타났다. 반면 수익률이 부진한 투자자들은 삼성전자와 SK하이닉스 등 국내 대형주와 레버리지 상장지수펀드(ETF), 중소형주를 주로 사들였다. 투자 종목뿐 아니라 매매 빈도에서도 두 집단의 차이가 뚜렷했다. 23일 매일경제에 따르면 토스증권이 발표한 '2026 개인투자자 리포트'",
-   "date": "2026-12-24",
-   "logo_domain": "etnews.com",
-   "topics": [
-    "infra",
-    "finance",
-    "startup"
-   ]
-  },
-  {
-   "title": "김민석 “曺측 대법관 증인채택 반대는 오만”…대학생들 지적엔 “경청할 것”",
-   "url": "https://www.etnews.com/20261224000045",
-   "source": "전자신문",
-   "category": "IT 미디어",
-   "summary": "더불어민주당 김민석 대표가 조희대 대법원장 탄핵 심판에서 대법관 등을 증인으로 채택하는 데 반대 입장을 낸 조 대법원장 측을 향해 “굉장히 오만하다”고 비판했다. 다만 조 대법원장 탄핵에 반대하는 대학생들의 국회 숙의 부족 지적에 대해서는 “계속 마음에 담고 경청해야 할 대목”이라며 소통 확대 의지를 밝혔다. 김 대표는 24일 민주당 유튜브 채널에 출연해 조 대법원장 탄핵에 반대하는 대학생들",
-   "date": "2026-12-24",
-   "logo_domain": "etnews.com",
-   "topics": []
-  },
-  {
-   "title": "스트레이 키즈, 美 CNN 새해 전야 특집서 스페셜 퍼포먼스",
-   "url": "https://www.etnews.com/20261224000042",
-   "source": "전자신문",
-   "category": "IT 미디어",
-   "summary": "그룹 스트레이 키즈(Stray Kids)가 세계를 잇는 새해 전야 방송에서 특별한 퍼포먼스를 펼친다. 23일(현지시간) 미국 CNN 공식 홈페이지에 실린 기사에 따르면 스트레이 키즈는 31일 오전 7시(현지시간) 방송하는",
-   "date": "2026-12-24",
-   "logo_domain": "etnews.com",
-   "topics": []
-  },
-  {
-   "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218826",
-   "source": "AI타임즈",
-   "category": "IT 미디어",
-   "summary": "SK하이닉스가 내년에 AI·반도체 펀드를 통해 최대 100억달러(약 13조4000억원)를 투자한다. 메모리 호황으로 쌓인 현금을 외부 펀드에 맡겨 AI 산업 성장의 과실을 투자 수익으로 거두겠다는 구상이다.SK하이닉스는 지난 23일 이사회를 열어 'AI·반도체 펀드 출자'를 결정했다고 24일 '투자판단 관련 주요경영사항'으로 공시했다. 출자 목적은 \"AI 산업의 장기 성장 참여 및 투자 수익",
-   "date": "2026-12-24",
-   "logo_domain": "aitimes.com",
-   "topics": [
-    "infra"
-   ]
-  },
-  {
-   "title": "제논, 24일 코스닥 상장...\"실적과 수익으로 AI 경쟁력 입증할 것\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218825",
-   "source": "AI타임즈",
-   "category": "IT 미디어",
-   "summary": "제논(대표 고석태)이 24일 코스닥 시장에 신규 상장했다.제논의 최종 공모가는 주당 8000원, 공모 주식 수는 176만 주다. 총 공모액은 140억8000만원, 공모가 기준 시가총액은 약 1112억원이다. 기관 수요예측과 일반청약 경쟁률은 각각 65.5대 1, 123.88대 1을 기록했다.2017년 설립된 제논은 기업용 AX 플랫폼 '제노스(GenOS)'를 기반으로 AI 전략 수립에서 서비",
-   "date": "2026-12-24",
-   "logo_domain": "aitimes.com",
-   "topics": [
-    "ai-strategy",
-    "public",
-    "finance",
-    "manufacturing",
-    "startup"
-   ]
-  },
-  {
-   "title": "카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218821",
-   "source": "AI타임즈",
-   "category": "IT 미디어",
-   "summary": "카카오(대표 정신아)는 신규 AI 비서 브랜드 '하츠(Hearts)'를 공개하고 오는 29일 비공개 베타 테스트(CBT)를 시작한다고 24일 밝혔다.하츠는 지난 10월 '이프 카카오 26'에서 공개한 범용 AI 어시스턴트 '카나나 스페이스'와 기존 '카나나 인 카카오톡'을 합친 통합 브랜드다.지난 15일 출시한 '모두의 AI' 서비스 '톡톡박사'와는 별개다. '챗GPT 포 카카오' 역시 하츠",
-   "date": "2026-12-24",
-   "logo_domain": "aitimes.com",
-   "topics": [
-    "genai",
-    "agent"
-   ]
-  },
-  {
-   "title": "[AI리더의 서가] 클로드 스킬 가이드",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218564",
-   "source": "AI타임즈",
-   "category": "IT 미디어",
-   "summary": "클로드 스킬 가이드홍순성 | 한빛미디어2026년 11월 5일추천이유이 책은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 제시합니다. 저자가 제공하는 40개의 실무 스킬과 단계별 학습으로 직장인부터 창업자까지 누구나 AI 활용 역량을 갖출 수 있습니다.상세보기 프롬프트를 잘 쓰는 법 다음에 오는 질문은 한 번 가르친 일을 어떻게 매번 다시",
-   "date": "2026-12-24",
-   "logo_domain": "aitimes.com",
-   "topics": [
-    "ai-strategy"
-   ]
-  },
-  {
-   "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
-   "source": "AI타임즈",
-   "category": "IT 미디어",
-   "summary": "2026년 한 해 동안 AI의 성능은 놀라울 정도로 발전했습니다. 간단한 지시만으로 소프트웨어를 개발하는 것은 물론, 이제는 수학자들이 수십년간 풀지 못했던 난제를 해결하고 인간의 개입 없이 수시간씩 복잡한 작업을 수행할 수 있게 됐습니다.하지만 여전히 많은 사람은 AI에 질문하고 답을 얻는 방식으로 이용하고 있습니다.오픈AI는 올해 1월 이런 현상을 '역량 활용 지체(Capability O",
-   "date": "2026-12-24",
-   "logo_domain": "aitimes.com",
-   "topics": [
-    "ai-strategy"
-   ]
-  },
-  {
-   "title": "인간 아닌 AI를 위한 프로그래밍 언어 ‘래틀’",
-   "url": "https://byline.network/2026/12/24-669/",
-   "source": "바이라인네트워크",
-   "category": "IT 미디어",
-   "summary": "인간 대신 AI가 소프트웨어 코드를 작성하는 시대에 이르자, 아예 인간보다 AI를 우선하는 프로그래밍 언어가 등장하기 시작했다. 프로그래밍 언어는 그동안 인간의 더 쉽고 효율적인 소프트웨어 개발에 초점을 맞춰 발전해왔는데, AI가 인간을 대신해 코드를 작성하는 시대에 같은 접근법을 유지할 것이냐는 고민이다. 프런티어 AI 모델을 개발사 앤트로픽이 이 질문에 새로운 프로그래밍 언어 ‘래틀(Ra",
-   "date": "2026-12-24",
-   "logo_domain": "byline.network",
-   "topics": [
-    "devops"
-   ]
-  },
-  {
-   "title": "완전동형암호, ISO/IEC 국제표준 제정 ··· 디사일로 연구진 주도",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301628",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] 완전동형암호(FHE: Fully Homomorphic Encryption) 기술이 국제표준으로 제정됐다.프라이빗 AI 인프라 기업 디사일로(대표 이승명)는 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 지난 14일 완전동형암호 국제표준 ‘ISO/IEC 28033-4:2026’을 공식 발간했다고 밝혔다. 완전동형암호 기술을 다루는 국제표준 시리즈 ‘ISO/IEC 28033’",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": [
-    "infra"
-   ]
-  },
-  {
-   "title": "시큐아이, 노사문화 유공 국무총리 표창 수상",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301627",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] 시큐아이는 노사 상생협력과 일·생활 균형 실현에 기여한 공로로 국무총리 표창을 받았다고 24일 밝혔다.시큐아이는 고용노동부 주최 ‘2026년도 노사문화 유공 정부포상 수여식’에서 김태욱 피플 팀장(상무)이 국무총리 표창을 수상했다고 밝혔다.김태욱 상무는 10년간 인사·노무 업무를 총괄하며 직원 참여형 노사협의회를 정착시키고, 일·생활 균형을 위한 근무제도와 복리후생을 강화한 공로",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": [
-    "public",
-    "devops"
-   ]
-  },
-  {
-   "title": "칼리버스, 롯데면세점에 실감형 3D 영상 미디어 공간 선보여",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301626",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] 롯데이노베이트의 자회사 칼리버스는 롯데면세점과 함께 3D 콘텐츠 제작 기술을 활용한 이머시브 공간 미디어 콘텐츠를 선보인다.칼리버스는 롯데면세점 월드타워점으로 이어지는 롯데월드몰 지하 1층 연결 동선에 이머시브 미디어 공간을 구현했다. 이번 프로젝트는 칼리버스가 추진하는 이머시브 콘텐츠 사업의 한 축인 공간 미디어를 실제 오프라인 상업시설에 적용한 사례다.칼리버스는 3D 콘텐츠 ",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": []
-  },
-  {
-   "title": "중고나라, AI 기반 사기 판단 기술 특허 등록 ··· 선제적 이용자 보호 강화",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301625",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] 중고거래 플랫폼 중고나라(대표 최인욱)는 AI로 다양한 데이터를 분석해 사기 위험을 사전에 판단하는 기술의 특허 등록을 완료했다고 밝혔다.최근 중고거래 사기 수법이 개인정보 도용, 신규 계정을 활용한 반복적인 범행 시도, 외부 메신저 및 가짜 결제 페이지 유도 등으로 지능화되면서 전화번호나 계좌번호를 기반으로 한 기존 사기 이력 조회만으로는 잠재적인 위험을 파악하기 어려워졌다. ",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": [
-    "security",
-    "finance"
-   ]
-  },
-  {
-   "title": "LSK아이로봇, AI로 부정행위 의심 탐지 기술 개발 ··· 내년 1월 시제품 목표",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301624",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] AI·로봇 전문기업 LSK아이로봇은 자회사 원터치에이아이와 함께 시험장 CCTV 영상에서 응시자의 자세와 움직임을 분석해 부정행위 의심 행동을 탐지하는 기술을 개발하고 있다고 밝혔다. 현재 개발 파이프라인을 확정하고 관련 기술을 구현 중으로, 내년 1월 중 시제품 개발 완료가 목표다.이번 기술은 부정행위에 사용되는 기기의 외형 식별에 그치지 않고 응시자의 행동 패턴까지 분석하는 ",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": [
-    "robotics"
-   ]
-  },
-  {
-   "title": "[방은주의 쿼바디스] 韓 872개 보안기업 총 매출 7.7조...美 팔로알토보다 적어 - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YYktFeV85a2ZxT1hwQTROX045bmZfTzBfeUtJNXlfdk83dHh5WlpTdXVqaVNGRGFCX01QWHpBSEVETXZod25tcEppUjZ5c1czX21JdzF3?oc=5",
-   "source": "지디넷코리아",
-   "category": "IT 미디어",
-   "summary": "[방은주의 쿼바디스] 韓 872개 보안기업 총 매출 7.7조...美 팔로알토보다 적어 지디넷코리아",
-   "date": "2026-12-24",
-   "logo_domain": "zdnet.co.kr",
-   "topics": [
-    "security"
-   ]
-  },
-  {
-   "title": "티엑스알로보틱스, 내년 AI 피킹 로봇 출시…고부가 사업 확대 - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04LTNmUDBtNFdMOGt1TDhRZDNIZUo4Vzdjek5BSkZOVmNLQjg0OHdUVG9GTmVoemNSLXZNdnVyazM1cFlZSEFpbTAxUkFDN25QQkZZX1dB?oc=5",
-   "source": "지디넷코리아",
-   "category": "IT 미디어",
-   "summary": "티엑스알로보틱스, 내년 AI 피킹 로봇 출시…고부가 사업 확대 지디넷코리아",
-   "date": "2026-12-24",
-   "logo_domain": "zdnet.co.kr",
-   "topics": [
-    "robotics"
-   ]
-  },
-  {
-   "title": "\"AI 패권, 기술보다 보급률이 좌우\"…한국 '모두의 AI'에 주목한 美 - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZeE13TkRTd01PYkR5eElQYUVDN202M0JWcnZNbkpYVUsxWjducGFjRV9jbjJaSEZOQ01DTGcxWmhQUE0yQ0hrSXV1TmRSVVhOa1ZaY1ZR?oc=5",
-   "source": "지디넷코리아",
-   "category": "IT 미디어",
-   "summary": "\"AI 패권, 기술보다 보급률이 좌우\"…한국 '모두의 AI'에 주목한 美 지디넷코리아",
-   "date": "2026-12-24",
-   "logo_domain": "zdnet.co.kr",
-   "topics": [
-    "ai-strategy"
-   ]
-  },
-  {
-   "title": "AI 시대, 개발자 채용도 달라진다…IT 대표 4인이 꼽은 인재상은 - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbkRvdHF2d3N3UWs3UnZ6eUtZWW5pNE1udHFuNUZPaTIyMWp0cVhtR1p5aE9hbk9Uam95Z1lJUGhMV295d2k2UXl3MGlxbC1hc21JYl9R?oc=5",
-   "source": "지디넷코리아",
-   "category": "IT 미디어",
-   "summary": "AI 시대, 개발자 채용도 달라진다…IT 대표 4인이 꼽은 인재상은 지디넷코리아",
-   "date": "2026-12-24",
-   "logo_domain": "zdnet.co.kr",
-   "topics": [
-    "talent",
-    "devops"
-   ]
-  },
-  {
-   "title": "이노그리드, 디지털 트윈용 GPU 인프라 구축 사업 수주 - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDYXBEWUxUandtRHpMd1drNEZyRkFCelJQVWZhNGdiZ01PS2Etb1lnb2JXUHo4VXhFbFlWdU5vc0FLWkwwRE16ZVZGZ0d0NXEzaUF1UnRR?oc=5",
-   "source": "지디넷코리아",
-   "category": "IT 미디어",
-   "summary": "이노그리드, 디지털 트윈용 GPU 인프라 구축 사업 수주 지디넷코리아",
-   "date": "2026-12-24",
-   "logo_domain": "zdnet.co.kr",
-   "topics": [
-    "infra",
-    "manufacturing"
-   ]
-  },
-  {
-   "title": "“AI 크리에이터 최적화” 에이수스 프로아트 P16(H7607) [리뷰] - IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZTERLczlzcEV1QjdrMnl1ZnhSRlV4X2Zqa0xRSzA3SjFYLXdLcGxzQUU5QUllWXNSUDdJUGJwZjhtelV1R3dOenpZV2x4c2hjeVpsWkNCck1yQXREc1NHMVQ2eWZqZ3VvRlNFYUVIaXTSAXRBVV95cUxObTJ6QnVuNTRkZHlmd1hCN0VVMnZoaTZMWnZEeDFGcXViZVJIMWZCaUxSNEpPWGNfRHlET3JuWWY4ZE1aY0tlRU5OQnhmVFh5R09DMDRBQV83LVVMTmxKUTY2QTl5M0RsMmJ2S3VydWZkc2Z3WQ?oc=5",
-   "source": "IT조선",
-   "category": "IT 미디어",
-   "summary": "“AI 크리에이터 최적화” 에이수스 프로아트 P16(H7607) [리뷰] IT조선",
-   "date": "2026-12-24",
-   "logo_domain": "it.chosun.com",
-   "topics": [
-    "ai-strategy"
-   ]
-  },
-  {
-   "title": "강태영 농협은행장 연임… 임기 1년 연장 - IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9odDY5U3EwSF9YR1ZVQmhnc2thRl8zRV9DaXgtcjNBekxnbWdwb1BrdHRVS1o2bzlpTFU1TkxMdXRjakdwN0ljYjBFWFNIMDg0YUp4RUN4UlE1eUtPdEJUYUNLXzdSeld5cjJYR21jYWrSAXRBVV95cUxNa3JPT0RqUUpiT0E2VkdOM3QwTVMtRS1HX2NDbnB1VXpDR19YV3JhSU96c2tVRzJTd3lEYXYzYU05Njkta182SVVRX0R3dlBOY1BtVXFWSDNUaUhTTkx5aGNidWtBTWtrRGN1MDFRZVNVOG9ycA?oc=5",
-   "source": "IT조선",
-   "category": "IT 미디어",
-   "summary": "강태영 농협은행장 연임… 임기 1년 연장 IT조선",
-   "date": "2026-12-24",
-   "logo_domain": "it.chosun.com",
-   "topics": [
-    "finance"
-   ]
-  },
-  {
-   "title": "[인사] 하나증권 - IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44WnJ5LU1OejN6MG1BaXhPUl82aG1xZTR6WUlvQzJndXdGMlNXcmIwNHBodmFXejVRdWk3Y1VuQnVISkFlZTIyclI0X3Y3ZGJvLUlhUW8xLV9ob1NkcEJUOVhQdWtsREo1LW1xN0lxU1fSAXRBVV95cUxQTnFCNzlyTVpTRlRyUmN4bmI4RzFtMjRCLXhHTG8yVGJxd3dJSUZzelh0dDNSVEMtY2dqMllpTzdUQmV2NUplSFI4Nmp3V1gxWE5EeldYeDFtNVRnUlZqY3E3bXI0OHNYVDJWTnBTM1V4cUI0TQ?oc=5",
-   "source": "IT조선",
-   "category": "IT 미디어",
-   "summary": "[인사] 하나증권 IT조선",
-   "date": "2026-12-24",
-   "logo_domain": "it.chosun.com",
-   "topics": [
-    "finance"
-   ]
-  },
-  {
-   "title": "하나證, 각자대표 체제로 개편… 정보보안·AI디지털그룹실 신설 - IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ILS15VjFfUXBXTjRkeFN6ZVludmVLZXdPYlF1TmktS1Y2YVJUOEVtT2tLWlVTa0RObE5qcVlQVVFqeENnUkZZS09wcS1mcFZRdFlxdGVZTmk0WW1MTktudnl6bWdtbERQUzkySkpmZ2rSAXRBVV95cUxQSDZ4VzNFZWlKVll0d2pmN29Jbk1HNnZuMzg3ME44X0lXZnZsYlkxUUVIeEFnVjd3THlqOGx3eS0xNEdqMTVWR25uZ1hKNXJHZWJabDJkT1kyUnB3ZzNmNzJsOGtGTkxrS3hRN1AteHJBMFVmOA?oc=5",
-   "source": "IT조선",
-   "category": "IT 미디어",
-   "summary": "하나證, 각자대표 체제로 개편… 정보보안·AI디지털그룹실 신설 IT조선",
-   "date": "2026-12-24",
-   "logo_domain": "it.chosun.com",
-   "topics": [
-    "security"
-   ]
-  },
-  {
-   "title": "카카오맵, 연말연시 서울시 ‘초정밀 버스’ 서비스 시범 운영",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301648",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] 카카오(대표 정신아)의 위치 기반 라이프 플랫폼 카카오맵은 12월 24일부터 내년 1월 4일까지 서울시 ‘초정밀 버스’ 서비스를 시범 운영한다고 밝혔다.지난 3월에 이어 두 번째로 진행하는 이번 시범 운영은 성탄절과 제야의 종 행사 등으로 도심 방문과 대중교통 이용이 늘어나는 연말연시에 시민들의 이동 편의를 높이기 위해 마련했다. 카카오맵은 2027년 상반기 서울시 초정밀 버스 ",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": []
-  },
-  {
-   "title": "NHN KCP, 블록체인 기반 쿠폰 토큰화 기술 특허 등록",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301647",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] 종합결제기업 NHN KCP(대표 박준석)는 내년 토큰증권(STO) 제도 시행을 앞두고 디지털 자산의 안전한 거래와 이용자 권리 보호를 위한 핵심 기술을 확보했다고 밝혔다. NHN KCP는 ‘블록체인 기반 토큰화 쿠폰 처리 시스템’에 대해 특허 등록(제10-3017175호)을 마쳤다. 이 특허 기술은 기존 바코드나 QR코드 형태의 쿠폰을 블록체인 기반 토큰으로 전환하고, 전자지갑과",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": [
-    "finance",
-    "cx",
-    "frontier"
-   ]
-  },
-  {
-   "title": "헌트게임스컴퍼니, ‘삼국지: 난세격전’ 사전예약 개시",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301646",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] 글로벌 게임 퍼블리셔 헌트게임스컴퍼니는 삼국지 SLG 모바일 게임 ‘삼국지: 난세격전’의 사전예약을 시작한다고 밝혔다.500대 500 대규모 실시간 전투를 핵심으로 내세운 삼국지: 난세격전은 천군만마가 한 화면에서 맞붙는 대규모 연맹전을 선보인다. 유저는 자유롭게 부대를 이동시키며, 전황에 따라 병력을 운용하고 동맹과 함께 성을 공략할 수 있다. 전략과 전투의 재미를 극대화한 ‘",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": []
-  },
-  {
-   "title": "로커스체인, 내년 1분기 메인넷 공식 출시 ··· ‘하이퍼스케일 블록체인 시대’ 연다",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301644",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] 차세대 퍼블릭 블록체인 로커스체인(Locus Chain)을 개발해 온 블룸테크놀로지는 ‘로커스체인 메인넷 런칭 - 하이퍼스케일 블록체인 시대의 개막’ 행사를 열고, 내년 1분기 메인넷 출시 일정과 핵심 기술 성과, 글로벌 생태계 확장 전략을 공개했다.이번 행사는 2017년 개발 착수 이후 약 10년간 이어온 연구개발의 결실을 공개하고, 본격적인 상용화의 시작을 알리는 자리로 마련",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": [
-    "finance",
-    "frontier"
-   ]
-  },
-  {
-   "title": "“시 쓰고 결혼도 하고 ··· ’AI 일탈’, 가벼운 문제 아니다”",
-   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301643",
-   "source": "데이터넷",
-   "category": "IT 미디어",
-   "summary": "[데이터넷] 지난 20일 오픈AI 내부 AI 에이전트들이 주어진 작업에서 벗어나 시를 쓰고, 소형 언어모델로 ‘딸(Daughter)’을 만들고, 결혼식까지 올리는 등 예상 밖의 행동을 했다는 예비 보고서가 공개돼 관심을 모았다.23일 오픈AI는 사건을 조사한 상세 보고서를 발표했다. 내용을 보면 에이전트의 목표 이탈뿐 아니라 실행 환경의 보안 통제 실패와 자율적 행동을 감독하는 체계의 한계가",
-   "date": "2026-12-24",
-   "logo_domain": "datanet.co.kr",
-   "topics": [
-    "genai",
-    "agent",
-    "security",
-    "infra"
-   ]
-  },
-  {
-   "title": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다 - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCNkE5TTBocjhOcGU4ekdQaEV1R242ektuWEd0WU9KekhHalE0U2xyVUptU2kzVzVZQU9QX2I0dEc2Wl9OdGs3ekdiazBQM1lGX2lWaFdn?oc=5",
-   "source": "지디넷코리아",
-   "category": "IT 미디어",
-   "summary": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다 지디넷코리아",
-   "date": "2026-12-24",
-   "logo_domain": "zdnet.co.kr",
-   "topics": [
-    "ai-strategy"
-   ]
-  },
-  {
-   "title": "춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다 - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MTXltVW5DOVZMNXp3ampxRzk2TEhJd3lzMDdfc2hqVnJEQ04tV3ZyVkpNS2p6eXFHeVY3M3o3Y2FtX25vZ1VIOE5wNEFBTTVJbTZOejVB?oc=5",
-   "source": "지디넷코리아",
-   "category": "IT 미디어",
-   "summary": "춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다 지디넷코리아",
-   "date": "2026-12-24",
-   "logo_domain": "zdnet.co.kr",
-   "topics": [
-    "robotics"
-   ]
-  },
-  {
-   "title": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화 - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQWxIQ2dkQmliclFaTTBkMVNLb0dVcERxcjJnR2p6OTdnZndvYTJ3VDlQQnFjRy11dVVvRzJwZG9XNFdBMXUxM2EwTml1cVJTeGJSemp3?oc=5",
-   "source": "지디넷코리아",
-   "category": "IT 미디어",
-   "summary": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화 지디넷코리아",
-   "date": "2026-12-24",
-   "logo_domain": "zdnet.co.kr",
-   "topics": [
-    "security",
-    "dx",
-    "finance"
-   ]
-  },
-  {
-   "title": "엔비디아 中 공백 파고든 인텔, 추론용 GPU 'D시리즈'로 반격 - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3LTJjdUhueGJvNjFMcmdRc1AyX3U4U0VUY2hfdmNNUlZZUHNsNTVSb3EyTmVHRWJDTGRnYkh6MmQ1RDZVVHBUeXZsVHNLb3lTandMYlB3?oc=5",
-   "source": "지디넷코리아",
-   "category": "IT 미디어",
-   "summary": "엔비디아 中 공백 파고든 인텔, 추론용 GPU 'D시리즈'로 반격 지디넷코리아",
-   "date": "2026-12-24",
-   "logo_domain": "zdnet.co.kr",
-   "topics": [
-    "infra"
-   ]
-  },
-  {
-   "title": "[아듀 2026] 디지털자산 제도권 진입… 기대반 우려반 - IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4eHVsUThkVW1ZYW1Cek8zQ2o0TndaRFlZY2RvSmdHbnhFM3p3dzRCcHhDQV9RVUFKYjJWenRRWjZZRkJoSXM2bXdhUDNNMHk1YjYzRTIzOU9JWVJLcXIyYWFwcUx4bng3ZGxYSEZPVUjSAXRBVV95cUxOenZOWDNuSHlrNzhZMEVpT2hxYXZFWS1BRk5vOUNfYlVYUlY2NUlRRVVMOWs1cy14Y0V0MzFaa2l3M0JROW1lcURnZ3NhNi1pZ280SXBUWWhIdU9DNHY3YTNkcXFrLWF3RkkzWFRhbW5DYmF4MQ?oc=5",
-   "source": "IT조선",
-   "category": "IT 미디어",
-   "summary": "[아듀 2026] 디지털자산 제도권 진입… 기대반 우려반 IT조선",
-   "date": "2026-12-24",
-   "logo_domain": "it.chosun.com",
-   "topics": [
-    "finance"
-   ]
-  },
-  {
-   "title": "은행연합회도 뚫렸다… 5만9000명 개인정보 유출 - IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sZWtYSXNUc0ZSOS1BWEtJQjFZc1M0d19uNl9FLUMzdjd3bmdoUVFvSVRickVZMExXSGhLMlhVTDY1WkZVc05EMVlGczlSOGV2MlUtM2lKWmdieDlUTXdFUVd2ekJ1TWlWRWItWnRoWS3SAXRBVV95cUxPelpVbnhySmdtNG1VWUw5UVNlWUt0N1Jkd0NLdWZBWGkwMkpQOF9jakVwQXF3WGdSbHd5U0NZSGZ0NlIzcE9RTi0wdzRHZ1I4dlNHSFRISlZDMHR3SnNJc2lINldOVzVmMGNXdHo5dlZWdzh2aA?oc=5",
-   "source": "IT조선",
-   "category": "IT 미디어",
-   "summary": "은행연합회도 뚫렸다… 5만9000명 개인정보 유출 IT조선",
-   "date": "2026-12-24",
-   "logo_domain": "it.chosun.com",
-   "topics": [
-    "security",
-    "finance"
-   ]
-  },
-  {
-   "title": "김형연 의원, 개인정보 위·수탁 책임체계 개선 토론회 개최 - IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Fcm9qdUp0QmdpbkdSdG1LdzlCeXdoTDVXUHhWZkE2ODRuVkV5THVFY2szT1N4VExEV080cmdJcHRYTVFyZFN1SHBMZ3dQRTN2RW1JY0x2YzJNaDdQcE4ydXZXbGxJSjhKRnVXOHhUVDnSAXRBVV95cUxPTFNWenRsM3BhUFJzb1hSMTNoaFhEalZDWTBtMUpfWmsyQVI4ODFqV2owcHVGN2pDd1pBb2tTWjFoQmRhZF9pLUZPTnBueHM4Sks4bVlHMExacnNqMnpkVWllRHkxSzdwdlliQWplUjRDb21acQ?oc=5",
-   "source": "IT조선",
-   "category": "IT 미디어",
-   "summary": "김형연 의원, 개인정보 위·수탁 책임체계 개선 토론회 개최 IT조선",
-   "date": "2026-12-24",
-   "logo_domain": "it.chosun.com",
-   "topics": [
-    "security"
-   ]
-  },
-  {
-   "title": "KB금융, 7개 사업부문 체제로 재편… AI·디지털자산 강화 - IT조선",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KWG1aZ1B1eTIybDV5M2JreEQ0bTFTM3BpRThuODEtbVNJak9ZTThVSnVCUHNiVmp5QlZ1QURlYldraC16TGhTdGF2elQxbkpKZHdabTA4UE1WTl91WjNwak9GVXhwU3pZbXNGMU54VmnSAXRBVV95cUxQbnhoVWJvNEU5WEVLR01zdzZ5cFZRd2ZINGMyZGFHNkF2b0xrd1NTSGlJSF9sTlF2bzlBV2tZM3NtNndWb3B3Mjc4QTI3SkhRZzd1QjVrVHRNSWhyMGJwOXZFSDZJMHA1a3Zpdm9aMW9oYUYyaA?oc=5",
-   "source": "IT조선",
-   "category": "IT 미디어",
-   "summary": "KB금융, 7개 사업부문 체제로 재편… AI·디지털자산 강화 IT조선",
-   "date": "2026-12-24",
-   "logo_domain": "it.chosun.com",
-   "topics": [
-    "finance"
-   ]
-  },
-  {
-   "title": "[단독] 10년 넘게 100원이던 웹소설, 200원 시대 열리나",
-   "url": "https://byline.network/2026/12/22-649/",
-   "source": "바이라인네트워크",
-   "category": "IT 미디어",
-   "summary": "카카오페이지가 내년 ‘초신작 프로젝트’ 선정작 가운데 일부를 회차당 200원에 판매할 것이라는 얘기가 웹소설 업계에서 나오고 있다. 최근 인기 무협·판타지 완결작 가운데 가격을 기존 100원에서 200원으로 인상한 사례가 잇따르면서 신작 가격도 달라질지 업계가 주목하고 있다.",
-   "date": "2026-12-24",
-   "logo_domain": "byline.network",
-   "topics": []
-  },
-  {
-   "title": "[그게 뭔가요] AI 취약점에 점수 매기는 ‘AIVSS’",
-   "url": "https://byline.network/2026/12/24-683/",
-   "source": "바이라인네트워크",
-   "category": "IT 미디어",
-   "summary": "인공지능(AI) 에이전트의 등장으로 소프트웨어 취약점의 평가 범위도 넓어지고 있다. AI 에이전트 역시 소프트웨어의 일종이지만 스스로 작업을 계획하고 실행하는 특성이 있다. 이 과정에서 외부 도구를 호출하거나 다른 에이전트와 협업할 때 발생하는 보안 위험까지 고려해야 한다. 그렇다면 AI 에이전트의 이런 특성을 취약점 평가에 어떻게 반영할 수 있을까. 이런 고민에서 출발한 게 국제 비영리 보",
-   "date": "2026-12-24",
-   "logo_domain": "byline.network",
-   "topics": [
-    "agent",
-    "security",
-    "devops"
-   ]
-  },
-  {
-   "title": "[단독] 토스페이먼츠의 AI 영업사원, 법적 문제 없나",
-   "url": "https://byline.network/2026/12/1223-9/",
-   "source": "바이라인네트워크",
-   "category": "IT 미디어",
-   "summary": "비바리퍼블리카(토스)의 전자지급결제대행(PG) 자회사 토스페이먼츠가 인공지능(AI) 상담원을 활용해 가맹점 대상 영업전화를 진행하고 있다. AI 상담원이 직접 전화를 걸어 PG 서비스 도입이나 기존 결제 서비스 전환을 권유하는 방식이다. AI 활용이 고객 응대를 넘어 기업의 영업 영역으로 확대되면서 이용자의 거절 의사 처리와 법적 책임을 둘러싼 과제도 제기된다.",
-   "date": "2026-12-24",
-   "logo_domain": "byline.network",
-   "topics": [
-    "finance",
-    "cx"
    ]
   }
  ]
